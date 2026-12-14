@@ -41,7 +41,7 @@ export async function generateMetadata({ params }) {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
           width: 1200,
           height: 630,
-          alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+          alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
         },
       ],
     },
@@ -148,6 +148,21 @@ export default async function PdfToolkitPage({ params }) {
                   "item": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/pdf-toolkit`
                 }
               ]
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "ItemList",
+              "name": "NexPDF Toolkit Tools",
+              "itemListElement": [
+                'merge-pdf', 'split-pdf', 'rearrange-pdf', 'rotate-pdf',
+                'compress-pdf', 'pdf-to-images', 'images-to-pdf', 'html-to-pdf', 'text-to-pdf',
+                'protect-pdf', 'unlock-pdf', 'redact-pdf', 'watermark-pdf',
+                'sign-pdf', 'scan-to-pdf', 'ocr-pdf', 'add-page-numbers'
+              ].map((slug, idx) => ({
+                "@type": "ListItem",
+                "position": idx + 1,
+                "url": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/pdf-toolkit/tools/${slug}`
+              }))
             }
           ])
         }}

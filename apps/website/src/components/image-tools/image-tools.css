@@ -292,8 +292,8 @@
   display: flex;
   gap: 2.5rem;
   padding: 1rem 1.5rem;
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
   border-radius: 12px;
   margin-bottom: 1.25rem;
 }
@@ -301,7 +301,7 @@
 .tool-stat-item p:first-child {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #16a34a;
+  color: #64748b;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: 2px;
@@ -310,7 +310,7 @@
 .tool-stat-item p:last-child {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #15803d;
+  color: #0f172a;
 }
 
 /* ── Image List Row ── */
@@ -532,7 +532,7 @@
     min-width: 100%;
   }
 
-  /* Image rows — stack on mobile */
+  /* Image rows - stack on mobile */
   .tool-image-row {
     flex-wrap: wrap;
     gap: 0.75rem;

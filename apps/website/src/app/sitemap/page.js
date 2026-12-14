@@ -8,7 +8,7 @@ import { locales } from '@/lib/i18n-config';
 
 export const metadata = {
   title: 'Sitemap | TheNexTools',
-  description: 'Navigate through TheNexTools. Complete index of all our online PDF tools, image compressors, metadata strippers, and offline data recovery applications.',
+  description: 'Browse the complete index of TheNexTools local PDF tools, image compressors, EXIF metadata strippers, docs, and offline data recovery apps.',
   alternates: {
     canonical: '/sitemap',
     languages: {
@@ -21,7 +21,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Sitemap | TheNexTools',
-    description: 'Navigate through TheNexTools. Complete index of all our online PDF tools, image compressors, metadata strippers, and offline data recovery applications.',
+    description: 'Browse the complete index of TheNexTools local PDF tools, image compressors, EXIF metadata strippers, docs, and offline data recovery apps.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
@@ -31,14 +31,14 @@ export const metadata = {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Sitemap | TheNexTools',
-    description: 'Navigate through TheNexTools. Complete index of all our online PDF tools, image compressors, metadata strippers, and offline data recovery applications.',
+    description: 'Browse the complete index of TheNexTools local PDF tools, image compressors, EXIF metadata strippers, docs, and offline data recovery apps.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
 };
@@ -99,6 +99,13 @@ export default function SitemapPage() {
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Get in touch with support, billing enquiries, or general feedback.</p>
+              </Link>
+              <Link href="/llm-info" className="dashboard-card">
+                <div className="dashboard-card-header">
+                  <h3>LLM &amp; AI Assistant Fact Sheet</h3>
+                  <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
+                </div>
+                <p>Structured product reference, pricing, capabilities, and machine-readable endpoints.</p>
               </Link>
             </div>
           </div>

@@ -4,7 +4,7 @@ import { locales, ogLocales } from '@/lib/i18n-config';
 const TRANSLATIONS = {
   en: {
     title: 'Terms of Service | TheNexTools',
-    description: 'The terms of use for TheNexTools utility suite.',
+    description: 'Review the Terms of Service for TheNexTools browser utilities and NexData Recovery desktop software, including licensing and usage terms.',
     h1: 'Terms of Service',
     lastUpdated: 'Last updated:',
     localeString: 'en-US',
@@ -256,6 +256,7 @@ export async function generateMetadata({ params }) {
       type: 'website',
       siteName: 'TheNexTools',
       locale: ogLocales[lang] || 'en_US',
+      url: `https://thenextools.com/${lang}/terms`,
       images: [
         {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
@@ -283,7 +284,7 @@ export default async function TermsPage({ params }) {
     <main className="container" style={{ paddingTop: 'calc(var(--nav-h) + 4rem)', paddingBottom: '6rem', maxWidth: '800px' }}>
       <header style={{ marginBottom: '3rem' }}>
         <h1>{t.h1}</h1>
-        <p className="text-muted">{t.lastUpdated} {new Date().toLocaleDateString(t.localeString)}</p>
+        <p className="text-muted">{t.lastUpdated} {new Date('2026-05-20T00:00:00Z').toLocaleDateString(t.localeString)}</p>
       </header>
 
       <section className="text-content" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>

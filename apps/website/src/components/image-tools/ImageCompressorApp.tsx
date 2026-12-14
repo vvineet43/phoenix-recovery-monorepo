@@ -223,9 +223,9 @@ export function ImageCompressorApp({ hideHeader }: { hideHeader?: boolean }) {
       <div className="tool-container">
         {!hideHeader && (
           <header className="tool-header">
-            <div className="tool-badge">NexCompress — Local &amp; Private</div>
+            <div className="tool-badge">NexCompress: Local &amp; Private</div>
             <h1>Image Compressor</h1>
-            <p>Compress JPG, PNG, and WebP images entirely in your browser. Adjust quality, choose a format, compare results, and download — nothing leaves your device.</p>
+            <p>Compress JPG, PNG, and WebP images entirely in your browser. Adjust quality, choose a format, compare results, and download. Nothing leaves your device.</p>
           </header>
         )}
 
@@ -354,11 +354,11 @@ export function ImageCompressorApp({ hideHeader }: { hideHeader?: boolean }) {
                       <div className="compare-grid">
                         <div>
                           <img src={img.previewUrl} alt="original" />
-                          <p className="compare-label">Original — {formatBytes(img.originalSize)}</p>
+                          <p className="compare-label">Original: {formatBytes(img.originalSize)}</p>
                         </div>
                         <div>
-                          <img src={img.compressedPreviewUrl} alt="compressed" style={{ border: '2px solid #86efac' }} />
-                          <p className="compare-label compressed">Compressed — {formatBytes(img.compressedSize)} ({savings(img.originalSize, img.compressedSize)})</p>
+                          <img src={img.compressedPreviewUrl} alt="compressed" style={{ border: '2px solid #0f172a' }} />
+                          <p className="compare-label compressed">Compressed: {formatBytes(img.compressedSize)} ({savings(img.originalSize, img.compressedSize)})</p>
                         </div>
                       </div>
                     )}

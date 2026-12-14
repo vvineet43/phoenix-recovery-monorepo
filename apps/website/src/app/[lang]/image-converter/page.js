@@ -5,16 +5,16 @@ import { getDictionary } from '@/dictionaries';
 
 const TRANSLATIONS = {
   en: {
-    title: 'Image Format Converter — JPG to WebP, PNG to JPG, Locally | TheNexTools',
-    description: 'Convert images between JPG, PNG, and WebP without uploading them. Batch-convert entire folders, preserve transparency, and download as a ZIP — all in your browser.',
+    title: 'Image Converter: JPG, PNG & WebP Batch Tool | TheNexTools',
+    description: 'Convert JPG, PNG, and WebP images offline in your browser. Batch-convert folders, preserve transparency, and download as a ZIP with zero uploads.',
     steps: [
       { title: 'Select Files', desc: 'Select or drag raw images of any format into the workspace.' },
       { title: 'Select Format', desc: 'Choose output format (JPG, PNG, WebP) and define quality options.' },
       { title: 'Batch Export', desc: 'Click convert and download the converted files as a clean ZIP package.' }
     ],
-    badge: 'NexConvert — Local & Private',
+    badge: 'NexConvert: Local & Private',
     h1: 'Stop uploading images just to change the format.',
-    p1: 'You have a folder of PNGs that need to be WebP for your website. Or a batch of WebPs that a client needs as JPEGs. Every online converter wants you to upload them one at a time, wait, download, repeat. NexConvert handles the whole folder at once — locally, in your browser, with no queue and no file size cap.',
+    p1: 'You have a folder of PNGs that need to be WebP for your website. Or a batch of WebPs that a client needs as JPEGs. Every online converter wants you to upload them one at a time, wait, download, repeat. NexConvert handles the whole folder at once, locally, in your browser, with no queue and no file size cap.',
     schemaTitle: 'NexConvert Image Converter',
     schemaHome: 'Home',
     schemaToolkit: 'Image Toolkit',
@@ -23,11 +23,11 @@ const TRANSLATIONS = {
     diffTitle: 'How it works',
     diffDesc: 'Your browser already knows how to decode and re-encode images through the Canvas API. NexConvert just gives you a proper interface for it.',
     feat1Title: 'Every format combination',
-    feat1Desc: 'JPG to WebP, PNG to JPG, WebP to PNG — any direction. Drop a mixed folder and convert everything to one target format in a single operation. Adjust quality for JPG and WebP output with a slider.',
+    feat1Desc: 'JPG to WebP, PNG to JPG, WebP to PNG, any direction. Drop a mixed folder and convert everything to one target format in a single operation. Adjust quality for JPG and WebP output with a slider.',
     feat2Title: 'Transparency handled correctly',
     feat2Desc: 'Converting to PNG? Alpha channels are preserved exactly. You won\'t end up with a white rectangle where your transparent logo used to be. Converting from PNG to JPG? The background is filled cleanly instead of turning black.',
     feat3Title: 'No upload, no sign-up, no daily limit',
-    feat3Desc: 'Most free converters cap at 5MB or 20 files per day. NexConvert has no limits because there\'s no server involved — it\'s just your CPU doing the work. The only practical ceiling is your browser\'s available memory.',
+    feat3Desc: 'Most free converters cap at 5MB or 20 files per day. NexConvert has no limits because there\'s no server involved, it\'s just your CPU doing the work. The only practical ceiling is your browser\'s available memory.',
     feat4Title: 'Works offline after first visit',
     feat4Desc: 'NexConvert is a Progressive Web App. Load it once, and it works without an internet connection going forward. Pin it to your dock or home screen and it behaves like a native app.',
     faqTitle: 'Frequently Asked Questions',
@@ -45,16 +45,16 @@ const TRANSLATIONS = {
     ctaButton: 'Back to Tool'
   },
   es: {
-    title: 'Convertidor de Formatos de Imagen — JPG a WebP, PNG a JPG, Localmente | TheNexTools',
+    title: 'Convertidor de Formatos de Imagen: JPG a WebP, PNG a JPG, Localmente | TheNexTools',
     description: 'Convierte imágenes entre JPG, PNG y WebP sin subirlas. Convierte carpetas enteras por lotes, conserva la transparencia y descarga en ZIP.',
     steps: [
       { title: 'Seleccionar Archivos', desc: 'Selecciona o arrastra imágenes sin procesar de cualquier formato al espacio de trabajo.' },
       { title: 'Elegir Formato', desc: 'Elige el formato de salida (JPG, PNG, WebP) y define las opciones de calidad.' },
       { title: 'Exportar en Lote', desc: 'Haz clic en convertir y descarga los archivos convertidos como un paquete ZIP limpio.' }
     ],
-    badge: 'NexConvert — Local y Privado',
+    badge: 'NexConvert: Local y Privado',
     h1: 'Deja de subir imágenes solo para cambiar el formato.',
-    p1: 'Tienes una carpeta de imágenes PNG que deben ser WebP para tu web. O un lote de WebP que un cliente necesita en JPEG. Todos los convertidores online te piden que las subas de una en una, esperes y descargues. NexConvert maneja toda la carpeta a la vez — localmente, en tu navegador, sin colas ni límites de tamaño.',
+    p1: 'Tienes una carpeta de imágenes PNG que deben ser WebP para tu web. O un lote de WebP que un cliente necesita en JPEG. Todos los convertidores online te piden que las subas de una en una, esperes y descargues. NexConvert maneja toda la carpeta a la vez, localmente, en tu navegador, sin colas ni límites de tamaño.',
     schemaTitle: 'NexConvert Convertidor de Formatos',
     schemaHome: 'Inicio',
     schemaToolkit: 'NexImage Toolkit',
@@ -85,16 +85,16 @@ const TRANSLATIONS = {
     ctaButton: 'Volver a la herramienta'
   },
   pt: {
-    title: 'Conversor de Formatos de Imagem — JPG para WebP, PNG para JPG, Localmente | TheNexTools',
-    description: 'Converta imagens entre JPG, PNG e WebP sem fazer upload. Converta pastas inteiras em lote, preserve a transparência e baixe como ZIP — tudo no seu navegador.',
+    title: 'Conversor de Formatos de Imagem: JPG para WebP, PNG para JPG, Localmente | TheNexTools',
+    description: 'Converta imagens entre JPG, PNG e WebP sem fazer upload. Converta pastas inteiras em lote, preserve a transparência e baixe como ZIP, tudo no seu navegador.',
     steps: [
       { title: 'Selecionar Arquivos', desc: 'Selecione ou arraste imagens brutas de qualquer formato para o espaço de trabalho.' },
       { title: 'Selecionar Formato', desc: 'Escolha o formato de saída (JPG, PNG, WebP) e defina as opções de qualidade.' },
       { title: 'Exportar em Lote', desc: 'Clique em converter e baixe os arquivos convertidos como um pacote ZIP limpo.' }
     ],
-    badge: 'NexConvert — Local e Privado',
+    badge: 'NexConvert: Local e Privado',
     h1: 'Pare de enviar imagens apenas para alterar o formato.',
-    p1: 'Você tem uma pasta de PNGs que precisam ser WebP para o seu site. Ou um lote de WebPs que um cliente precisa como JPEGs. Cada conversor online quer que você os envie um de cada vez, espere, baixe, repita. NexConvert lida com a pasta inteira de uma vez — localmente, em seu navegador, sem fila e sem limite de tamanho de arquivo.',
+    p1: 'Você tem uma pasta de PNGs que precisam ser WebP para o seu site. Ou um lote de WebPs que um cliente precisa como JPEGs. Cada conversor online quer que você os envie um de cada vez, espere, baixe, repita. NexConvert lida com a pasta inteira de uma vez, localmente, em seu navegador, sem fila e sem limite de tamanho de arquivo.',
     schemaTitle: 'Conversor de Imagem NexConvert',
     schemaHome: 'Início',
     schemaToolkit: 'NexImage Toolkit',
@@ -103,11 +103,11 @@ const TRANSLATIONS = {
     diffTitle: 'Como funciona',
     diffDesc: 'Seu navegador já sabe decodificar e recodificar imagens por meio da API Canvas. NexConvert apenas fornece uma interface adequada para isso.',
     feat1Title: 'Todas as combinações de formatos',
-    feat1Desc: 'JPG para WebP, PNG para JPG, WebP para PNG — qualquer direção. Solte uma pasta mista e converta tudo para um formato de destino em uma única operação. Ajuste a qualidade para saída JPG e WebP com um controle deslizante.',
+    feat1Desc: 'JPG para WebP, PNG para JPG, WebP para PNG, qualquer direção. Solte uma pasta mista e converta tudo para um formato de destino em uma única operação. Ajuste a qualidade para saída JPG e WebP com um controle deslizante.',
     feat2Title: 'Transparência tratada corretamente',
     feat2Desc: 'Convertendo para PNG? Os canais alfa são preservados exatamente. Você não terminará com um retângulo branco onde costumava ficar seu logotipo transparente. Convertendo de PNG para JPG? O fundo é preenchido de forma limpa com branco.',
     feat3Title: 'Sem upload, sem registro, sem limite diário',
-    feat3Desc: 'A maioria dos conversores gratuitos limita você a 5 MB ou 20 arquivos por dia. NexConvert não tem limites porque não há servidor envolvido — é apenas a sua CPU fazendo o trabalho.',
+    feat3Desc: 'A maioria dos conversores gratuitos limita você a 5 MB ou 20 arquivos por dia. NexConvert não tem limites porque não há servidor envolvido, é apenas a sua CPU fazendo o trabalho.',
     feat4Title: 'Funciona offline após a primeira visita',
     feat4Desc: 'NexConvert é um Progressive Web App (PWA). Carregue-o uma vez e ele funcionará sem conexão com a internet de agora em diante. Adicione-o ao seu dock ou tela inicial.',
     faqTitle: 'Perguntas Frecuentes',
@@ -125,7 +125,7 @@ const TRANSLATIONS = {
     ctaButton: 'Voltar à Ferramenta'
   },
   fr: {
-      "title": "Convertisseur de Format d'Image — JPG en WebP, PNG en JPG Localement | TheNexTools",
+      "title": "Convertisseur de Format d'Image, JPG en WebP, PNG en JPG Localement | TheNexTools",
       "description": "Convertissez des images entre JPG, PNG et WebP sans les téléverser. Conversion par lots, transparence préservée et téléchargement ZIP dans votre navigateur.",
       "steps": [
           {
@@ -141,9 +141,9 @@ const TRANSLATIONS = {
               "desc": "Cliquez sur convertir et téléchargez les fichiers convertis dans une archive ZIP."
           }
       ],
-      "badge": "NexConvert — Local et Privé",
+      "badge": "NexConvert, Local et Privé",
       "h1": "Arrêtez d'envoyer vos images juste pour changer leur format.",
-      "p1": "Convertissez un dossier entier de PNG en WebP ou de WebP en JPEG d'un seul coup — localement dans votre navigateur, sans file d'attente et sans limite de taille.",
+      "p1": "Convertissez un dossier entier de PNG en WebP ou de WebP en JPEG d'un seul coup, localement dans votre navigateur, sans file d'attente et sans limite de taille.",
       "schemaTitle": "Convertisseur d'Images NexConvert",
       "schemaHome": "Accueil",
       "schemaToolkit": "Boîte à Outils Image",
@@ -152,7 +152,7 @@ const TRANSLATIONS = {
       "diffTitle": "Comment ça marche",
       "diffDesc": "Votre navigateur sait déjà décoder et ré-encoder des images via l'API Canvas. NexConvert vous offre une interface rapide et privée.",
       "feat1Title": "Toutes les combinaisons de formats",
-      "feat1Desc": "JPG vers WebP, PNG vers JPG, WebP vers PNG — dans tous les sens. Ajustez la qualité pour JPG et WebP.",
+      "feat1Desc": "JPG vers WebP, PNG vers JPG, WebP vers PNG, dans tous les sens. Ajustez la qualité pour JPG et WebP.",
       "feat2Title": "Transparence gérée correctement",
       "feat2Desc": "Les canaux alpha sont préservés vers PNG et WebP, et remplis proprement en blanc lors d'une conversion vers JPEG.",
       "feat3Title": "Sans envoi, sans inscription, sans limite quotidienne",
@@ -174,7 +174,7 @@ const TRANSLATIONS = {
       "ctaButton": "Retour à l'outil"
   },
   de: {
-      "title": "Bildformat-Konverter — JPG zu WebP, PNG zu JPG Lokal | TheNexTools",
+      "title": "Bildformat-Konverter, JPG zu WebP, PNG zu JPG Lokal | TheNexTools",
       "description": "Konvertieren Sie Bilder zwischen JPG, PNG und WebP ohne Upload. Ganze Ordner stapelweise umwandeln, Transparenz erhalten und als ZIP herunterladen.",
       "steps": [
           {
@@ -190,9 +190,9 @@ const TRANSLATIONS = {
               "desc": "Klicken Sie auf Konvertieren und laden Sie alle Dateien als ZIP-Paket herunter."
           }
       ],
-      "badge": "NexConvert — Lokal & Privat",
+      "badge": "NexConvert, Lokal & Privat",
       "h1": "Laden Sie Bilder nicht mehr hoch, nur um das Format zu ändern.",
-      "p1": "Wandeln Sie ganze Ordner von PNGs in WebP oder WebP in JPEG auf einmal um — lokal in Ihrem Browser, ohne Warteschlange und ohne Dateigrößenlimit.",
+      "p1": "Wandeln Sie ganze Ordner von PNGs in WebP oder WebP in JPEG auf einmal um, lokal in Ihrem Browser, ohne Warteschlange und ohne Dateigrößenlimit.",
       "schemaTitle": "NexConvert Bildkonverter",
       "schemaHome": "Startseite",
       "schemaToolkit": "Bild-Toolkit",
@@ -201,11 +201,11 @@ const TRANSLATIONS = {
       "diffTitle": "Wie es funktioniert",
       "diffDesc": "Ihr Browser kann Bilder über die Canvas-API bereits dekodieren und neu kodieren. NexConvert bietet Ihnen dafür die optimale Oberfläche.",
       "feat1Title": "Jede Formatkombination",
-      "feat1Desc": "JPG zu WebP, PNG zu JPG, WebP zu PNG — in jede Richtung, inklusive Qualitätsregler.",
+      "feat1Desc": "JPG zu WebP, PNG zu JPG, WebP zu PNG, in jede Richtung, inklusive Qualitätsregler.",
       "feat2Title": "Transparenz sauber verarbeitet",
       "feat2Desc": "Alphakanäle bleiben bei PNG und WebP erhalten; beim Export nach JPG wird der Hintergrund sauber weiß gefüllt.",
       "feat3Title": "Kein Upload, keine Anmeldung, kein Tageslimit",
-      "feat3Desc": "Keine künstlichen Beschränkungen — Ihre lokale CPU übernimmt die Verarbeitung.",
+      "feat3Desc": "Keine künstlichen Beschränkungen, Ihre lokale CPU übernimmt die Verarbeitung.",
       "feat4Title": "Funktioniert offline nach dem ersten Besuch",
       "feat4Desc": "Als Progressive Web App funktioniert NexConvert nach dem ersten Laden auch ohne Internetverbindung.",
       "faqTitle": "Häufig gestellte Fragen",
@@ -223,7 +223,7 @@ const TRANSLATIONS = {
       "ctaButton": "Zurück zum Tool"
   },
   nl: {
-      "title": "Afbeeldingsformaat Converter — JPG naar WebP, PNG naar JPG Lokaal | TheNexTools",
+      "title": "Afbeeldingsformaat Converter, JPG naar WebP, PNG naar JPG Lokaal | TheNexTools",
       "description": "Converteer afbeeldingen tussen JPG, PNG en WebP zonder uploaden. Batch-converteer mappen, behoud transparantie en download als ZIP in uw browser.",
       "steps": [
           {
@@ -239,9 +239,9 @@ const TRANSLATIONS = {
               "desc": "Klik op converteren en download de geconverteerde bestanden als ZIP-pakket."
           }
       ],
-      "badge": "NexConvert — Lokaal & Privé",
+      "badge": "NexConvert, Lokaal & Privé",
       "h1": "Stop met het uploaden van afbeeldingen alleen om het formaat te wijzigen.",
-      "p1": "Converteer een hele map PNG's naar WebP of WebP's naar JPEG in één keer — lokaal in uw browser, zonder wachtrij en zonder limiet.",
+      "p1": "Converteer een hele map PNG's naar WebP of WebP's naar JPEG in één keer, lokaal in uw browser, zonder wachtrij en zonder limiet.",
       "schemaTitle": "NexConvert Afbeelding Converter",
       "schemaHome": "Home",
       "schemaToolkit": "Afbeelding Toolkit",
@@ -250,11 +250,11 @@ const TRANSLATIONS = {
       "diffTitle": "Hoe het werkt",
       "diffDesc": "Uw browser kan afbeeldingen al decoderen en hercoderen via de Canvas API. NexConvert biedt hier een snelle interface voor.",
       "feat1Title": "Elke formaatcombinatie",
-      "feat1Desc": "JPG naar WebP, PNG naar JPG, WebP naar PNG — elke richting met instelbare kwaliteit.",
+      "feat1Desc": "JPG naar WebP, PNG naar JPG, WebP naar PNG, elke richting met instelbare kwaliteit.",
       "feat2Title": "Transparantie correct afgehandeld",
       "feat2Desc": "Alfakanaal blijft behouden bij PNG en WebP, en wordt netjes wit gevuld bij conversie naar JPG.",
       "feat3Title": "Geen upload, geen registratie, geen dagelijkse limiet",
-      "feat3Desc": "Geen limiet van 5 MB of 20 bestanden per dag — uw eigen CPU doet het werk.",
+      "feat3Desc": "Geen limiet van 5 MB of 20 bestanden per dag, uw eigen CPU doet het werk.",
       "feat4Title": "Werkt offline na eerste bezoek",
       "feat4Desc": "NexConvert is een Progressive Web App die na één keer laden zonder internet werkt.",
       "faqTitle": "Veelgestelde Vragen",
@@ -272,7 +272,7 @@ const TRANSLATIONS = {
       "ctaButton": "Terug naar Tool"
   },
   it: {
-      "title": "Convertitore Formato Immagine — Da JPG a WebP, da PNG a JPG Localmente | TheNexTools",
+      "title": "Convertitore Formato Immagine, Da JPG a WebP, da PNG a JPG Localmente | TheNexTools",
       "description": "Converti immagini tra JPG, PNG e WebP senza caricarle. Converti intere cartelle in batch, preserva la trasparenza e scarica in ZIP nel browser.",
       "steps": [
           {
@@ -288,9 +288,9 @@ const TRANSLATIONS = {
               "desc": "Clicca su converti e scarica i file convertiti in un pacchetto ZIP."
           }
       ],
-      "badge": "NexConvert — Locale e Privato",
+      "badge": "NexConvert, Locale e Privato",
       "h1": "Smetti di caricare immagini solo per cambiarne il formato.",
-      "p1": "Converti un'intera cartella di PNG in WebP o di WebP in JPEG in una sola volta — localmente nel tuo browser, senza code e senza limiti di dimensione.",
+      "p1": "Converti un'intera cartella di PNG in WebP o di WebP in JPEG in una sola volta, localmente nel tuo browser, senza code e senza limiti di dimensione.",
       "schemaTitle": "Convertitore Immagini NexConvert",
       "schemaHome": "Home",
       "schemaToolkit": "Toolkit Immagini",
@@ -299,7 +299,7 @@ const TRANSLATIONS = {
       "diffTitle": "Come funziona",
       "diffDesc": "Il tuo browser sa già come decodificare e ricodificare immagini tramite l'API Canvas. NexConvert ti offre un'interfaccia completa per farlo.",
       "feat1Title": "Ogni combinazione di formato",
-      "feat1Desc": "Da JPG a WebP, da PNG a JPG, da WebP a PNG — in qualsiasi direzione con controllo qualità.",
+      "feat1Desc": "Da JPG a WebP, da PNG a JPG, da WebP a PNG, in qualsiasi direzione con controllo qualità.",
       "feat2Title": "Trasparenza gestita correttamente",
       "feat2Desc": "I canali alfa sono preservati in PNG e WebP, e riempiti di bianco pulito quando convertiti in JPG.",
       "feat3Title": "Nessun upload, nessuna registrazione, nessun limite giornaliero",
@@ -321,7 +321,7 @@ const TRANSLATIONS = {
       "ctaButton": "Torna allo Strumento"
   },
   ja: {
-      "title": "画像フォーマット変換 — JPGからWebP、PNGからJPGへローカル変換 | TheNexTools",
+      "title": "画像フォーマット変換, JPGからWebP、PNGからJPGへローカル変換 | TheNexTools",
       "description": "画像をアップロードせずにJPG、PNG、WebP間で相互変換。フォルダ一括変換、透過保持、ZIPダウンロードにブラウザ内で対応。",
       "steps": [
           {
@@ -337,7 +337,7 @@ const TRANSLATIONS = {
               "desc": "変換をクリックし、変換されたファイルをZIPパッケージとしてダウンロードします。"
           }
       ],
-      "badge": "NexConvert — ローカル＆プライベート",
+      "badge": "NexConvert, ローカル＆プライベート",
       "h1": "フォーマット変更のためだけに画像をアップロードするのはやめましょう。",
       "p1": "フォルダ内のPNGをWebPへ、またはWebPをJPEGへ一括変換。ブラウザ内でローカル処理されるため、待ち時間やファイルサイズ制限はありません。",
       "schemaTitle": "NexConvert 画像コンバーター",
@@ -370,7 +370,7 @@ const TRANSLATIONS = {
       "ctaButton": "ツールに戻る"
   },
   hi: {
-      "title": "इमेज फ़ॉर्मेट कन्वर्टर — JPG से WebP, PNG से JPG लोकली बदलें | TheNexTools",
+      "title": "इमेज फ़ॉर्मेट कन्वर्टर, JPG से WebP, PNG से JPG लोकली बदलें | TheNexTools",
       "description": "अपलोड किए बिना JPG, PNG और WebP के बीच इमेज बदलें। पूरे फ़ोल्डर को बैच में कन्वर्ट करें, पारदर्शिता बनाए रखें और ZIP के रूप में डाउनलोड करें।",
       "steps": [
           {
@@ -386,7 +386,7 @@ const TRANSLATIONS = {
               "desc": "कन्वर्ट पर क्लिक करें और परिवर्तित फ़ाइलों को ZIP पैकेज के रूप में डाउनलोड करें।"
           }
       ],
-      "badge": "NexConvert — लोकल और प्राइवेट",
+      "badge": "NexConvert, लोकल और प्राइवेट",
       "h1": "केवल फ़ॉर्मेट बदलने के लिए इमेज अपलोड करना बंद करें।",
       "p1": "अपने ब्राउज़र में स्थानीय रूप से बिना किसी कतार और बिना फ़ाइल आकार सीमा के पूरे फ़ोल्डर को एक साथ PNG से WebP या JPG में बदलें।",
       "schemaTitle": "NexConvert इमेज कन्वर्टर",
@@ -397,11 +397,11 @@ const TRANSLATIONS = {
       "diffTitle": "यह कैसे काम करता है",
       "diffDesc": "आपका ब्राउज़र Canvas API के माध्यम से इमेज को डिकोड और री-एनकोड करता है।",
       "feat1Title": "हर फ़ॉर्मेट संयोजन",
-      "feat1Desc": "JPG से WebP, PNG से JPG, WebP से PNG — किसी भी दिशा में कन्वर्ट करें।",
+      "feat1Desc": "JPG से WebP, PNG से JPG, WebP से PNG, किसी भी दिशा में कन्वर्ट करें।",
       "feat2Title": "पारदर्शिता का सही प्रबंधन",
       "feat2Desc": "PNG और WebP में अल्फा चैनल सुरक्षित रहते हैं, और JPG में बदलते समय पृष्ठभूमि साफ सफेद रंग से भर जाती है।",
       "feat3Title": "कोई अपलोड नहीं, कोई साइन-अप नहीं, कोई दैनिक सीमा नहीं",
-      "feat3Desc": "कोई सर्वर शामिल नहीं है — केवल आपका CPU काम करता है।",
+      "feat3Desc": "कोई सर्वर शामिल नहीं है, केवल आपका CPU काम करता है।",
       "feat4Title": "पहली बार खोलने के बाद ऑफ़लाइन काम करता है",
       "feat4Desc": "NexConvert एक PWA है जो एक बार लोड होने के बाद बिना इंटरनेट के काम करता है।",
       "faqTitle": "अक्सर पूछे जाने वाले प्रश्न",
@@ -419,7 +419,7 @@ const TRANSLATIONS = {
       "ctaButton": "टूल पर वापस जाएं"
   },
   tr: {
-      "title": "Görsel Format Dönüştürücü — JPG'den WebP'ye, PNG'den JPG'ye Yerel Dönüşüm | TheNexTools",
+      "title": "Görsel Format Dönüştürücü, JPG'den WebP'ye, PNG'den JPG'ye Yerel Dönüşüm | TheNexTools",
       "description": "Görselleri yüklemeden JPG, PNG ve WebP arasında dönüştürün. Klasörleri topluca dönüştürün, şeffaflığı koruyun ve ZIP olarak indirin.",
       "steps": [
           {
@@ -435,9 +435,9 @@ const TRANSLATIONS = {
               "desc": "Dönüştür'e tıklayın ve dosyaları temiz bir ZIP paketi olarak indirin."
           }
       ],
-      "badge": "NexConvert — Yerel ve Gizli",
+      "badge": "NexConvert, Yerel ve Gizli",
       "h1": "Sadece format değiştirmek için görsellerinizi yüklemeyi bırakın.",
-      "p1": "Tüm klasörü tek seferde — yerel olarak tarayıcınızda, sıra beklemeden ve dosya boyutu sınırı olmadan dönüştürün.",
+      "p1": "Tüm klasörü tek seferde, yerel olarak tarayıcınızda, sıra beklemeden ve dosya boyutu sınırı olmadan dönüştürün.",
       "schemaTitle": "NexConvert Görsel Dönüştürücü",
       "schemaHome": "Ana Sayfa",
       "schemaToolkit": "Görsel Araç Seti",
@@ -446,7 +446,7 @@ const TRANSLATIONS = {
       "diffTitle": "Nasıl çalışır",
       "diffDesc": "Tarayıcınız Canvas API aracılığıyla görselleri yerel olarak çözer ve hedef formatta yeniden kodlar.",
       "feat1Title": "Her format kombinasyonu",
-      "feat1Desc": "JPG'den WebP'ye, PNG'den JPG'ye, WebP'den PNG'ye — her yönde dönüşüm.",
+      "feat1Desc": "JPG'den WebP'ye, PNG'den JPG'ye, WebP'den PNG'ye, her yönde dönüşüm.",
       "feat2Title": "Şeffaflık doğru şekilde korunur",
       "feat2Desc": "PNG ve WebP dönüşümlerinde alfa kanalları korunur; JPG dönüşümünde arka plan temiz beyazla doldurulur.",
       "feat3Title": "Yükleme yok, kayıt yok, günlük sınır yok",
@@ -468,7 +468,7 @@ const TRANSLATIONS = {
       "ctaButton": "Araca Dön"
   },
   sw: {
-      "title": "Kibadilisha Umbizo la Picha — JPG kwenda WebP, PNG kwenda JPG Ndani ya Kifaa | TheNexTools",
+      "title": "Kibadilisha Umbizo la Picha, JPG kwenda WebP, PNG kwenda JPG Ndani ya Kifaa | TheNexTools",
       "description": "Badilisha picha kati ya JPG, PNG, na WebP bila kuzipakia. Badilisha folda nzima kwa pamoja, hifadhi uwazi, na pakua kama ZIP kwenye kivinjari chako.",
       "steps": [
           {
@@ -484,9 +484,9 @@ const TRANSLATIONS = {
               "desc": "Bofya badilisha na upakue faili zilizobadilishwa kama kifurushi cha ZIP."
           }
       ],
-      "badge": "NexConvert — Ndani na Faragha",
+      "badge": "NexConvert, Ndani na Faragha",
       "h1": "Acha kupakia picha ili tu kubadilisha umbizo.",
-      "p1": "NexConvert hushughulikia folda nzima kwa wakati mmoja — ndani ya kivinjari chako, bila foleni na bila kikomo cha ukubwa wa faili.",
+      "p1": "NexConvert hushughulikia folda nzima kwa wakati mmoja, ndani ya kivinjari chako, bila foleni na bila kikomo cha ukubwa wa faili.",
       "schemaTitle": "NexConvert Kibadilisha Picha",
       "schemaHome": "Nyumbani",
       "schemaToolkit": "Zana za Picha",
@@ -495,11 +495,11 @@ const TRANSLATIONS = {
       "diffTitle": "Jinsi inavyofanya kazi",
       "diffDesc": "Kivinjari chako hutumia Canvas API kusimbua na kusimba upya picha moja kwa moja kwenye kifaa chako.",
       "feat1Title": "Kila mchanganyiko wa umbizo",
-      "feat1Desc": "JPG kwenda WebP, PNG kwenda JPG, WebP kwenda PNG — mwelekeo wowote.",
+      "feat1Desc": "JPG kwenda WebP, PNG kwenda JPG, WebP kwenda PNG, mwelekeo wowote.",
       "feat2Title": "Uwazi unashughulikiwa ipasavyo",
       "feat2Desc": "Uwazi huhifadhiwa kwenye PNG na WebP, na hujazwa rangi nyeupe safi unapobadilisha kwenda JPG.",
       "feat3Title": "Hakuna kupakia, hakuna kujisajili, hakuna kikomo cha kila siku",
-      "feat3Desc": "Hakuna seva inayohusika — ni CPU yako pekee inayofanya kazi.",
+      "feat3Desc": "Hakuna seva inayohusika, ni CPU yako pekee inayofanya kazi.",
       "feat4Title": "Inafanya kazi nje ya mtandao baada ya ziara ya kwanza",
       "feat4Desc": "NexConvert ni PWA inayofanya kazi bila mtandao baada ya kufunguliwa mara moja.",
       "faqTitle": "Maswali Yanayoulizwa Mara kwa Mara",
@@ -517,7 +517,7 @@ const TRANSLATIONS = {
       "ctaButton": "Rudi kwenye Zana"
   },
   bn: {
-      "title": "ইমেজ ফরম্যাট কনভার্টার — লোকালি JPG থেকে WebP, PNG থেকে JPG | TheNexTools",
+      "title": "ইমেজ ফরম্যাট কনভার্টার, লোকালি JPG থেকে WebP, PNG থেকে JPG | TheNexTools",
       "description": "আপলোড ছাড়াই JPG, PNG এবং WebP-এর মধ্যে ছবি রূপান্তর করুন। পুরো ফোল্ডার ব্যাচ কনভার্ট করুন, ট্রান্সপারেন্সি বজায় রাখুন এবং ZIP হিসেবে ডাউনলোড করুন।",
       "steps": [
           {
@@ -533,9 +533,9 @@ const TRANSLATIONS = {
               "desc": "কনভার্ট ক্লিক করুন এবং রূপান্তরিত ফাইলগুলো ZIP প্যাকেজ হিসেবে ডাউনলোড করুন।"
           }
       ],
-      "badge": "NexConvert — লোকাল ও প্রাইভেট",
+      "badge": "NexConvert, লোকাল ও প্রাইভেট",
       "h1": "শুধু ফরম্যাট পরিবর্তনের জন্য ছবি আপলোড করা বন্ধ করুন।",
-      "p1": "NexConvert পুরো ফোল্ডার একসাথে প্রসেস করে — সরাসরি আপনার ব্রাউজারে, কোনো কিউ বা ফাইল সাইজ লিমিট ছাড়াই।",
+      "p1": "NexConvert পুরো ফোল্ডার একসাথে প্রসেস করে, সরাসরি আপনার ব্রাউজারে, কোনো কিউ বা ফাইল সাইজ লিমিট ছাড়াই।",
       "schemaTitle": "NexConvert ইমেজ কনভার্টার",
       "schemaHome": "হোম",
       "schemaToolkit": "ইমেজ টুলকিট",
@@ -544,11 +544,11 @@ const TRANSLATIONS = {
       "diffTitle": "এটি কীভাবে কাজ করে",
       "diffDesc": "আপনার ব্রাউজার Canvas API-এর মাধ্যমে লোকালি ছবি ডিকোড এবং পুনরায় এনকোড করে।",
       "feat1Title": "সব ফরম্যাট কম্বিনেশন",
-      "feat1Desc": "JPG থেকে WebP, PNG থেকে JPG, WebP থেকে PNG — যেকোনো দিকে রূপান্তর করুন।",
+      "feat1Desc": "JPG থেকে WebP, PNG থেকে JPG, WebP থেকে PNG, যেকোনো দিকে রূপান্তর করুন।",
       "feat2Title": "ট্রান্সপারেন্সি সঠিকভাবে বজায় থাকে",
       "feat2Desc": "PNG ও WebP-তে আলফা চ্যানেল অক্ষুণ্ণ থাকে এবং JPG-তে রূপান্তরের সময় ব্যাকগ্রাউন্ড সাদা রঙে পূর্ণ হয়।",
       "feat3Title": "আপলোড নেই, সাইন-আপ নেই, দৈনিক লিমিট নেই",
-      "feat3Desc": "কোনো সার্ভার জড়িত নেই — আপনার লোকাল CPU সব কাজ করে।",
+      "feat3Desc": "কোনো সার্ভার জড়িত নেই, আপনার লোকাল CPU সব কাজ করে।",
       "feat4Title": "প্রথমবার ভিজিটের পর অফলাইনে কাজ করে",
       "feat4Desc": "NexConvert একটি PWA যা একবার লোড হলে ইন্টারনেট ছাড়াই কাজ করে।",
       "faqTitle": "সচরাচর জিজ্ঞাসিত প্রশ্নাবলী",

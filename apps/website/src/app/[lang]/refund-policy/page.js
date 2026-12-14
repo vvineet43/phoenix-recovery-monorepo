@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { AlertTriangle } from 'lucide-react';
 import { locales, ogLocales } from '@/lib/i18n-config';
 
 const TRANSLATIONS = {
@@ -13,7 +14,7 @@ const TRANSLATIONS = {
     sec2Desc: 'To be eligible for a refund, <strong>all</strong> of the following conditions must be met:',
     sec2Li1: 'The refund request is submitted <strong>within 10 days</strong> of the original purchase date.',
     sec2Li2: 'You provide clear evidence that the software is malfunctioning, such as a <strong>screenshot or screen recording</strong> showing the error or crash.',
-    sec2Li3: 'The issue is a genuine software defect — not an inherent limitation of data recovery technology (see exclusions below).',
+    sec2Li3: 'The issue is a genuine software defect: not an inherent limitation of data recovery technology (see exclusions below).',
     sec3Title: 'What Is NOT Eligible for a Refund',
     sec3Desc: 'Recovery depends on the physical state of your drive. These situations are <strong>not</strong> software bugs and are <strong>not</strong> covered by our refund policy:',
     sec3Li1: '<strong>Overwritten data:</strong> Once new data has been written to the same disk sectors after deletion, the original files are permanently destroyed. No software can recover overwritten data.',
@@ -24,7 +25,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Unsupported file formats:</strong> NexData recovers files by matching known binary signatures. Proprietary or extremely rare formats may not be supported.',
     sec3Li7: '<strong>Partial or corrupted recovery results:</strong> Recovered files are not always 100% intact. Partial recovery of some files from a damaged or overwritten drive is expected behavior, not a defect.',
     sec4Title: 'How to Request a Refund',
-    sec4Li1: 'Email <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> with the subject: <strong>&quot;Refund Request — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Email <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> with the subject: <strong>&quot;Refund Request: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Include your <strong>order confirmation email</strong> or <strong>license key</strong> for verification.',
     sec4Li3: 'Attach a <strong>screenshot or screen recording</strong> clearly showing the issue you are experiencing.',
     sec4Li4: 'Briefly describe the problem and the steps you took before encountering it.',
@@ -32,7 +33,7 @@ const TRANSLATIONS = {
     sec5Desc: 'We aim to review all refund requests within <strong>3 business days</strong>. If approved, the refund will be processed to your original payment method within 5 to 10 business days, depending on your bank or payment provider.',
     sec6Title: 'Important Notes',
     sec6Li1: 'Refund requests submitted <strong>after 10 days</strong> from the purchase date will not be accepted.',
-    sec6Li2: 'We strongly recommend using the <strong>Free Version</strong> first — it allows unlimited scanning and full file previews so you can verify that your data is recoverable <em>before</em> purchasing a Pro license.',
+    sec6Li2: 'We strongly recommend using the <strong>Free Version</strong> first: it allows unlimited scanning and full file previews so you can verify that your data is recoverable <em>before</em> purchasing a Pro license.',
     sec6Li3: 'Once a refund is approved, your license key will be deactivated.',
     sec7Title: 'Contact',
     sec7Desc: 'For any questions regarding this policy, write to us at '
@@ -59,7 +60,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Formats de fichiers non pris en charge :</strong> NexData récupère les fichiers en identifiant des signatures binaires connues. Les formats propriétaires ou extrêmement rares peuvent ne pas être pris en charge.',
     sec3Li7: '<strong>Résultats de récupération partiels ou corrompus :</strong> Les fichiers récupérés ne sont pas toujours intacts à 100 %. La récupération partielle sur un disque endommagé ou réécrit est un comportement normal et non un défaut.',
     sec4Title: 'Comment demander un remboursement',
-    sec4Li1: 'Envoyez un e-mail à <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> avec pour objet : <strong>&quot;Demande de remboursement — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Envoyez un e-mail à <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> avec pour objet : <strong>&quot;Demande de remboursement: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Incluez votre <strong>e-mail de confirmation de commande</strong> ou votre <strong>clé de licence</strong> pour vérification.',
     sec4Li3: 'Joignez une <strong>capture d\'écran ou un enregistrement d\'écran</strong> montrant clairement le problème rencontré.',
     sec4Li4: 'Décrivez brièvement le problème et les étapes effectuées avant de le rencontrer.',
@@ -94,7 +95,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>असमर्थित फ़ाइल प्रारूप:</strong> NexData ज्ञात बाइनरी सिग्नेचर का मिलान करके फ़ाइलों को रिकवर करता है। अत्यंत दुर्लभ प्रारूप समर्थित नहीं हो सकते हैं।',
     sec3Li7: '<strong>आंशिक या क्षतिग्रस्त रिकवरी परिणाम:</strong> क्षतिग्रस्त या ओवरराइट किए गए ड्राइव से कुछ फ़ाइलों की आंशिक रिकवरी अपेक्षित व्यवहार है, कोई दोष नहीं।',
     sec4Title: 'रिफंड का अनुरोध कैसे करें',
-    sec4Li1: '<a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> पर इस विषय के साथ ईमेल भेजें: <strong>&quot;Refund Request — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: '<a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> पर इस विषय के साथ ईमेल भेजें: <strong>&quot;Refund Request: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'सत्यापन के लिए अपना <strong>ऑर्डर पुष्टिकरण ईमेल</strong> या <strong>लाइसेंस कुंजी</strong> शामिल करें।',
     sec4Li3: 'अपनी समस्या को स्पष्ट रूप से दिखाने वाला एक <strong>स्क्रीनशॉट या स्क्रीन रिकॉर्डिंग</strong> संलग्न करें।',
     sec4Li4: 'समस्या और उससे पहले आपके द्वारा उठाए गए कदमों का संक्षेप में वर्णन करें।',
@@ -102,7 +103,7 @@ const TRANSLATIONS = {
     sec5Desc: 'हमारा लक्ष्य <strong>3 कार्य दिवसों</strong> के भीतर सभी रिफंड अनुरोधों की समीक्षा करना है। स्वीकृत होने पर, आपके बैंक या भुगतान प्रदाता के आधार पर 5 से 10 कार्य दिवसों के भीतर आपकी मूल भुगतान विधि में रिफंड प्रोसेस कर दिया जाएगा।',
     sec6Title: 'महत्वपूर्ण नोट्स',
     sec6Li1: 'खरीद तिथि से <strong>10 दिनों के बाद</strong> भेजे गए रिफंड अनुरोध स्वीकार नहीं किए जाएंगे।',
-    sec6Li2: 'हम पहले <strong>निःशुल्क संस्करण</strong> का उपयोग करने की दृढ़ता से सलाह देते हैं — यह असीमित स्कैनिंग और पूर्ण फ़ाइल पूर्वावलोकन की अनुमति देता है ताकि आप Pro लाइसेंस खरीदने से <em>पहले</em> सत्यापित कर सकें कि आपका डेटा रिकवर करने योग्य है।',
+    sec6Li2: 'हम पहले <strong>निःशुल्क संस्करण</strong> का उपयोग करने की दृढ़ता से सलाह देते हैं: यह असीमित स्कैनिंग और पूर्ण फ़ाइल पूर्वावलोकन की अनुमति देता है ताकि आप Pro लाइसेंस खरीदने से <em>पहले</em> सत्यापित कर सकें कि आपका डेटा रिकवर करने योग्य है।',
     sec6Li3: 'रिफंड स्वीकृत होने के बाद आपकी लाइसेंस कुंजी निष्क्रिय कर दी जाएगी।',
     sec7Title: 'संपर्क करें',
     sec7Desc: 'इस नीति के संबंध में किसी भी प्रश्न के लिए हमें यहाँ लिखें: '
@@ -129,7 +130,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Desteklenmeyen dosya biçimleri:</strong> NexData, bilinen ikili imzaları eşleştirerek dosyaları kurtarır. Özel veya çok nadir dosya biçimleri desteklenmeyebilir.',
     sec3Li7: '<strong>Kısmi veya bozuk kurtarma sonuçları:</strong> Hasarlı veya üzerine yazılmış bir sürücüden bazı dosyaların kısmen kurtarılması beklenen bir durumdur, bir yazılım kusuru değildir.',
     sec4Title: 'Nasıl İade Talebinde Bulunulur',
-    sec4Li1: '<a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> adresine şu konu başlığıyla bir e-posta gönderin: <strong>&quot;İade Talebi — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: '<a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> adresine şu konu başlığıyla bir e-posta gönderin: <strong>&quot;İade Talebi: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Doğrulama için <strong>sipariş onay e-postanızı</strong> veya <strong>lisans anahtarınızı</strong> ekleyin.',
     sec4Li3: 'Yaşadığınız sorunu açıkça gösteren bir <strong>ekran görüntüsü veya ekran kaydı</strong> ekleyin.',
     sec4Li4: 'Sorunu ve bu sorunla karşılaşmadan önce izlediğiniz adımları kısaca açıklayın.',
@@ -164,7 +165,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Formatos de archivo no compatibles:</strong> NexData recupera archivos haciendo coincidir firmas binarias conocidas. Es posible que no se admitan formatos propietarios o extremadamente raros.',
     sec3Li7: '<strong>Resultados de recuperación parciales o dañados:</strong> Los archivos recuperados no siempre están 100% intactos. La recuperación parcial de algunos archivos de un disco dañado o sobrescrito es el comportamiento esperado, no un defecto.',
     sec4Title: 'Cómo solicitar un reembolso',
-    sec4Li1: 'Envía un correo electrónico a <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> con el asunto: <strong>&quot;Solicitud de Reembolso — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Envía un correo electrónico a <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> con el asunto: <strong>&quot;Solicitud de Reembolso: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Incluye tu <strong>correo de confirmación de pedido</strong> o <strong>clave de licencia</strong> para verificación.',
     sec4Li3: 'Adjunta una <strong>captura de pantalla o grabación de pantalla</strong> que muestre claramente el problema que estás experimentando.',
     sec4Li4: 'Describe brevemente el problema y los pasos que realizaste antes de encontrarlo.',
@@ -188,7 +189,7 @@ const TRANSLATIONS = {
     sec2Desc: 'Para ser elegível para um reembolso, <strong>todas</strong> as seguintes condições devem ser atendidas:',
     sec2Li1: 'A solicitação de reembolso deve ser enviada <strong>dentro de 10 dias</strong> a partir da data de compra original.',
     sec2Li2: 'Você deve fornecer evidências claras de que o software está com defeito, como uma <strong>captura de tela ou gravação de tela</strong> mostrando o erro ou falha.',
-    sec2Li3: 'O problema deve ser um defeito genuíno do software — não uma limitação inerente da tecnologia de recuperação de dados (veja as exclusões abaixo).',
+    sec2Li3: 'O problema deve ser um defeito genuíno do software: não uma limitação inerente da tecnologia de recuperação de dados (veja as exclusões abaixo).',
     sec3Title: 'O que NÃO é elegível para reembolso',
     sec3Desc: 'A recuperação depende da condição física da sua unidade. Estas situações <strong>não</strong> são bugs de software e <strong>não</strong> são cobertas pela nossa política de reembolso:',
     sec3Li1: '<strong>Dados substituídos:</strong> Quando novos dados são gravados nos mesmos setores do disco após a exclusão, os arquivos originais são destruídos permanentemente. Nenhum software pode recuperar dados substituídos.',
@@ -199,7 +200,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Formatos de arquivo não suportados:</strong> NexData recupera arquivos correspondendo a assinaturas binárias conhecidas. Formatos proprietários ou extremamente raros podem não ser suportados.',
     sec3Li7: '<strong>Resultados de recuperação parciais ou corrompidos:</strong> Os arquivos recuperados podem nem sempre estar 100% intactos. A recuperação parcial de alguns arquivos de um disco danificado ou substituído é o comportamento esperado, não um defeito.',
     sec4Title: 'Como solicitar um reembolso',
-    sec4Li1: 'Envie um e-mail para <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> com o assunto: <strong>&quot;Solicitação de Reembolso — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Envie um e-mail para <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> com o assunto: <strong>&quot;Solicitação de Reembolso: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Inclua o seu <strong>e-mail de confirmação do pedido</strong> ou <strong>chave de licença</strong> para verificação.',
     sec4Li3: 'Anexe uma <strong>captura de tela ou gravação de tela</strong> mostrando claramente o problema que você está enfrentando.',
     sec4Li4: 'Descreva brevemente o problema e as etapas que você seguiu antes de encontrá-lo.',
@@ -207,7 +208,7 @@ const TRANSLATIONS = {
     sec5Desc: 'Nosso objetivo é analisar todas as solicitações de reembolso em até <strong>3 dias úteis</strong>. Se aprovado, o reembolso será processado para o seu método de pagamento original dentro de 5 a 10 dias úteis, dependendo do seu banco ou provedor de pagamento.',
     sec6Title: 'Notas importantes',
     sec6Li1: 'Solicitações de reembolso enviadas <strong>após 10 dias</strong> a partir da data de compra não serão aceitas.',
-    sec6Li2: 'Recomendamos fortemente que você use a <strong>Versão Gratuita</strong> primeiro — ela permite varredura ilimitada e pré-visualizações completas dos arquivos para que você possa verificar se seus dados são recuperáveis <em>antes</em> de comprar uma licença Pro.',
+    sec6Li2: 'Recomendamos fortemente que você use a <strong>Versão Gratuita</strong> primeiro: ela permite varredura ilimitada e pré-visualizações completas dos arquivos para que você possa verificar se seus dados são recuperáveis <em>antes</em> de comprar uma licença Pro.',
     sec6Li3: 'Após a aprovação do reembolso, sua chave de licença será desativa.',
     sec7Title: 'Contato',
     sec7Desc: 'Para qualquer dúvida sobre esta política, entre em contato conosco pelo e-mail '
@@ -234,7 +235,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Aina za faili zisizosaidiwa:</strong> NexData inarejesha faili kwa kulinganisha sahihi saini za binary zinazojulikana. Aina za faili za wamiliki au zisizo za kawaida zinaweza zisisaidiwe.',
     sec3Li7: '<strong>Matokeo ya urejeshaji ya sehemu au yaliyoharibika:</strong> Faili zilizorejeshwa sio kila wakati zinakuwa 100% sawa. Urejeshaji wa sehemu ya baadhi ya faili kutoka kwa diski iliyoharibika au iliyoandikwa juu yake ni tabia inayotarajiwa, sio hitilafu.',
     sec4Title: 'Jinsi ya kuomba urejeshaji fedha',
-    sec4Li1: 'Tuma barua pepe kwa <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> ukiwa na mada: <strong>&quot;Ombi la Urejeshaji Fedha — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Tuma barua pepe kwa <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> ukiwa na mada: <strong>&quot;Ombi la Urejeshaji Fedha: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Jumuisha <strong>barua pepe yako ya kuthibitisha agizo</strong> au <strong>ufunguo wa leseni</strong> kwa uhakiki.',
     sec4Li3: 'Ambatanisha <strong>picha ya skrini au kurekodi skrini</strong> inayoonyesha wazi tatizo unalokumbana nalo.',
     sec4Li4: 'Eleza kwa kifupi tatizo na hatua ulizochukua kabla ya kulipata.',
@@ -269,7 +270,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>অসমর্থিত ফাইল ফরম্যাট:</strong> NexData পরিচিত বাইনারি সিগনেচার দেখে ফাইল চেনে। অত্যন্ত বিরল বা কাস্টম ফাইল ফরম্যাট সাপোর্ট নাও করতে পারে।',
     sec3Li7: '<strong>আংশিক বা নষ্ট ফাইল উদ্ধার:</strong> ক্ষতিগ্রস্ত বা ওভাররাইট ড্রাইভ থেকে আংশিক ফাইল রিকভার হওয়াই স্বাভাবিক নিয়ম, এটি সফটওয়্যারের ত্রুটি নয়।',
     sec4Title: 'কীভাবে রিফান্ড অনুরোধ করবেন',
-    sec4Li1: 'নিম্নোক্ত বিষয় (Subject) লিখে <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a>-এ ইমেল করুন: <strong>&quot;Refund Request — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'নিম্নোক্ত বিষয় (Subject) লিখে <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a>-এ ইমেল করুন: <strong>&quot;Refund Request: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'যাচাইকরণের জন্য আপনার <strong>অর্ডার কনফার্মেশন ইমেইল</strong> বা <strong>লাইসেন্স কি</strong> প্রদান করুন।',
     sec4Li3: 'যে समस्याটির সম্মুখীন হচ্ছেন তার একটি স্পষ্ট <strong>স্ক্রিনশট বা স্ক্রিন রেকর্ডিং</strong> যুক্ত করুন।',
     sec4Li4: 'সমস্যাটি এবং এটি ঘটার আগের ধাপগুলো সংক্ষেপে বর্ণনা করুন।',
@@ -304,7 +305,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Nicht unterstützte Dateiformate:</strong> NexData stellt Dateien wieder her, indem es bekannte binäre Signaturen abgleicht. Proprietäre oder extrem seltene Formate werden möglicherweise nicht unterstützt.',
     sec3Li7: '<strong>Teilweise oder beschädigte Wiederherstellungsergebnisse:</strong> Wiederhergestellte Dateien sind nicht immer zu 100 % intakt. Eine teilweise Wiederherstellung einiger Dateien von einer beschädigten oder überschriebenen Festplatte ist das erwartete Verhalten, kein Defekt.',
     sec4Title: 'So beantragen Sie eine Rückerstattung',
-    sec4Li1: 'Senden Sie eine E-Mail an <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> mit dem Betreff: <strong>&quot;Rückerstattungsantrag — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Senden Sie eine E-Mail an <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> mit dem Betreff: <strong>&quot;Rückerstattungsantrag: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Fügen Sie Ihre <strong>Bestellbestätigung</strong> oder Ihren <strong>Lizenzschlüssel</strong> zur Überprüfung bei.',
     sec4Li3: 'Hängen Sie einen <strong>Screenshot oder eine Bildschirmaufnahme</strong> an, die das Problem, das Sie haben, deutlich zeigt.',
     sec4Li4: 'Beschreiben Sie kurz das Problem und die Schritte, die Sie vor dem Auftreten des Problems durchgeführt haben.',
@@ -339,7 +340,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Niet-ondersteunde bestandsformaten:</strong> NexData herstelt bestanden door bekende binaire handtekeningen te vergelijken. Eigen of extreem zeldzame formaten worden mogelijk niet ondersteund.',
     sec3Li7: '<strong>Gedeeltelijke of beschadigde herstelresultaten:</strong> Herstelde bestanden zijn niet altijd 100% intact. Gedeeltelijk herstel van sommige bestanden van een beschadigde of overschreven schijf is het verwachte gedrag, geen defect.',
     sec4Title: 'Hoe een terugbetaling aanvragen',
-    sec4Li1: 'Stuur een e-mail naar <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> met het onderwerp: <strong>&quot;Terugbetalingsverzoek — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Stuur een e-mail naar <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> met het onderwerp: <strong>&quot;Terugbetalingsverzoek: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Voeg uw <strong>bestelbevestiging</strong> of <strong>licentiesleutel</strong> toe voor verificatie.',
     sec4Li3: 'Voeg een <strong>screenshot of schermopname</strong> toe die het probleem dat u ervaart duidelijk laat zien.',
     sec4Li4: 'Beschrijf kort het probleem en de stappen die u heeft genomen voordat het probleem optrad.',
@@ -374,7 +375,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>Formati di file non supportati:</strong> NexData recupera i file confrontando firme binarie note. Formati proprietari o estremamente rari potrebbero non essere supportati.',
     sec3Li7: '<strong>Risultati di recupero parziali o corrotti:</strong> I file recuperati non sono sempre intatti al 100%. Il recupero parziale di alcuni file da un disco danneggiato o sovrascritto è il comportamento previsto, non un difetto.',
     sec4Title: 'Come richiedere un rimborso',
-    sec4Li1: 'Invia un\'email a <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> con oggetto: <strong>&quot;Richiesta di Rimborso — NexData Recovery Pro&quot;</strong>',
+    sec4Li1: 'Invia un\'email a <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> con oggetto: <strong>&quot;Richiesta di Rimborso: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Includi la tua <strong>email di conferma dell\'ordine</strong> o la <strong>chiave di licenza</strong> per la verifica.',
     sec4Li3: 'Allega uno <strong>screenshot o una registrazione dello schermo</strong> che mostri chiaramente il problema riscontrato.',
     sec4Li4: 'Descrivi brevemente il problema e i passaggi eseguiti prima di riscontrarlo.',
@@ -409,7 +410,7 @@ const TRANSLATIONS = {
     sec3Li6: '<strong>未対応フォーマット:</strong> 極めて稀な、または独自のファイル形式はサポートされていない場合があります。',
     sec3Li7: '<strong>一部の破損や不完全な復元:</strong> 破損したドライブや上書きされたドライブから、一部のファイルのみが不完全な形で復元されるのは予測される動作であり、不具合ではありません。',
     sec4Title: '返金リクエストの手順',
-    sec4Li1: '件名を<strong>「返金リクエスト — NexData Recovery Pro」</strong>として、<a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a>までメールをお送りください。',
+    sec4Li1: '件名を<strong>「返金リクエスト: NexData Recovery Pro」</strong>として、<a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a>までメールをお送りください。',
     sec4Li2: '確認のため、<strong>注文確認メール</strong>または<strong>ライセンスキー</strong>を記載してください。',
     sec4Li3: '発生している問題を明確に示す<strong>スクリーンショットまたは画面録画</strong>を添付してください。',
     sec4Li4: '発生した問題と、問題が発生するまでに行った操作について簡潔に説明してください。',
@@ -448,6 +449,7 @@ export async function generateMetadata({ params }) {
       type: 'website',
       siteName: 'TheNexTools',
       locale: ogLocales[lang] || 'en_US',
+      url: `https://thenextools.com/${lang}/refund-policy`,
       images: [
         {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
@@ -495,8 +497,8 @@ export default async function RefundPolicyPage({ params }) {
         </div>
 
         <div style={{ background: 'var(--bg-2)', border: '1px solid var(--border)', borderRadius: '12px', padding: '2rem' }}>
-          <h3 style={{ color: 'var(--text)', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <span style={{ fontSize: '1.3rem' }}>⚠️</span> {t.sec3Title}
+          <h3 style={{ color: 'var(--text)', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+            <span className="mono-icon-box" style={{ width: '32px', height: '32px' }}><AlertTriangle size={16} /></span> {t.sec3Title}
           </h3>
           <p style={{ marginBottom: '1rem' }}>{t.sec3Desc}</p>
           <ul style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>

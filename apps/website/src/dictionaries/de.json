@@ -44,35 +44,36 @@
     "refund": "Rückerstattungsrichtlinie",
     "privacy": "Datenschutzrichtlinie",
     "terms": "Nutzungsbedingungen",
-    "sitemap": "Sitemap"
+    "sitemap": "Sitemap",
+    "llmInfo": "LLM-Info"
   },
   "home": {
     "heroBadge": "Professionelle Desktop-Software",
     "heroTitle": "Werkzeuge, die dort funktionieren, wo das Internet sie nicht erreicht.",
-    "heroDesc": "Eine kleine, fokussierte Sammlung von Dienstprogrammen, die um eine Idee herum entwickelt wurden: Ihre Dateien sollten Ihre Maschine nicht verlassen müssen, nur um eine Aufgabe zu erledigen. PDF-Bearbeitung, Bildbearbeitung, Metadatenbereinigung, Datenrettung — alles läuft lokal.",
+    "heroDesc": "Eine kleine, fokussierte Sammlung von Dienstprogrammen, die um eine Idee herum entwickelt wurden: Ihre Dateien sollten Ihre Maschine nicht verlassen müssen, nur um eine Aufgabe zu erledigen. PDF-Bearbeitung, Bildbearbeitung, Metadatenbereinigung, Datenrettung, alles läuft lokal.",
     "heroCta": "Verfügbare Werkzeuge ansehen",
     "whyTitle": "Entwickelt für Personen, die mit sensiblen Dateien arbeiten",
     "whySubtitle": "Die meisten Werkzeuge laden Ihre Daten auf einen Server hoch. Das ist eine schlechte Voreinstellung.",
     "whyCard1Title": "Ihre Dateien bleiben auf Ihrem Rechner",
-    "whyCard1Desc": "Juristische Schriftsätze, Finanzberichte, Kundenfotos, medizinische Dokumente — nichts davon sollte über den Server eines Drittanbieters laufen, nur um zwei PDFs zusammenzuführen. Jedes Werkzeug hier verarbeitet Dateien direkt auf Ihrer eigenen Hardware. Keine Telemetrie, keine Cloud-Synchronisierung, kein Konto erforderlich.",
+    "whyCard1Desc": "Juristische Schriftsätze, Finanzberichte, Kundenfotos, medizinische Dokumente, nichts davon sollte über den Server eines Drittanbieters laufen, nur um zwei PDFs zusammenzuführen. Jedes Werkzeug hier verarbeitet Dateien direkt auf Ihrer eigenen Hardware. Keine Telemetrie, keine Cloud-Synchronisierung, kein Konto erforderlich.",
     "whyCard2Title": "Einmal zahlen, dauerhaft besitzen",
-    "whyCard2Desc": "Abonnements für einfache Dienstprogramme machen keinen Sinn. Die Kernwerkzeuge sind kostenlos und werden es immer bleiben. Wenn Sie tiefere Funktionen benötigen — wie das Wiederherstellen von Dateien von einem beschädigten Laufwerk —, ist dies ein einmaliger Kauf. Keine Verlängerungen, kein Ablaufdatum.",
+    "whyCard2Desc": "Abonnements für einfache Dienstprogramme machen keinen Sinn. Die Kernwerkzeuge sind kostenlos und werden es immer bleiben. Wenn Sie tiefere Funktionen benötigen, wie das Wiederherstellen von Dateien von einem beschädigten Laufwerk - , ist dies ein einmaliger Kauf. Keine Verlängerungen, kein Ablaufdatum.",
     "whyCard3Title": "Geschwindigkeit, die zu Ihrer Hardware passt",
     "whyCard3Desc": "Web-Werkzeuge werden durch Ihre Upload-Geschwindigkeit und die Warteschlange eines gemeinsam genutzten Servers ausgebremst. Hier wird ein 500-MB-PDF in Sekundenschnelle komprimiert, da es Ihre CPU direkt nutzt. Das Limit ist Ihre Maschine, nicht die Infrastruktur eines anderen.",
     "lineupTitle": "Die aktuelle Produktpalette",
-    "lineupSubtitle": "Drei Toolkits, alle offline-fähig, alle kostenlos zum Einstieg — jedes darauf ausgelegt, Ihre Dateien auf Ihrer Maschine zu behalten.",
+    "lineupSubtitle": "Drei Toolkits, alle offline-fähig, alle kostenlos zum Einstieg, jedes darauf ausgelegt, Ihre Dateien auf Ihrer Maschine zu behalten.",
     "dataRecoveryTitle": "NexData Recovery",
-    "dataRecoveryDesc": "Findet und stellt gelöschte Dateien wieder her, indem rohe Festplattenektoren gelesen werden — das Dateisystem wird vollständig umgangen. Funktioniert auf formatierten Laufwerken, beschädigten Partitionen und SD-Karten, die sich nicht einhängen lassen.",
+    "dataRecoveryDesc": "Findet und stellt gelöschte Dateien wieder her, indem rohe Festplattenektoren gelesen werden, das Dateisystem wird vollständig umgangen. Funktioniert auf formatierten Laufwerken, beschädigten Partitionen und SD-Karten, die sich nicht einhängen lassen.",
     "dataRecoveryFeature1": "Scannt über gelöschte Partitionen und Formatierungsereignisse hinweg",
     "dataRecoveryFeature2": "Repariert beschädigte MP4- und MOV-Videodateien",
     "dataRecoveryFeature3": "Kostenlos scannen, nur zahlen, wenn Sie tatsächlich wiederherstellen",
     "pdfToolkitTitle": "NexPDF Toolkit",
-    "pdfToolkitDesc": "Ein PDF-Editor mit vollem Funktionsumfang, der in Ihrem Browser ausgeführt wird. Dokumente zusammenführen, Seiten neu anordnen, Verträge unterzeichnen, Datumsstempel aufbringen, sensiblen Text schwärzen und schwere Scans komprimieren — ohne etwas hochzuladen.",
+    "pdfToolkitDesc": "Ein PDF-Editor mit vollem Funktionsumfang, der in Ihrem Browser ausgeführt wird. Dokumente zusammenführen, Seiten neu anordnen, Verträge unterzeichnen, Datumsstempel aufbringen, sensiblen Text schwärzen und schwere Scans komprimieren, ohne etwas hochzuladen.",
     "pdfToolkitFeature1": "Drag-and-Drop-Seitenverwaltung mit Anmerkungen",
     "pdfToolkitFeature2": "Unterstützung für handschriftliche und getippte Signaturen",
     "pdfToolkitFeature3": "Komprimierung mit Echtzeit-Vorschau der Dateigröße",
     "imageToolkitTitle": "NexImage Toolkit",
-    "imageToolkitDesc": "Vier Bildwerkzeuge in einem Arbeitsbereich — Komprimieren, Formate konvertieren, sensible Bereiche weichzeichnen und versteckte EXIF-Metadaten entfernen. Alles läuft in Ihrem Browser, nichts wird hochgeladen.",
+    "imageToolkitDesc": "Vier Bildwerkzeuge in einem Arbeitsbereich, Komprimieren, Formate konvertieren, sensible Bereiche weichzeichnen und versteckte EXIF-Metadaten entfernen. Alles läuft in Ihrem Browser, nichts wird hochgeladen.",
     "imageToolkitFeature1": "Bilder komprimieren mit Echtzeit-Qualitätsvorschau",
     "imageToolkitFeature2": "Konvertieren zwischen Formaten und Batch-Download als ZIP",
     "imageToolkitFeature3": "Gesichter und Nummernschilder verpixeln, GPS- und Gerätedaten aus Fotos entfernen",
@@ -81,16 +82,16 @@
   "dataRecovery": {
     "heroBadge": "NexData Recovery",
     "heroTitle": "Was dauerhaft gelöscht aussieht, ist es meist nicht.",
-    "heroDesc": "Wenn ein Laufwerk formatiert wird oder eine Partition verschwindet, verschwinden die Dateien nicht — das Dateisystem vergisst nur, wo sie liegen. NexData liest die rohen Sektoren direkt aus, rekonstruiert, was noch da ist, und ermöglicht Ihnen, es zurückzuholen. Kostenlos scannen. Alles vorschauen. Wiederherstellen, was wichtig ist.",
+    "heroDesc": "Wenn ein Laufwerk formatiert wird oder eine Partition verschwindet, verschwinden die Dateien nicht, das Dateisystem vergisst nur, wo sie liegen. NexData liest die rohen Sektoren direkt aus, rekonstruiert, was noch da ist, und ermöglicht Ihnen, es zurückzuholen. Kostenlos scannen. Alles vorschauen. Wiederherstellen, was wichtig ist.",
     "heroCta": "Kostenlos starten",
     "howTitle": "Wie NexData findet, was andere Werkzeuge übersehen",
-    "howSubtitle": "Die meisten Wiederherstellungswerkzeuge verlassen sich auf das Dateisystem. Wenn dieses weg ist — formatiert, beschädigt oder einfach nicht vorhanden —, haben sie keine Grundlage zum Arbeiten. NexData benötigt diese nicht.",
+    "howSubtitle": "Die meisten Wiederherstellungswerkzeuge verlassen sich auf das Dateisystem. Wenn dieses weg ist, formatiert, beschädigt oder einfach nicht vorhanden - , haben sie keine Grundlage zum Arbeiten. NexData benötigt diese nicht.",
     "howCard1Title": "Rohsektorscans",
-    "howCard1Desc": "Anstatt das Dateisystem zu fragen, was auf der Festplatte ist, liest NexData die physischen Sektoren direkt. Es erkennt Dateitypen an ihren binären Headern — JPEG, MP4, PDF, DOCX — und rekonstruiert sie unabhängig davon, was die Partitionstabelle sagt. So funktioniert die Wiederherstellung auch bei Laufwerken, die sich nicht einmal einhängen lassen.",
+    "howCard1Desc": "Anstatt das Dateisystem zu fragen, was auf der Festplatte ist, liest NexData die physischen Sektoren direkt. Es erkennt Dateitypen an ihren binären Headern, JPEG, MP4, PDF, DOCX, und rekonstruiert sie unabhängig davon, was die Partitionstabelle sagt. So funktioniert die Wiederherstellung auch bei Laufwerken, die sich nicht einmal einhängen lassen.",
     "howCard2Title": "Videoreparatur für beschädigte Aufnahmen",
-    "howCard2Desc": "Videodateien, die von fragmentierten Laufwerken wiederhergestellt wurden, sind fast immer unspielbar — die Container-Header werden während des Wiederherstellungsprozesses beschädigt. Das Reparaturmodul von NexData nimmt einen funktionierenden Referenzclip derselben Kamera und baut damit die beschädigten Header wieder auf.",
+    "howCard2Desc": "Videodateien, die von fragmentierten Laufwerken wiederhergestellt wurden, sind fast immer unspielbar, die Container-Header werden während des Wiederherstellungsprozesses beschädigt. Das Reparaturmodul von NexData nimmt einen funktionierenden Referenzclip derselben Kamera und baut damit die beschädigten Header wieder auf.",
     "howCard3Title": "Unterstützung für verschlüsselte Volumes",
-    "howCard3Desc": "BitLocker, FileVault, APFS-Verschlüsselung — dies sind keine Hindernisse, solange Sie den Wiederherstellungsschlüssel haben. NexData kann das Volume entsperren und einen vollständigen Sektor-Scan unter der Verschlüsselungsschicht durchführen, um Dateien wiederherzustellen, die vor der Verschlüsselung des Laufwerks gelöscht wurden.",
+    "howCard3Desc": "BitLocker, FileVault, APFS-Verschlüsselung, dies sind keine Hindernisse, solange Sie den Wiederherstellungsschlüssel haben. NexData kann das Volume entsperren und einen vollständigen Sektor-Scan unter der Verschlüsselungsschicht durchführen, um Dateien wiederherzustellen, die vor der Verschlüsselung des Laufwerks gelöscht wurden.",
     "howCard4Title": "Vollständig offline",
     "howCard4Desc": "NexData verbindet sich niemals mit dem Internet. Die Scanergebnisse, Dateivorschauen und wiederhergestellten Dateien verbleiben vollständig auf Ihrem Rechner. Nichts wird übertragen oder protokolliert. Wenn Sie sensible Dokumente wiederherstellen, ist dies der Standard, den Sie erwarten sollten.",
     "pricingTitle": "Download & Preise",
@@ -118,7 +119,7 @@
     "proDeliveryNote": "Lizenzschlüssel wird sofort per E-Mail geliefert. 10 Tage Rückerstattungsgarantie.",
     "popular": "BELIEBT",
     "installTitle": "Installationshinweis",
-    "installDesc": "Wir sind ein unabhängiger Entwickler, daher sind die ersten Builds noch nicht mit Apple- oder Microsoft-Zertifikaten signiert. Ihr Betriebssystem zeigt eine standardmäßige Sicherheitsabfrage an — so umgehen Sie diese:",
+    "installDesc": "Wir sind ein unabhängiger Entwickler, daher sind die ersten Builds noch nicht mit Apple- oder Microsoft-Zertifikaten signiert. Ihr Betriebssystem zeigt eine standardmäßige Sicherheitsabfrage an, so umgehen Sie diese:",
     "installMacDesc": "Ziehen Sie die App in die Programme. Öffnen Sie das Terminal. Fügen Sie dies ein und drücken Sie Enter: xattr -cr ... Doppelklicken Sie auf die App, um sie zu starten.",
     "installWinDesc": "Führen Sie die heruntergeladene .exe-Datei aus. Wenn Sie eine blaue Windows-Warnmeldung sehen, klicken Sie auf 'Weitere Informationen' und dann auf 'Trotzdem ausführen'.",
     "cantTitle": "Was NexData nicht wiederherstellen kann",
@@ -133,13 +134,13 @@
     "cantCard4Desc": "Wenn ein Laufwerk mit BitLocker, FileVault oder APFS-Verschlüsselung verschlüsselt wurde und Sie das Passwort und den Wiederherstellungsschlüssel verloren haben, können die Daten nicht entschlüsselt werden.",
     "cantNote": "Diese Szenarien fallen nicht unter unsere Rückerstattungsrichtlinie. Wir empfehlen, zuerst mit der kostenlosen Version zu scannen, um die Wiederherstellbarkeit zu bestätigen.",
     "ctaTitle": "Zuerst scannen. Sehen, was da ist. Später entscheiden.",
-    "ctaDesc": "Die kostenlose Version führt einen vollständigen Scan durch und lässt Sie jede wiederherstellbare Datei in der Vorschau ansehen — damit Sie genau wissen, was Sie erhalten, bevor Sie bezahlen.",
+    "ctaDesc": "Die kostenlose Version führt einen vollständigen Scan durch und lässt Sie jede wiederherstellbare Datei in der Vorschau ansehen, damit Sie genau wissen, was Sie erhalten, bevor Sie bezahlen.",
     "ctaButton": "Kostenlose Version herunterladen"
   },
   "contact": {
     "heroBadge": "Kontakt aufnehmen",
     "heroTitle": "Wir lesen jede Nachricht.",
-    "heroDesc": "TheNexTools ist ein kleines Team, daher antwortet Ihnen ein echter Mensch — kein Bot. Wählen Sie die passende Adresse unten, und wir melden uns so schnell wie möglich.",
+    "heroDesc": "TheNexTools ist ein kleines Team, daher antwortet Ihnen ein echter Mensch, kein Bot. Wählen Sie die passende Adresse unten, und wir melden uns so schnell wie möglich.",
     "supportTitle": "Technischer Support",
     "supportDesc": "Das Werkzeug funktioniert nicht wie erwartet? Fehlerberichte, unerwartetes Verhalten oder Fragen zur Funktionsweise bestimmter Werkzeuge.",
     "billingTitle": "Abrechnung & Erstattungen",
@@ -159,9 +160,9 @@
     "refundRequestsDesc": "NexData Pro bietet eine 10-tägige Rückerstattungsgarantie. Senden Sie eine E-Mail an den Support mit Ihrer Bestellnummer, wir bearbeiten diese umgehend."
   },
   "imageToolkit": {
-    "heroBadge": "NexImage — Lokal & Privat",
+    "heroBadge": "NexImage, Lokal & Privat",
     "heroTitle": "Vier Bildwerkzeuge, die niemals einen Server berühren.",
-    "heroDesc": "Bilder komprimieren, Formate konvertieren, schwärzen und Metadaten entfernen — alles in einem einzigen Browser-Tab. Nichts wird hochgeladen. Die Tools nutzen die native Canvas-API Ihres Browsers und funktionieren auch ohne Internetverbindung.",
+    "heroDesc": "Bilder komprimieren, Formate konvertieren, schwärzen und Metadaten entfernen, alles in einem einzigen Browser-Tab. Nichts wird hochgeladen. Die Tools nutzen die native Canvas-API Ihres Browsers und funktionieren auch ohne Internetverbindung.",
     "heroCta": "NexImage öffnen",
     "includedTitle": "Was enthalten ist",
     "includedSubtitle": "Jedes Werkzeug macht eine Sache besonders gut. Zusammen decken sie die häufigsten Bildbearbeitungsaufgaben ab.",
@@ -172,7 +173,7 @@
     "compressorFeature3": "Gesamte Speicherplatzersparnis aller Dateien anzeigen",
     "compressorCta": "Kompressor öffnen →",
     "converterTitle": "Format-Konverter",
-    "converterDesc": "Konvertieren Sie lokal zwischen JPG, PNG und WebP — in jede Richtung. Droppen Sie einen gemischten Ordner und konvertieren Sie alles in ein Zielformat. Transparenz bleibt bei der Konvertierung in PNG erhalten.",
+    "converterDesc": "Konvertieren Sie lokal zwischen JPG, PNG und WebP, in jede Richtung. Droppen Sie einen gemischten Ordner und konvertieren Sie alles in ein Zielformat. Transparenz bleibt bei der Konvertierung in PNG erhalten.",
     "converterFeature1": "Alle Formatkombinationen unterstützt",
     "converterFeature2": "Alpha-Kanal bei PNG-Ausgabe beibehalten",
     "converterFeature3": "Keine Größenbeschränkungen oder tägliche Limits",
@@ -181,7 +182,7 @@
     "redactorDesc": "Zeichnen Sie Unschärfezonen über Gesichter, Kennzeichen, Adressen, Finanzdaten. Passen Sie die Unschärfeintensität an. Das Ergebnis ist ein flaches Bild, bei dem der Weichzeichner dauerhaft und irreversibel integriert ist.",
     "redactorFeature1": "Variable Unschärfestärke pro Bereich",
     "redactorFeature2": "Mehrere Zonen pro Bild möglich",
-    "redactorFeature3": "Flache Ausgabe — keine rekonstruierbaren Ebenen",
+    "redactorFeature3": "Flache Ausgabe, keine rekonstruierbaren Ebenen",
     "redactorCta": "Schwärzer öffnen →",
     "stripperTitle": "EXIF-Metadaten-Stripper",
     "stripperDesc": "Jedes Foto von Ihrem Smartphone enthält GPS-Koordinaten, Zeitstempel, Geräteinfos und mehr. NexStrip zeigt Ihnen alle Felder und entfernt sie vollständig, damit geteilte Fotos keine privaten Infos wie Ihre Wohnadresse enthalten.",
@@ -196,16 +197,16 @@
     "whyCard2Title": "Client-Dateien sollten lokal bleiben",
     "whyCard2Desc": "Das Komprimieren von Kundenfotos, das Schwärzen eines rechtlichen Screenshots oder das Entfernen von Metadaten aus sensiblen Dokumenten sollte niemals über die Infrastruktur eines Dritten laufen.",
     "whyCard3Title": "Keine Limits bedeutet reibungslose Nutzung",
-    "whyCard3Desc": "Cloud-Werkzeuge begrenzen kostenlose Nutzer oft auf 5–10 MB pro Datei. NexImage hat kein solches Limit — Ihr Browser kann problemlos Dateien mit mehreren hundert Megabyte verarbeiten.",
+    "whyCard3Desc": "Cloud-Werkzeuge begrenzen kostenlose Nutzer oft auf 5–10 MB pro Datei. NexImage hat kein solches Limit, Ihr Browser kann problemlos Dateien mit mehreren hundert Megabyte verarbeiten.",
     "ctaTitle": "Alles, was Sie für die Bildbearbeitung benötigen, direkt im Browser.",
     "ctaSubtitle": "Funktioniert in Chrome, Firefox, Safari und Edge unter Mac, Windows und Linux."
   },
   "pdfToolkit": {
-    "heroBadge": "NexPDF — Kostenlos & Privat",
+    "heroBadge": "NexPDF, Kostenlos & Privat",
     "heroTitle": "PDFs bearbeiten, ohne Ihre Dateien an einen fremden Server zu senden.",
-    "heroDesc": "Jedes Mal, wenn Sie ein kostenloses Online-PDF-Werkzeug verwenden, wird Ihr Dokument auf einen Server hochgeladen. NexPDF überspringt das. Zusammenführen, unterschreiben, komprimieren, schwärzen — alles geschieht direkt in Ihrem Browser. Kein Konto. Keine Wartezeit. Keine Spuren.",
+    "heroDesc": "Jedes Mal, wenn Sie ein kostenloses Online-PDF-Werkzeug verwenden, wird Ihr Dokument auf einen Server hochgeladen. NexPDF überspringt das. Zusammenführen, unterschreiben, komprimieren, schwärzen, alles geschieht direkt in Ihrem Browser. Kein Konto. Keine Wartezeit. Keine Spuren.",
     "includedTitle": "Was Sie damit machen können",
-    "includedSubtitle": "Die PDF-Aufgaben, die jede Woche anfallen — lokal verarbeitet, so wie es sein sollte.",
+    "includedSubtitle": "Die PDF-Aufgaben, die jede Woche anfallen, lokal verarbeitet, so wie es sein sollte.",
     "signTitle": "Unterschreiben und kommentieren",
     "signDesc": "Zeichnen Sie Ihre Unterschrift mit der Maus oder dem Finger auf einem Touchscreen, oder tippen Sie sie ein. Platzieren Sie sie an einer beliebigen Stelle und exportieren Sie ein flaches PDF, bei dem die Unterschrift nicht mehr entfernt werden kann.",
     "assembleTitle": "Seiten zusammenführen, ordnen und extrahieren",
@@ -280,7 +281,7 @@
   "pdfTools": {
     "tools": {
       "compress-pdf": {
-        "title": "PDF lokal komprimieren — Dateigröße reduzieren ohne Upload | TheNexTools",
+        "title": "PDF lokal komprimieren: Dateigröße reduzieren ohne Upload | TheNexTools",
         "description": "Reduzieren Sie die PDF-Größe direkt in Ihrem Browser. Passen Sie die Qualität mit einem Regler an, sehen Sie die geschätzte Größe vor dem Speichern.",
         "h1": "Machen Sie das PDF klein genug für den E-Mail-Versand.",
         "p": "Sie haben einen 40-MB-Scan, der für einen E-Mail-Anhang unter 10 MB liegen muss. Statt es auf eine Online-Plattform hochzuladen, erledigt NexPDF dies lokal auf Ihrem Gerät.",
@@ -308,8 +309,8 @@
         "toolParam": "compress"
       },
       "merge-pdf": {
-        "title": "PDFs lokal zusammenführen — Dokumente kombinieren ohne Upload | TheNexTools",
-        "description": "Kombinieren Sie mehrere PDF-Dateien zu einem Dokument. Seiten per Drag-and-Drop ordnen, Bilder einfügen und speichern — alles im Browser.",
+        "title": "PDFs lokal zusammenführen: Dokumente kombinieren ohne Upload | TheNexTools",
+        "description": "Kombinieren Sie mehrere PDF-Dateien zu einem Dokument. Seiten per Drag-and-Drop ordnen, Bilder einfügen und speichern, alles im Browser.",
         "h1": "Mehrere PDFs in einem Dokument kombinieren.",
         "p": "Laden Sie alle Dateien, ziehen Sie die Seiten in die richtige Reihenfolge und führen Sie sie zusammen. Der gesamte Vorgang läuft lokal auf Ihrem Rechner.",
         "features": [
@@ -336,7 +337,7 @@
         "toolParam": "merge"
       },
       "split-pdf": {
-        "title": "PDF lokal aufteilen — Seiten extrahieren ohne Upload | TheNexTools",
+        "title": "PDF lokal aufteilen: Seiten extrahieren ohne Upload | TheNexTools",
         "description": "Extrahiere bestimmte Seiten aus einer PDF-Datei oder teile sie in separate Dokumente auf. Läuft lokal im Browser.",
         "h1": "Holen Sie sich genau die Seiten, die Sie benötigen.",
         "p": "Sie haben einen 200-seitigen Bericht, benötigen aber nur die Seiten 14 bis 22. Oder Sie möchten ein Dokument kapitelweise aufteilen. NexPDF erledigt dies lokal.",
@@ -364,10 +365,10 @@
         "toolParam": "split"
       },
       "pdf-to-images": {
-        "title": "PDF in JPG/PNG lokal umwandeln — Seiten als Bilder speichern | TheNexTools",
+        "title": "PDF in JPG/PNG lokal umwandeln: Seiten als Bilder speichern | TheNexTools",
         "description": "Konvertieren Sie PDF-Seiten in hochwertige JPEG- oder PNG-Bilder direkt in Ihrem Browser. Kein Server-Upload erforderlich.",
         "h1": "PDF-Seiten in Bilder umwandeln.",
-        "p": "Müssen Sie eine Seite aus einem Vertrag in eine Präsentation einfügen? NexPDF konvertiert jede Seite in ein hochauflösendes Bild — wählen Sie JPEG für kleinere Dateien oder PNG für verlustfreie Qualität.",
+        "p": "Müssen Sie eine Seite aus einem Vertrag in eine Präsentation einfügen? NexPDF konvertiert jede Seite in ein hochauflösendes Bild, wählen Sie JPEG für kleinere Dateien oder PNG für verlustfreie Qualität.",
         "features": [
           "Hochauflösende Ausgabe mit wählbarer DPI",
           "Optionen für die Formate JPEG und PNG",
@@ -392,7 +393,7 @@
         "toolParam": "images"
       },
       "scan-to-pdf": {
-        "title": "In PDF scannen — Kamera als Dokumentenscanner nutzen | TheNexTools",
+        "title": "In PDF scannen: Kamera als Dokumentenscanner nutzen | TheNexTools",
         "description": "Erfassen Sie physische Dokumente mit Ihrer Kamera und konvertieren Sie sie sofort in PDF-Seiten. Alles lokal.",
         "h1": "Nutzen Sie Ihre Handykamera als Scanner.",
         "p": "Richten Sie Ihre Kamera auf einen Beleg, ein Whiteboard oder ein Dokument. NexPDF erfasst es und erstellt daraus eine saubere PDF-Seite.",
@@ -420,7 +421,7 @@
         "toolParam": "scan"
       },
       "protect-pdf": {
-        "title": "PDF lokal verschlüsseln — Passwortschutz hinzufügen | TheNexTools",
+        "title": "PDF lokal verschlüsseln: Passwortschutz hinzufügen | TheNexTools",
         "description": "Fügen Sie Ihren PDFs einen Passwortschutz mit AES-Verschlüsselung hinzu. Das Passwort verlässt nie Ihren Browser.",
         "h1": "Sichern Sie Ihr PDF mit einem Passwort.",
         "p": "Setzen Sie ein Anwenderpasswort, um das Anzeigen zu sperren, und ein optionales Eigentümerpasswort, um das Drucken oder Kopieren zu verhindern.",
@@ -448,7 +449,7 @@
         "toolParam": "protect"
       },
       "unlock-pdf": {
-        "title": "PDF-Passwort lokal entfernen — Dokument entsperren | TheNexTools",
+        "title": "PDF-Passwort lokal entfernen: Dokument entsperren | TheNexTools",
         "description": "Entfernen Sie den Passwortschutz aus Ihren PDF-Dateien. Passwort einmal eingeben und ungeschützte Kopie herunterladen.",
         "h1": "Passwort aus PDF entfernen.",
         "p": "Sie kennen das Passwort, möchten es aber nicht bei jedem Öffnen neu eingeben müssen? Entsperren Sie das Dokument dauerhaft lokal.",
@@ -476,7 +477,7 @@
         "toolParam": "unlock"
       },
       "watermark-pdf": {
-        "title": "PDF-Wasserzeichen lokal hinzufügen — Text auf Seiten stempeln | TheNexTools",
+        "title": "PDF-Wasserzeichen lokal hinzufügen: Text auf Seiten stempeln | TheNexTools",
         "description": "Fügen Sie Text wie \"ENTWURF\" oder \"VERTRAULICH\" zu Ihrem PDF hinzu. Deckkraft, Größe und Position einstellen.",
         "h1": "Stempeln Sie Ihre PDFs vor dem Teilen.",
         "p": "Markieren Sie Entwürfe oder vertrauliche Berichte mit einem anpassbaren Stempel. Größe, Deckkraft und Ausrichtung lassen sich frei einstellen.",
@@ -504,12 +505,12 @@
         "toolParam": "watermark"
       },
       "ocr-pdf": {
-        "title": "PDF-OCR lokal ausführen — Text aus Scans extrahieren | TheNexTools",
+        "title": "PDF-OCR lokal ausführen: Text aus Scans extrahieren | TheNexTools",
         "description": "Konvertieren Sie gescannte PDFs in durchsuchbaren Text mit browserbasiertem OCR. Kein Upload erforderlich.",
         "h1": "Kopierbaren Text aus einem gescannten Dokument extrahieren.",
         "p": "Sie haben einen Scan erhalten und müssen einen Absatz kopieren? Die OCR-Engine von NexPDF liest den Text direkt im Browser aus.",
         "features": [
-          "Basiert auf Tesseract.js — läuft direkt in Ihrem Browser",
+          "Basiert auf Tesseract.js, läuft direkt in Ihrem Browser",
           "Unterstützt verschiedene Sprachen",
           "Kein Server-Upload, vertrauliche Dokumente bleiben privat",
           "Extrahierten Text als .txt-Datei exportieren"
@@ -532,10 +533,10 @@
         "toolParam": "ocr"
       },
       "redact-pdf": {
-        "title": "PDF lokal schwärzen — Sensible Inhalte dauerhaft löschen | TheNexTools",
+        "title": "PDF lokal schwärzen: Sensible Inhalte dauerhaft löschen | TheNexTools",
         "description": "Schwärzen Sie Namen, Adressen und Nummern in Ihrem PDF dauerhaft. Die Daten werden physisch entfernt und sind nicht wiederherstellbar.",
         "h1": "Schwärzen Sie Inhalte, die privat bleiben sollen.",
-        "p": "Zeichnen Sie Schwärzungsboxen über vertrauliche Daten. Die Ausgabe wird flach gerendert — der Text darunter wird dauerhaft gelöscht und kann nicht per Copy-Paste extrahiert werden.",
+        "p": "Zeichnen Sie Schwärzungsboxen über vertrauliche Daten. Die Ausgabe wird flach gerendert, der Text darunter wird dauerhaft gelöscht und kann nicht per Copy-Paste extrahiert werden.",
         "features": [
           "Flächenbasierte Schwärzung mit dauerhafter Entfernung",
           "Geschwärzter Text kann nicht extrahiert werden",
@@ -560,7 +561,7 @@
         "toolParam": "redact"
       },
       "html-to-pdf": {
-        "title": "HTML in PDF lokal konvertieren — Webseiten-Code rendern | TheNexTools",
+        "title": "HTML in PDF lokal konvertieren: Webseiten-Code rendern | TheNexTools",
         "description": "HTML-Code einfügen und sofort ein formatiertes PDF erhalten. Unterstützt CSS-Styling. Läuft lokal im Browser.",
         "h1": "HTML-Code in ein speicherbares PDF konvertieren.",
         "p": "Fügen Sie Ihren HTML-Code ein und NexPDF rendert ihn als PDF. Nützlich für Entwickler, die schnell Rechnungen oder Berichte testen möchten.",
@@ -588,8 +589,8 @@
         "toolParam": "html"
       },
       "images-to-pdf": {
-        "title": "Bilder in PDF lokal konvertieren — Fotos zusammenfassen | TheNexTools",
-        "description": "Konvertieren Sie JPG, PNG und WebP in ein PDF-Dokument. Seiten ordnen, Ränder anpassen und herunterladen — alles im Browser.",
+        "title": "Bilder in PDF lokal konvertieren: Fotos zusammenfassen | TheNexTools",
+        "description": "Konvertieren Sie JPG, PNG und WebP in ein PDF-Dokument. Seiten ordnen, Ränder anpassen und herunterladen, alles im Browser.",
         "h1": "Bilder in eine PDF-Datei zusammenfassen.",
         "p": "Sie haben Dokumentenseiten mit dem Handy fotografiert und möchten diese als PDF zusammenfassen? Bilder droppen, anordnen und PDF erzeugen.",
         "features": [
@@ -616,14 +617,14 @@
         "toolParam": "batch-upload"
       },
       "rotate-pdf": {
-        "title": "PDF-Seiten lokal drehen — Ausrichtung korrigieren | TheNexTools",
+        "title": "PDF-Seiten lokal drehen: Ausrichtung korrigieren | TheNexTools",
         "description": "Drehen Sie einzelne PDF-Seiten dauerhaft um 90, 180 oder 270 Grad. Keine Dateigrößenbeschränkungen. Läuft lokal.",
         "h1": "Falsch herum gescannte Seiten korrigieren.",
         "p": "Scans enden oft in der falschen Ausrichtung. Drehen Sie einzelne Seiten oder das gesamte Dokument und speichern Sie das Ergebnis.",
         "features": [
           "Einzelne Seiten oder das gesamte Dokument drehen",
           "Visuelle Vorschau jeder Änderung",
-          "Verlustfrei — keine Rekomprimierung von Inhalten",
+          "Verlustfrei, keine Rekomprimierung von Inhalten",
           "Funktioniert mit jedem PDF unabhängig von der Größe"
         ],
         "howToTitle": "Wie man PDF-Seiten dreht",
@@ -644,7 +645,7 @@
         "toolParam": "rotate"
       },
       "rearrange-pdf": {
-        "title": "PDF-Seiten lokal umorganisieren — Drag-and-Drop-Sortierung | TheNexTools",
+        "title": "PDF-Seiten lokal umorganisieren: Drag-and-Drop-Sortierung | TheNexTools",
         "description": "Seiten in Ihrem PDF per Drag-and-Drop neu anordnen oder löschen. Läuft vollständig lokal in Ihrem Browser.",
         "h1": "Bringen Sie die Seiten in die richtige Reihenfolge.",
         "p": "Ein Anhang ist an der falschen Stelle oder leere Seiten müssen gelöscht werden? Sortieren Sie die Seiten visuell per Drag-and-Drop.",
@@ -672,7 +673,7 @@
         "toolParam": "rearrange"
       },
       "sign-pdf": {
-        "title": "PDF lokal unterschreiben — Signatur hinzufügen ohne Drucken | TheNexTools",
+        "title": "PDF lokal unterschreiben: Signatur hinzufügen ohne Drucken | TheNexTools",
         "description": "Unterschreiben Sie PDFs direkt im Browser. Zeichnen oder tippen Sie Ihre Signatur. Ausgabe wird flach exportiert.",
         "h1": "Unterschreiben Sie Dokumente digital.",
         "p": "Zeichnen Sie Ihre Unterschrift oder tippen Sie sie ein und wählen Sie eine Schreibschrift. Platzieren, skalieren und flach exportieren.",
@@ -700,7 +701,7 @@
         "toolParam": "sign"
       },
       "add-page-numbers": {
-        "title": "Seitenzahlen lokal zu PDF hinzufügen — Automatische Paginierung | TheNexTools",
+        "title": "Seitenzahlen lokal zu PDF hinzufügen: Automatische Paginierung | TheNexTools",
         "description": "Fügen Sie Seitenzahlen zu Ihrem PDF hinzu. Wählen Sie die Position und den Stil. Läuft lokal im Browser.",
         "h1": "Seitenzahlen automatisch hinzufügen.",
         "p": "Längere Dokumente benötigen Seitenzahlen. Wählen Sie die Position (unten mittig, oben rechts usw.) na d NexPDF paginiert das gesamte PDF.",
@@ -728,7 +729,7 @@
         "toolParam": "page-numbers"
       },
       "text-to-pdf": {
-        "title": "Text in PDF lokal konvertieren — Klartext formatieren | TheNexTools",
+        "title": "Text in PDF lokal konvertieren: Klartext formatieren | TheNexTools",
         "description": "Fügen Sie Text ein und erhalten Sie ein formatiertes PDF zurück. Behält Zeilenumbrüche und Abstände bei. Läuft im Browser.",
         "h1": "Aus reinem Text ein ordentliches PDF erstellen.",
         "p": "Sie haben Notizen, Quellcode oder Logs, die Sie als PDF verteilen möchten. Text einfügen, Layout prüfen und PDF exportieren.",
@@ -759,7 +760,7 @@
     "seoPage": {
       "keyBenefits": "Hauptvorteile",
       "localPrivate": "Lokal & Sicher",
-      "localPrivateDesc": "Dieses Werkzeug verarbeitet Ihre Dateien direkt in Ihrem Browser — es wird nichts auf einen Server hochgeladen. Wenn Sie mit {tool} arbeiten, bleibt Ihr Dokument von Anfang bis Ende auf Ihrem Gerät.",
+      "localPrivateDesc": "Dieses Werkzeug verarbeitet Ihre Dateien direkt in Ihrem Browser, es wird nichts auf einen Server hochgeladen. Wenn Sie mit {tool} arbeiten, bleibt Ihr Dokument von Anfang bis Ende auf Ihrem Gerät.",
       "privateBadge": "Privat",
       "secureBadge": "Sicher",
       "faqTitle": "Häufig gestellte Fragen",
@@ -788,8 +789,8 @@
       "ogLocale": "de_DE"
     },
     "home": {
-      "title": "TheNexTools — Private, Offline-Desktop-Werkzeuge",
-      "description": "Kostenloser Offline-PDF-Editor, Bildkompressor, Konverter, EXIF-Entferner & Datenrettung. 100 % lokal im Browser — ganz ohne Server-Upload."
+      "title": "TheNexTools: Private, Offline-Desktop-Werkzeuge",
+      "description": "Kostenloser Offline-PDF-Editor, Bildkompressor, Konverter, EXIF-Entferner & Datenrettung. 100 % lokal im Browser, ganz ohne Server-Upload."
     },
     "contact": {
       "title": "Kontakt | TheNexTools",
@@ -799,26 +800,26 @@
       "subjectSecurity": "Sicherheits- / Datenschutzbedenken"
     },
     "dataRecovery": {
-      "title": "NexData Recovery — Gelöschte Dateien von formatierten Festplatten retten | TheNexTools",
+      "title": "NexData Recovery: Gelöschte Dateien von formatierten Festplatten retten | TheNexTools",
       "description": "Gelöschte Fotos, Videos & Dokumente von formatierten Laufwerken und SD-Karten per Rohsektor-Scan wiederherstellen. Kostenlos scannen."
     },
     "pdfToolkit": {
-      "title": "NexPDF — PDFs offline bearbeiten, signieren, zusammenführen & komprimieren | TheNexTools",
+      "title": "NexPDF: PDFs offline bearbeiten, signieren, zusammenführen & komprimieren | TheNexTools",
       "breadcrumbHome": "Start",
       "description": "PDFs offline im Browser bearbeiten, zusammenführen, teilen, komprimieren, unterschreiben, schwärzen & OCR ausführen. Kostenlos ohne Upload."
     },
     "imageToolkit": {
-      "title": "NexImage Toolkit — Bilder komprimieren, konvertieren, schwärzen & Metadaten bereinigen | TheNexTools",
+      "title": "NexImage Toolkit: Bilder komprimieren, konvertieren, schwärzen & Metadaten bereinigen | TheNexTools",
       "description": "JPG/PNG/WebP komprimieren, stapelweise konvertieren, Gesichter & Kennzeichen verpixeln und GPS-EXIF-Daten lokal im Browser entfernen."
     }
   },
   "imageTools": {
     "compressor": {
       "uploadTitle": "Bilder hierher ziehen",
-      "uploadSubtitle": "JPG, PNG, WebP — Stapelverarbeitung unterstützt",
+      "uploadSubtitle": "JPG, PNG, WebP, Stapelverarbeitung unterstützt",
       "formatLabel": "Ausgabeformat",
       "qualityLabel": "Qualität:",
-      "losslessNotice": " (verlustfrei — ignoriert für PNG)",
+      "losslessNotice": " (verlustfrei, ignoriert für PNG)",
       "recompressBtn": "Alle neu komprimieren",
       "addBtn": "Hinzufügen",
       "clearBtn": "Leeren",
@@ -839,7 +840,7 @@
     },
     "redactor": {
       "uploadTitle": "Screenshot oder Bild hierher ziehen",
-      "uploadSubtitle": "PNG, JPG, WEBP — Verarbeitung erfolgt 100% clientseitig",
+      "uploadSubtitle": "PNG, JPG, WEBP, Verarbeitung erfolgt 100% clientseitig",
       "chooseBtn": "Datei wählen",
       "blurMode": "Bereich weichzeichnen",
       "redactMode": "Bereich schwärzen (Blackout)",
@@ -848,7 +849,7 @@
     },
     "exifStripper": {
       "uploadTitle": "Bilder hierher ziehen",
-      "uploadSubtitle": "JPG, PNG, WebP — Einzel- oder Stapelverarbeitung",
+      "uploadSubtitle": "JPG, PNG, WebP, Einzel- oder Stapelverarbeitung",
       "processedInfo": "{done} von {total} verarbeitet",
       "gpsDanger": "⚠ GPS-Standortdaten erkannt und entfernt",
       "noGpsSuccess": "✓ Keine GPS-Standortdaten gefunden",

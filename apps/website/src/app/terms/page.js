@@ -3,7 +3,7 @@ import { locales } from '@/lib/i18n-config';
 
 export const metadata = {
   title: 'Terms of Service | TheNexTools',
-  description: 'The terms of using TheNexTools suite of utilities.',
+  description: 'Review the Terms of Service for TheNexTools browser utilities and NexData Recovery desktop software, including licensing and usage terms.',
   alternates: {
     canonical: '/terms',
     languages: {
@@ -16,7 +16,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Terms of Service | TheNexTools',
-    description: 'The terms of using TheNexTools suite of utilities.',
+    description: 'Review the Terms of Service for TheNexTools browser utilities and NexData Recovery desktop software, including licensing and usage terms.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
@@ -26,14 +26,14 @@ export const metadata = {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Terms of Service | TheNexTools',
-    description: 'The terms of using TheNexTools suite of utilities.',
+    description: 'Review the Terms of Service for TheNexTools browser utilities and NexData Recovery desktop software, including licensing and usage terms.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
 };
@@ -46,7 +46,7 @@ export default function TermsPage() {
       <main className="container" style={{ paddingTop: 'calc(var(--nav-h) + 4rem)', paddingBottom: '6rem', maxWidth: '800px' }}>
         <header style={{ marginBottom: '3rem' }}>
           <h1>Terms of Service</h1>
-          <p className="text-muted">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-muted">Last Updated: May 20, 2026</p>
         </header>
 
         <section className="text-content" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>

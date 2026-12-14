@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Info, Check, Eye, Laptop, Monitor } from 'lucide-react';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
 
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }) {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
           width: 1200,
           height: 630,
-          alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+          alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
         },
       ],
     },
@@ -154,12 +155,12 @@ export default async function DataRecoveryPage({ params }) {
                 {t.freePrice} <span style={{ fontSize: '1.1rem', color: 'var(--text-muted)', fontWeight: '500' }}>{t.freeDuration}</span>
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem 0', display: 'flex', flexDirection: 'column', gap: '0.8rem', flex: 1 }}>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.freeFeature1}</li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.freeFeature2}</li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.freeFeature3}</li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.freeFeature4}</li>
-                <li style={{ display: 'flex', gap: '0.5rem', color: 'var(--text-muted)' }}><span>💡</span> {t.proFeature1}</li>
-                <li style={{ display: 'flex', gap: '0.5rem', color: 'var(--text-muted)' }}><span>💡</span> {t.proFeature3}</li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.freeFeature1}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.freeFeature2}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.freeFeature3}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.freeFeature4}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem', color: 'var(--text-muted)' }}><Eye size={16} style={{ color: 'var(--text-muted)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature1}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem', color: 'var(--text-muted)' }}><Eye size={16} style={{ color: 'var(--text-muted)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature3}</span></li>
               </ul>
               <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1rem' }}>
                 <a href="/downloads/NexData_Pro_Trial.dmg" className="btn btn-outline" style={{ flex: 1, justifyContent: 'center', fontSize: '0.9rem', padding: '0.8rem' }}>{t.freeCtaMac}</a>
@@ -169,18 +170,18 @@ export default async function DataRecoveryPage({ params }) {
             </div>
             
             <div className="feature-card popular-card">
-              <div style={{ position: 'absolute', top: '-14px', right: '20px', background: 'var(--primary)', color: 'white', padding: '0.3rem 1rem', borderRadius: '20px', fontSize: '0.8rem', fontWeight: 'bold', letterSpacing: '0.5px', boxShadow: '0 4px 12px rgba(var(--primary), 0.3)' }}>{t.popular}</div>
+              <div style={{ position: 'absolute', top: '-14px', right: '20px', background: 'var(--primary)', color: 'white', padding: '0.3rem 1rem', borderRadius: '20px', fontSize: '0.8rem', fontWeight: 'bold', letterSpacing: '0.5px', boxShadow: '0 4px 12px rgba(15, 23, 42, 0.2)' }}>{t.popular}</div>
               <h3 style={{ fontSize: '1.4rem' }}>{t.proTitle}</h3>
               <div style={{ fontSize: '2.5rem', fontWeight: '700', margin: '1rem 0 1.5rem 0' }}>
                 {t.proPrice} <span style={{ fontSize: '1.1rem', color: 'var(--text-muted)', fontWeight: '500' }}>{t.proDuration}</span>
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem 0', display: 'flex', flexDirection: 'column', gap: '0.8rem', flex: 1 }}>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> <strong>{t.proFeature1}</strong></li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> <strong>{t.proFeature2}</strong></li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.proFeature3}</li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.proFeature4}</li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.proFeature5}</li>
-                <li style={{ display: 'flex', gap: '0.5rem' }}><span style={{ color: 'var(--primary)' }}>✓</span> {t.proFeature6}</li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <strong>{t.proFeature1}</strong></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <strong>{t.proFeature2}</strong></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature3}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature4}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature5}</span></li>
+                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem' }}><Check size={16} style={{ color: 'var(--primary)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature6}</span></li>
               </ul>
               <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1rem' }}>
                 <a href="https://store.thenextools.com/checkout/buy/dc65d7a1-8030-4e2c-9b29-328989852cd5" className="btn btn-primary" style={{ flex: 1, justifyContent: 'center', fontSize: '0.9rem', padding: '0.8rem' }}>{t.proCta}</a>
@@ -190,8 +191,8 @@ export default async function DataRecoveryPage({ params }) {
           </div>
           
           <div style={{ maxWidth: '900px', margin: '4rem auto 0 auto', padding: '2.5rem', background: 'var(--bg-2)', borderRadius: '12px', border: '1px solid var(--border)' }}>
-            <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span style={{ color: 'var(--primary)', fontSize: '1.5rem' }}>ℹ️</span> {t.installTitle}
+            <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+              <span className="mono-icon-box"><Info size={18} /></span> {t.installTitle}
             </h3>
             <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '2rem', lineHeight: 1.6 }}>
               {t.installDesc}
@@ -199,24 +200,23 @@ export default async function DataRecoveryPage({ params }) {
             
             <div className="grid-2" style={{ gap: '3rem' }}>
               <div>
-                <h4 style={{ fontSize: '1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>🍏 macOS</h4>
+                <h4 style={{ fontSize: '1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}><Laptop size={16} /> macOS</h4>
                 <ol style={{ fontSize: '0.85rem', color: 'var(--text-muted)', paddingLeft: '1.2rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
-                  <li>Drag the app to <strong>Applications</strong>.</li>
-                  <li>Open <strong>Terminal</strong>.</li>
-                  <li>Paste this and press Enter:
-                    <code style={{ background: '#080c14', padding: '0.6rem', borderRadius: '6px', display: 'block', marginTop: '0.5rem', color: '#32d74b', userSelect: 'all', border: '1px solid #333' }}>xattr -cr "/Applications/NexData Recovery.app"</code>
+                  <li>Drag the app to Applications.</li>
+                  <li>Open Terminal.</li>
+                  <li>Paste this command and press Enter:
+                    <code className="mono-terminal">xattr -cr &quot;/Applications/NexData Recovery.app&quot;</code>
                   </li>
                   <li>Double-click the app to launch it.</li>
                 </ol>
               </div>
               
               <div>
-                <h4 style={{ fontSize: '1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>🪟 Windows</h4>
+                <h4 style={{ fontSize: '1rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}><Monitor size={16} /> Windows</h4>
                 <ol style={{ fontSize: '0.85rem', color: 'var(--text-muted)', paddingLeft: '1.2rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
-                  <li>Run the downloaded <strong>.exe</strong> file.</li>
-                  <li>If you see a blue <em>&quot;Windows protected your PC&quot;</em> prompt — that&apos;s normal for unsigned indie software.</li>
-                  <li>Click <strong>&quot;More info&quot;</strong>.</li>
-                  <li>Click <strong>&quot;Run anyway&quot;</strong>.</li>
+                  <li>Run the downloaded .exe installer file.</li>
+                  <li>If you see the &quot;Windows protected your PC&quot; prompt, click &quot;More info&quot; (normal for newly signed indie desktop apps).</li>
+                  <li>Select &quot;Run anyway&quot; to start the installer.</li>
                 </ol>
               </div>
             </div>

@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 const AGENT_LINK_HEADER =
-  '</docs>; rel="service-doc", </llms.txt>; rel="alternate"; type="text/plain", </llms-full.txt>; rel="alternate"; type="text/plain", </.well-known/agent-skills/index.json>; rel="describedby"; type="application/json"';
+  '</docs>; rel="service-doc", </llm-info>; rel="service-doc"; type="text/html", </llms.txt>; rel="alternate"; type="text/plain", </llms-full.txt>; rel="alternate"; type="text/plain", </.well-known/agent-skills/index.json>; rel="describedby"; type="application/json"';
 
 export async function proxy(request: NextRequest) {
   const acceptHeader = request.headers.get('accept');
@@ -53,7 +53,7 @@ export async function proxy(request: NextRequest) {
   return response;
 }
 
-// Apply to HTML routes only — skip API, Next internals, static assets, sitemap, service workers, and .well-known
+// Apply to HTML routes only: skip API, Next internals, static assets, sitemap, service workers, and .well-known
 export const config = {
   matcher: [
     '/((?!api|_next/static|_next/image|\\.well-known|downloads|favicon\\.ico|sitemap\\.xml|robots\\.txt|llms(?:-full)?\\.txt|sw\\.js|workbox-.*\\.js|.*\\.(?:png|jpg|jpeg|webp|svg|ico|json|txt|xml|woff2|dmg|exe)).*)',
@@ -110,7 +110,7 @@ function htmlToMarkdown(html: string): string {
     .replace(/&lt;/gi, '<')
     .replace(/&gt;/gi, '>')
     .replace(/&rarr;/gi, '->')
-    .replace(/&mdash;/gi, '—')
+    .replace(/&mdash;/gi, ' - ')
     .replace(/&copy;/gi, '©');
 
   // Normalize whitespace

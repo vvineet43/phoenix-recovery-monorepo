@@ -89,6 +89,7 @@ export default function Footer() {
             <div className="footer-group-title">{t.resources}</div>
             <ul className="footer-links">
               <li><Link href={getLink('/docs')}>{t.documentation}</Link></li>
+              <li><Link href={getLink('/llm-info')}>{t.llmInfo || 'LLM Info'}</Link></li>
               <li><Link href={getLink('/contact')}>{t.contact}</Link></li>
               <li><Link href={getLink('/refund-policy')}>{t.refund}</Link></li>
               <li><Link href={getLink('/privacy')}>{t.privacy}</Link></li>

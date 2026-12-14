@@ -36,7 +36,7 @@ export async function generateMetadata({ params }) {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
           width: 1200,
           height: 630,
-          alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+          alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
         },
       ],
     },
@@ -105,6 +105,17 @@ export default async function ImageToolkitPage({ params }) {
                   "name": t.heroBadge,
                   "item": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/image-toolkit`
                 }
+              ]
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "ItemList",
+              "name": "NexImage Toolkit Tools",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": t.compressorTitle, "url": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/image-compressor` },
+                { "@type": "ListItem", "position": 2, "name": t.converterTitle, "url": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/image-converter` },
+                { "@type": "ListItem", "position": 3, "name": t.redactorTitle, "url": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/image-redactor` },
+                { "@type": "ListItem", "position": 4, "name": t.stripperTitle, "url": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/exif-stripper` }
               ]
             }
           ])

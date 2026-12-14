@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { AlertTriangle } from 'lucide-react';
 import { locales } from '@/lib/i18n-config';
 
 export const metadata = {
@@ -26,7 +27,7 @@ export const metadata = {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
@@ -62,13 +63,13 @@ export default function RefundPolicyPage() {
             <ol style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem', marginTop: '1rem' }}>
               <li>The refund request is submitted <strong>within 10 days</strong> of the original purchase date.</li>
               <li>You provide clear evidence that the software is malfunctioning, such as a <strong>screenshot or screen recording</strong> showing the error or failure.</li>
-              <li>The issue is a genuine software defect — not an inherent limitation of data recovery technology (see exclusions below).</li>
+              <li>The issue is a genuine software defect, not an inherent limitation of data recovery technology (see exclusions below).</li>
             </ol>
           </div>
 
           <div style={{ background: 'var(--bg-2)', border: '1px solid var(--border)', borderRadius: '12px', padding: '2rem' }}>
-            <h3 style={{ color: 'var(--text)', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span style={{ fontSize: '1.3rem' }}>⚠️</span> What Is NOT Eligible for a Refund
+            <h3 style={{ color: 'var(--text)', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+              <span className="mono-icon-box" style={{ width: '32px', height: '32px' }}><AlertTriangle size={16} /></span> What Is NOT Eligible for a Refund
             </h3>
             <p style={{ marginBottom: '1rem' }}>Recovery depends on the physical condition of your drive. These situations are <strong>not</strong> software bugs and are <strong>not</strong> covered by our refund policy:</p>
             <ul style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
@@ -85,7 +86,7 @@ export default function RefundPolicyPage() {
           <div>
             <h2 style={{ fontSize: '1.25rem' }}>How to Request a Refund</h2>
             <ol style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem', marginTop: '1rem' }}>
-              <li>Send an email to <a href="mailto:contact@thenextools.com" style={{ color: 'var(--primary)', fontWeight: 600 }}>contact@thenextools.com</a> with the subject line: <strong>&quot;Refund Request — NexData Recovery Pro&quot;</strong></li>
+              <li>Send an email to <a href="mailto:contact@thenextools.com" style={{ color: 'var(--primary)', fontWeight: 600 }}>contact@thenextools.com</a> with the subject line: <strong>&quot;Refund Request: NexData Recovery Pro&quot;</strong></li>
               <li>Include your <strong>order confirmation email</strong> or <strong>license key</strong> for verification.</li>
               <li>Attach a <strong>screenshot or screen recording</strong> clearly showing the issue you are experiencing.</li>
               <li>Briefly describe the problem and the steps you took before encountering it.</li>
@@ -101,7 +102,7 @@ export default function RefundPolicyPage() {
             <h2 style={{ fontSize: '1.25rem' }}>Important Notes</h2>
             <ul style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem', marginTop: '1rem' }}>
               <li>Refund requests submitted <strong>after 10 days</strong> from the purchase date will not be honored.</li>
-              <li>We strongly encourage you to use the <strong>Free Version</strong> first — it allows unlimited scanning and full file previews so you can verify your data is recoverable <em>before</em> purchasing a Pro license.</li>
+              <li>We strongly encourage you to use the <strong>Free Version</strong> first: it allows unlimited scanning and full file previews so you can verify your data is recoverable <em>before</em> purchasing a Pro license.</li>
               <li>Upon refund approval, your license key will be deactivated.</li>
             </ul>
           </div>

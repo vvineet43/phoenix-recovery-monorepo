@@ -278,7 +278,7 @@ export function ImageConverterApp({ hideHeader }: { hideHeader?: boolean }) {
       <div className="tool-container">
         {!hideHeader && (
           <header className="tool-header">
-            <div className="tool-badge">NexConvert — Safe &amp; Offline</div>
+            <div className="tool-badge">NexConvert: Safe &amp; Offline</div>
             <h1>Image Converter</h1>
             <p>Batch convert images between PNG, JPEG, and WebP formats inside your browser. No files are ever sent to a server.</p>
           </header>

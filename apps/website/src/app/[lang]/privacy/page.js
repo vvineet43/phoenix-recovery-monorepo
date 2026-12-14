@@ -27,6 +27,7 @@ export async function generateMetadata({ params }) {
       type: 'website',
       siteName: 'TheNexTools',
       locale: ogLocales[lang] || 'en_US',
+      url: `https://thenextools.com/${lang}/privacy`,
       images: [
         {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }) {
 const TRANSLATIONS = {
   en: {
     title: 'Privacy Policy | TheNexTools',
-    description: 'Our privacy policy is simple: we do not want your data. All tools run locally on your device.',
+    description: 'Read TheNexTools privacy policy. All browser PDF and image utilities and NexData desktop tools process files locally with zero server uploads.',
     h1: 'Privacy Policy',
     effectiveDate: 'Effective Date:',
     localeString: 'en-US',
@@ -287,7 +288,7 @@ export default async function PrivacyPage({ params }) {
     <main className="container" style={{ paddingTop: 'calc(var(--nav-h) + 4rem)', paddingBottom: '6rem', maxWidth: '800px' }}>
       <header style={{ marginBottom: '3rem' }}>
         <h1>{t.h1}</h1>
-        <p className="text-muted">{t.effectiveDate} {new Date().toLocaleDateString(t.localeString)}</p>
+        <p className="text-muted">{t.effectiveDate} {new Date('2026-05-20T00:00:00Z').toLocaleDateString(t.localeString)}</p>
       </header>
 
       <section className="text-content" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>

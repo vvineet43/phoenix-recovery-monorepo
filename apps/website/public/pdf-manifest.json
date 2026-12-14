@@ -3,6 +3,7 @@
   "short_name": "NexPDF",
   "description": "Edit, merge, sign, and compress PDFs locally in your browser.",
   "start_url": "/pdf-tools",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0f172a",

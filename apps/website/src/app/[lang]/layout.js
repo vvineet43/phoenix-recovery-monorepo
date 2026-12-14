@@ -22,6 +22,12 @@ export async function generateMetadata({ params }) {
     metadataBase: new URL('https://thenextools.com'),
     title: d.meta.layout.title,
     description: d.meta.layout.description,
+    manifest: '/manifest.json',
+    appleWebApp: {
+      capable: true,
+      title: 'TheNexTools',
+      statusBarStyle: 'default',
+    },
     openGraph: {
       title: d.meta.layout.title,
       description: d.meta.layout.description,

@@ -137,13 +137,13 @@ export function PdfUploadLanding() {
             </p>
             <div style={{ display: 'flex', justifyContent: 'center', gap: '1.5rem', flexWrap: 'wrap', borderTop: '1px solid var(--editor-border)', paddingTop: '1.5rem', marginTop: '0.5rem' }}>
               <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: 'var(--editor-text-muted)' }}>
-                <ShieldCheck size={14} style={{ color: '#16a34a' }} /> {t.clientSide}
+                <ShieldCheck size={14} style={{ color: 'var(--editor-primary)' }} /> {t.clientSide}
               </span>
               <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: 'var(--editor-text-muted)' }}>
-                <Lock size={14} style={{ color: '#16a34a' }} /> {t.noUploads}
+                <Lock size={14} style={{ color: 'var(--editor-primary)' }} /> {t.noUploads}
               </span>
               <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: 'var(--editor-text-muted)' }}>
-                <RefreshCw size={14} style={{ color: '#16a34a' }} /> {t.worksOffline}
+                <RefreshCw size={14} style={{ color: 'var(--editor-primary)' }} /> {t.worksOffline}
               </span>
             </div>
           </>

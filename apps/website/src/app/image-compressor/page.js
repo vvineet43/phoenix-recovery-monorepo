@@ -9,7 +9,7 @@ const COMPRESSOR_STEPS = [
 ];
 
 export const metadata = {
-  title: 'Image Compressor — Shrink JPG, PNG, WebP Locally | TheNexTools',
+  title: 'Image Compressor: Shrink JPG, PNG & WebP Locally | TheNexTools',
   description: 'Compress JPG, PNG, and WebP images offline in your browser. Adjust quality, compare full-res before/after, and download individually or as a ZIP.',
   manifest: '/image-manifest.json',
   alternates: {
@@ -23,23 +23,24 @@ export const metadata = {
     }
   },
   openGraph: {
-    title: 'Image Compressor — Shrink JPG, PNG, WebP Locally | TheNexTools',
+    title: 'Image Compressor: Shrink JPG, PNG & WebP Locally | TheNexTools',
     description: 'Compress JPG, PNG, and WebP images offline in your browser. Adjust quality, compare full-res before/after, and download individually or as a ZIP.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
+    url: 'https://thenextools.com/image-compressor',
     images: [
       {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Image Compressor — Shrink JPG, PNG, WebP Locally | TheNexTools',
+    title: 'Image Compressor: Shrink JPG, PNG & WebP Locally | TheNexTools',
     description: 'Compress JPG, PNG, and WebP images offline in your browser. Adjust quality, compare full-res before/after, and download individually or as a ZIP.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
@@ -152,10 +153,10 @@ export default function ImageCompressorLanding() {
       />
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexCompress — Local &amp; Private</div>
+        <div className="badge">NexCompress: Local &amp; Private</div>
         <h1>Compress images without uploading them anywhere.</h1>
         <p style={{ marginBottom: '3rem' }}>
-          Every other image compressor sends your files to a server, processes them remotely, and sends them back. That&apos;s fine until it isn&apos;t — the file is too large, the queue is slow, or the image is something you&apos;d rather keep private. NexCompress runs the same compression algorithms directly in your browser. Faster, no size limits, and nothing leaves your machine.
+          Every other image compressor sends your files to a server, processes them remotely, and sends them back. That stops working well when the file is too large, the queue is slow, or the photo is private. NexCompress runs compression directly in your browser with no file size limits and nothing leaving your machine.
         </p>
         <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
           <ImageCompressorPageWrapper hideHeader={true} />
@@ -186,7 +187,7 @@ export default function ImageCompressorLanding() {
         <div className="container">
           <div className="section-header">
             <h2>What makes this different from TinyPNG</h2>
-            <p>The things that actually matter when you&apos;re compressing images on a regular basis — not just one file at a time through a web form.</p>
+            <p>The details that matter when you compress images regularly, not one file at a time through a web upload form.</p>
           </div>
           <div className="grid-2">
             <div className="feature-card">
@@ -195,7 +196,7 @@ export default function ImageCompressorLanding() {
             </div>
             <div className="feature-card">
               <h3>Side-by-side comparison at full resolution</h3>
-              <p>Every compressed image gets a compare view — original on the left, compressed on the right, both at full width. You can actually see the quality difference (or lack of it) before downloading anything.</p>
+              <p>Every compressed image gets a compare view with the original on the left and compressed output on the right at full width. You can inspect the quality difference before downloading anything.</p>
             </div>
             <div className="feature-card">
               <h3>Batch processing with running totals</h3>
@@ -203,7 +204,7 @@ export default function ImageCompressorLanding() {
             </div>
             <div className="feature-card">
               <h3>No account, no upload, no artificial caps</h3>
-              <p>Most web compressors limit you to 5MB per file unless you sign up. Some watermark the output. NexCompress doesn&apos;t do any of that — the only limit is your browser&apos;s available memory, which on any modern machine handles hundreds of megabytes easily.</p>
+              <p>Most web compressors limit you to 5MB per file unless you sign up or accept watermarks. NexCompress removes those limits because processing stays in your browser&apos;s memory, handling hundreds of megabytes easily.</p>
             </div>
           </div>
         </div>

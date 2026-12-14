@@ -207,9 +207,9 @@ export function ExifStripperApp({ hideHeader }: { hideHeader?: boolean }) {
       <div className="tool-container">
         {!hideHeader && (
           <header className="tool-header">
-            <div className="tool-badge">NexStrip — Free &amp; Private</div>
+            <div className="tool-badge">NexStrip: Free &amp; Private</div>
             <h1>EXIF &amp; Metadata Stripper</h1>
-            <p>Drop in your photos. See exactly what metadata is embedded — GPS, camera, timestamps. Download clean copies with all of it removed.</p>
+            <p>Drop in your photos. See what metadata is embedded (GPS, camera, timestamps) and download clean copies with it removed.</p>
           </header>
         )}
 

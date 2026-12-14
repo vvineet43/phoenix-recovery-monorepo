@@ -12,7 +12,7 @@ export const metadata = {
 export default function NotFound() {
   return (
     <main className="container" style={{ paddingTop: 'calc(var(--nav-h) + 5rem)', paddingBottom: '6rem', textAlign: 'center', maxWidth: '720px' }}>
-      <div className="badge" style={{ marginBottom: '1.25rem' }}>404 — Page Not Found</div>
+      <div className="badge" style={{ marginBottom: '1.25rem' }}>404: Page Not Found</div>
       <h1 style={{ marginBottom: '1rem' }}>We couldn&apos;t find that page.</h1>
       <p className="text-muted" style={{ marginBottom: '2.5rem' }}>
         The link may have moved or been mistyped. Jump straight into one of our free offline toolkits below.

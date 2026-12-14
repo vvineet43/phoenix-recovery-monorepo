@@ -13,6 +13,7 @@ export const viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
+  themeColor: '#0f172a',
 };
 
 // Generate SEO alternate hreflang tags dynamically based on locale
@@ -26,6 +27,12 @@ export async function generateMetadata({ params }) {
     metadataBase: new URL('https://thenextools.com'),
     title: d.meta.layout.title,
     description: d.meta.layout.description,
+    manifest: '/manifest.json',
+    appleWebApp: {
+      capable: true,
+      title: 'TheNexTools',
+      statusBarStyle: 'default',
+    },
     robots: {
       index: true,
       follow: true,

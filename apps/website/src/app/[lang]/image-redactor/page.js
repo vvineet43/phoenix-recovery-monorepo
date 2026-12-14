@@ -5,14 +5,14 @@ import { getDictionary } from '@/dictionaries';
 
 const TRANSLATIONS = {
   en: {
-    title: 'Image Redactor — Blur Faces, Plates & Sensitive Areas Locally | TheNexTools',
-    description: 'Draw blur zones over faces, license plates, addresses, and sensitive data in your photos. The blur is permanent and irreversible. Runs locally in your browser — files never leave your device.',
+    title: 'Image Redactor: Blur Faces & Plates Locally | TheNexTools',
+    description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent pixel redaction runs in your browser so files never leave your device.',
     steps: [
       { title: 'Add Image', desc: 'Select or drag your image into the secure editor window.' },
       { title: 'Censor Fields', desc: 'Draw blur areas over faces, names, plates, or private details.' },
       { title: 'Export Flattened', desc: 'Download a clean, flattened file where original data is permanently destroyed.' }
     ],
-    badge: 'NexRedact — Private by Default',
+    badge: 'NexRedact: Private by Default',
     h1: 'Some things in a photo aren\'t meant to be shared.',
     p1: 'You\'re selling a car and need to blur the plates. You\'re sharing a screenshot of a receipt but the card number is visible. You took a great event photo but a stranger\'s kid is in frame. NexRedact lets you draw blur zones over anything sensitive, then saves a flattened image where the blur is permanent and cannot be undone.',
     schemaTitle: 'NexRedact Image Redactor',
@@ -23,13 +23,13 @@ const TRANSLATIONS = {
     diffTitle: 'Simple redaction that actually works',
     diffDesc: 'No layers, no Photoshop, no uploading sensitive images to someone else\'s server. Just draw, blur, download.',
     feat1Title: 'Draw blur zones with your mouse',
-    feat1Desc: 'Click and drag to select a rectangular area. Adjust the blur intensity — from a subtle gaussian to a heavy pixelation that makes text completely unreadable. Add as many zones as you need before saving.',
+    feat1Desc: 'Click and drag to select a rectangular area. Adjust the blur intensity, from a subtle gaussian to a heavy pixelation that makes text completely unreadable. Add as many zones as you need before saving.',
     feat2Title: 'Permanent, irreversible redaction',
-    feat2Desc: 'The downloaded image is flattened. The blurred pixels are baked into the file — there\'s no hidden layer underneath that someone could extract. This matters for legal, medical, and journalistic work where partial redaction isn\'t acceptable.',
+    feat2Desc: 'The downloaded image is flattened. The blurred pixels are baked into the file, there\'s no hidden layer underneath that someone could extract. This matters for legal, medical, and journalistic work where partial redaction isn\'t acceptable.',
     feat3Title: 'Common use cases',
     feat3Desc: 'Blurring license plates in vehicle listings. Redacting account numbers on invoice screenshots. Hiding bystander faces in crowd photos for news use. Removing your address from a photo before posting it to a marketplace. All of this takes about ten seconds.',
     feat4Title: 'Nothing gets uploaded',
-    feat4Desc: 'The image stays in your browser the entire time. NexRedact uses the Canvas API to apply the blur filter locally — no server, no account, no file size cap. Download the result as JPG or PNG and you\'re done.',
+    feat4Desc: 'The image stays in your browser the entire time. NexRedact uses the Canvas API to apply the blur filter locally, no server, no account, no file size cap. Download the result as JPG or PNG and you\'re done.',
     faqTitle: 'Frequently Asked Questions',
     faqSubtitle: 'Everything you need to know about NexRedact privacy redaction.',
     faqQ1: 'Is the blur permanent on my redacted images?',
@@ -45,14 +45,14 @@ const TRANSLATIONS = {
     ctaButton: 'Back to Tool'
   },
   es: {
-    title: 'Redactor de Privacidad — Difuminar Rostros, Matrículas y Datos Sensibles | TheNexTools',
+    title: 'Redactor de Privacidad: Difuminar Rostros, Matrículas y Datos Sensibles | TheNexTools',
     description: 'Dibuja zonas de difuminado sobre rostros, matrículas, direcciones y datos confidenciales en tus fotos de forma permanente e irreversible. Se ejecuta en tu navegador.',
     steps: [
       { title: 'Añadir Imagen', desc: 'Selecciona o arrastra tu imagen a la ventana del editor seguro.' },
       { title: 'Censurar Campos', desc: 'Dibuja áreas de difuminado sobre rostros, nombres, matrículas o detalles privados.' },
       { title: 'Exportar Plano', desc: 'Descarga un archivo plano y limpio donde los datos originales se destruyen permanentemente.' }
     ],
-    badge: 'NexRedact — Privado por Defecto',
+    badge: 'NexRedact: Privado por Defecto',
     h1: 'Algunas cosas en una foto no están hechas para compartirse.',
     p1: 'Vas a vender un coche y necesitas difuminar las matrículas. Compartes una captura de pantalla de un recibo pero el número de tarjeta es visible. Tomaste una gran foto pero un niño desconocido sale al fondo. NexRedact te permite aplicar zonas de difuminado permanente sobre cualquier elemento sensible y guardar una imagen plana.',
     schemaTitle: 'NexRedact Redactor de Privacidad',
@@ -85,14 +85,14 @@ const TRANSLATIONS = {
     ctaButton: 'Volver a la herramienta'
   },
   pt: {
-    title: 'Redator de Privacidade — Desfocar Rostos, Placas e Áreas Sensíveis | TheNexTools',
+    title: 'Redator de Privacidade: Desfocar Rostos, Placas e Áreas Sensíveis | TheNexTools',
     description: 'Desenhe zonas de desfoque sobre rostos, placas de veículos, endereços e dados confidenciais em suas fotos. O desfoque é permanente e irreversível. Executado localmente em seu navegador.',
     steps: [
       { title: 'Adicionar Imagem', desc: 'Selecione ou arraste sua imagem para a janela do editor seguro.' },
       { title: 'Censurar Campos', desc: 'Desenhe áreas de desfoque sobre rostos, nomes, placas ou detalhes privados.' },
       { title: 'Exportar Achatado', desc: 'Baixe um arquivo limpo e achatado onde os dados originais são destruídos permanentemente.' }
     ],
-    badge: 'NexRedact — Privado por Padrão',
+    badge: 'NexRedact: Privado por Padrão',
     h1: 'Algumas coisas em uma foto não devem ser compartilhadas.',
     p1: 'Você está vendendo um carro e precisa desfocar as placas. Você está compartilhando uma captura de tela de um recibo, mas o número do cartão está visível. Você tirou uma ótima foto de um evento, mas o filho de um estranho está no enquadramento. NexRedact permite que você desenhe zonas de desfoque sobre qualquer coisa sensível e salve uma imagem achatada.',
     schemaTitle: 'Redator de Imagem NexRedact',
@@ -103,13 +103,13 @@ const TRANSLATIONS = {
     diffTitle: 'Redação simples que realmente funciona',
     diffDesc: 'Sem camadas, sem Photoshop, sem fazer upload de imagens confidenciais para servidores de terceiros. Basta desenhar, desfocar e baixar.',
     feat1Title: 'Desenhe zonas de desfoque com o mouse',
-    feat1Desc: 'Clique e arraste para selecionar uma área retangular. Ajuste a intensidade do desfoque — de um gaussiano sutil a uma pixelização pesada que torna o texto completamente ilegível.',
+    feat1Desc: 'Clique e arraste para selecionar uma área retangular. Ajuste a intensidade do desfoque, de um gaussiano sutil a uma pixelização pesada que torna o texto completamente ilegível.',
     feat2Title: 'Redação permanente e irreversível',
-    feat2Desc: 'A imagem baixada é achatada. Os pixels desfocados são gravados no arquivo — não há nenhuma camada oculta por baixo que alguém possa extrair. Isso importa para trabalhos jurídicos e médicos.',
+    feat2Desc: 'A imagem baixada é achatada. Os pixels desfocados são gravados no arquivo, não há nenhuma camada oculta por baixo que alguém possa extrair. Isso importa para trabalhos jurídicos e médicos.',
     feat3Title: 'Casos de uso comuns',
     feat3Desc: 'Desfocar placas de veículos em anúncios. Ocultar números de contas em capturas de faturas. Ocultar rostros de transeuntes em fotos de multidões para fins jornalísticos. Remover seu endereço de fotos.',
     feat4Title: 'Nada é carregado',
-    feat4Desc: 'A imagem permanece no seu navegador o tempo todo. NexRedact usa a API Canvas para aplicar o filtro de desfoque localmente — sem servidor, sem conta, sem limite de tamanho de arquivo. Baixe como JPG ou PNG.',
+    feat4Desc: 'A imagem permanece no seu navegador o tempo todo. NexRedact usa a API Canvas para aplicar o filtro de desfoque localmente, sem servidor, sem conta, sem limite de tamanho de arquivo. Baixe como JPG ou PNG.',
     faqTitle: 'Perguntas Frequentes',
     faqSubtitle: 'Tudo o que você precisa saber sobre o redator de privacidade NexRedact.',
     faqQ1: 'O desfoque é permanente nas minhas imagens redigidas?',
@@ -125,7 +125,7 @@ const TRANSLATIONS = {
     ctaButton: 'Voltar à Ferramenta'
   },
   fr: {
-      "title": "Outil de Floutage d'Image — Flouter Visages, Plaques et Zones Sensibles | TheNexTools",
+      "title": "Outil de Floutage d'Image, Flouter Visages, Plaques et Zones Sensibles | TheNexTools",
       "description": "Dessinez des zones de floutage sur les visages, plaques d'immatriculation et données sensibles. Le floutage est permanent et irréversible dans votre navigateur.",
       "steps": [
           {
@@ -141,7 +141,7 @@ const TRANSLATIONS = {
               "desc": "Téléchargez un fichier aplati où les pixels d'origine sont définitivement détruits."
           }
       ],
-      "badge": "NexRedact — Privé par Défaut",
+      "badge": "NexRedact, Privé par Défaut",
       "h1": "Certaines choses sur une photo ne doivent pas être partagées.",
       "p1": "NexRedact vous permet de dessiner des zones de floutage sur tout élément sensible, puis d'enregistrer une image aplatie où le floutage est permanent et irréversible.",
       "schemaTitle": "Outil de Floutage NexRedact",
@@ -174,7 +174,7 @@ const TRANSLATIONS = {
       "ctaButton": "Retour à l'outil"
   },
   de: {
-      "title": "Bild-Schwärzer & Unschärfe — Gesichter, Kennzeichen & Sensible Daten Verpixeln | TheNexTools",
+      "title": "Bild-Schwärzer & Unschärfe, Gesichter, Kennzeichen & Sensible Daten Verpixeln | TheNexTools",
       "description": "Zeichnen Sie Unschärfezonen über Gesichter, Nummernschilder und sensible Daten. Permanent, unumkehrbar und lokal in Ihrem Browser.",
       "steps": [
           {
@@ -190,7 +190,7 @@ const TRANSLATIONS = {
               "desc": "Laden Sie eine bereinigte Datei herunter, in der die Originalpixel dauerhaft überschrieben sind."
           }
       ],
-      "badge": "NexRedact — Standardmäßig Privat",
+      "badge": "NexRedact, Standardmäßig Privat",
       "h1": "Manche Dinge auf einem Foto sind nicht zum Teilen bestimmt.",
       "p1": "Mit NexRedact zeichnen Sie Unschärfezonen über sensible Bereiche und speichern ein abgeflachtes Bild, bei dem die Unschärfe dauerhaft und nicht rückgängig zu machen ist.",
       "schemaTitle": "NexRedact Bild-Schwärzer",
@@ -203,7 +203,7 @@ const TRANSLATIONS = {
       "feat1Title": "Unschärfezonen mit der Maus zeichnen",
       "feat1Desc": "Markieren Sie per Drag & Drop einen Bereich und passen Sie die Unschärfeintensität flexibel an.",
       "feat2Title": "Permanente, unumkehrbare Schwärzung",
-      "feat2Desc": "Das heruntergeladene Bild ist abgeflacht — es gibt keine versteckten Ebenen, die wiederhergestellt werden könnten.",
+      "feat2Desc": "Das heruntergeladene Bild ist abgeflacht, es gibt keine versteckten Ebenen, die wiederhergestellt werden könnten.",
       "feat3Title": "Typische Anwendungsfälle",
       "feat3Desc": "Kfz-Kennzeichen, Kontonummern auf Belegen, Gesichter auf Fotos oder Adressdaten vor dem Teilen unkenntlich machen.",
       "feat4Title": "Nichts wird hochgeladen",
@@ -223,7 +223,7 @@ const TRANSLATIONS = {
       "ctaButton": "Zurück zum Tool"
   },
   nl: {
-      "title": "Afbeelding Anonimiser — Vervaag Gezichten, Kentekens & Gevoelige Data Lokaal | TheNexTools",
+      "title": "Afbeelding Anonimiser, Vervaag Gezichten, Kentekens & Gevoelige Data Lokaal | TheNexTools",
       "description": "Teken vervagingszones over gezichten, kentekenplaten, adressen en gevoelige gegevens. De vervaging is permanent en onomkeerbaar in uw browser.",
       "steps": [
           {
@@ -239,7 +239,7 @@ const TRANSLATIONS = {
               "desc": "Download een afgevlakt bestand waarin de originele gegevens permanent zijn vernietigd."
           }
       ],
-      "badge": "NexRedact — Standaard Privé",
+      "badge": "NexRedact, Standaard Privé",
       "h1": "Sommige dingen op een foto zijn niet bedoeld om te delen.",
       "p1": "Met NexRedact tekent u vervagingszones over alles wat gevoelig is en slaat u een afgevlakte afbeelding op waarin de vervaging permanent en onomkeerbaar is.",
       "schemaTitle": "NexRedact Afbeelding Anonimiser",
@@ -252,7 +252,7 @@ const TRANSLATIONS = {
       "feat1Title": "Teken vervagingszones met uw muis",
       "feat1Desc": "Klik en sleep om een rechthoekig gebied te selecteren en pas de vervagingsintensiteit aan.",
       "feat2Title": "Permanente, onomkeerbare vervaging",
-      "feat2Desc": "De gedownloade afbeelding is afgevlakt — er zit geen verborgen laag onder die iemand kan herstellen.",
+      "feat2Desc": "De gedownloade afbeelding is afgevlakt, er zit geen verborgen laag onder die iemand kan herstellen.",
       "feat3Title": "Veelvoorkomende toepassingen",
       "feat3Desc": "Kentekenplaten vervagen, rekeningnummers op facturen afschermen of gezichten onherkenbaar maken.",
       "feat4Title": "Er wordt niets geüpload",
@@ -272,7 +272,7 @@ const TRANSLATIONS = {
       "ctaButton": "Terug naar Tool"
   },
   it: {
-      "title": "Redattore Immagini — Sfoca Volti, Targhe e Aree Sensibili Localmente | TheNexTools",
+      "title": "Redattore Immagini, Sfoca Volti, Targhe e Aree Sensibili Localmente | TheNexTools",
       "description": "Disegna zone di sfocatura su volti, targhe, indirizzi e dati sensibili nelle tue foto. La sfocatura è permanente e irreversibile nel tuo browser.",
       "steps": [
           {
@@ -288,7 +288,7 @@ const TRANSLATIONS = {
               "desc": "Scarica un file pulito e appiattito in cui i dati originali sono distrutti permanentemente."
           }
       ],
-      "badge": "NexRedact — Privato per Impostazione",
+      "badge": "NexRedact, Privato per Impostazione",
       "h1": "Alcune cose in una foto non sono fatte per essere condivise.",
       "p1": "NexRedact ti permette di disegnare zone di sfocatura su qualsiasi elemento sensibile e salvare un'immagine appiattita in cui la sfocatura è permanente e irreversibile.",
       "schemaTitle": "Redattore Immagini NexRedact",
@@ -321,7 +321,7 @@ const TRANSLATIONS = {
       "ctaButton": "Torna allo Strumento"
   },
   ja: {
-      "title": "画像モザイク・ぼかしツール — 顔・ナンバープレート・機密情報をローカルで隠す | TheNexTools",
+      "title": "画像モザイク・ぼかしツール, 顔・ナンバープレート・機密情報をローカルで隠す | TheNexTools",
       "description": "写真内の顔、ナンバープレート、住所、機密データにぼかし領域を描画。ぼかしは永久的かつ不可逆で、ブラウザ内でローカル処理されます。",
       "steps": [
           {
@@ -337,7 +337,7 @@ const TRANSLATIONS = {
               "desc": "元のピクセルデータが完全に消去されたクリーンな画像をダウンロードします。"
           }
       ],
-      "badge": "NexRedact — デフォルトでプライベート",
+      "badge": "NexRedact, デフォルトでプライベート",
       "h1": "写真の中には、共有すべきでない情報があります。",
       "p1": "NexRedactを使えば、機密性の高い部分にぼかし領域を描画し、ぼかしが焼き付けられた復元不可能なフラット化画像を保存できます。",
       "schemaTitle": "NexRedact 画像ぼかしツール",
@@ -370,7 +370,7 @@ const TRANSLATIONS = {
       "ctaButton": "ツールに戻る"
   },
   hi: {
-      "title": "इमेज रेडैक्टर — चेहरे, नंबर प्लेट और संवेदनशील क्षेत्रों को लोकली ब्लर करें | TheNexTools",
+      "title": "इमेज रेडैक्टर, चेहरे, नंबर प्लेट और संवेदनशील क्षेत्रों को लोकली ब्लर करें | TheNexTools",
       "description": "अपनी तस्वीरों में चेहरे, लाइसेंस प्लेट, पते और संवेदनशील डेटा पर ब्लर ज़ोन बनाएं। ब्लर स्थायी है और आपके ब्राउज़र में लोकली चलता है।",
       "steps": [
           {
@@ -386,7 +386,7 @@ const TRANSLATIONS = {
               "desc": "एक साफ फ़ाइल डाउनलोड करें जहाँ मूल पिक्सेल डेटा स्थायी रूप से नष्ट हो जाता है।"
           }
       ],
-      "badge": "NexRedact — डिफ़ॉल्ट रूप से प्राइवेट",
+      "badge": "NexRedact, डिफ़ॉल्ट रूप से प्राइवेट",
       "h1": "फ़ोटो में कुछ चीज़ें साझा करने के लिए नहीं होतीं।",
       "p1": "NexRedact आपको किसी भी संवेदनशील चीज़ पर ब्लर ज़ोन बनाने और एक फ्लैटन इमेज सहेजने देता है जहाँ ब्लर स्थायी होता है और पूर्ववत नहीं किया जा सकता।",
       "schemaTitle": "NexRedact इमेज रेडैक्टर",
@@ -399,7 +399,7 @@ const TRANSLATIONS = {
       "feat1Title": "माउस से ब्लर ज़ोन बनाएं",
       "feat1Desc": "आयताकार क्षेत्र चुनने के लिए क्लिक और ड्रैग करें और ब्लर की तीव्रता समायोजित करें।",
       "feat2Title": "स्थायी, अपरिवर्तनीय रेडैक्शन",
-      "feat2Desc": "डाउनलोड की गई इमेज फ्लैटन होती है — नीचे कोई छुपी हुई लेयर नहीं होती जिसे कोई निकाल सके।",
+      "feat2Desc": "डाउनलोड की गई इमेज फ्लैटन होती है, नीचे कोई छुपी हुई लेयर नहीं होती जिसे कोई निकाल सके।",
       "feat3Title": "सामान्य उपयोग",
       "feat3Desc": "वाहन की नंबर प्लेट, रसीद के स्क्रीनशॉट पर खाता संख्या, या भीड़ की तस्वीरों में चेहरे छुपाना।",
       "feat4Title": "कुछ भी अपलोड नहीं होता",
@@ -419,7 +419,7 @@ const TRANSLATIONS = {
       "ctaButton": "टूल पर वापस जाएं"
   },
   tr: {
-      "title": "Görsel Sansürleyici — Yüzleri, Plakaları ve Hassas Alanları Yerel Olarak Bulanıklaştırın | TheNexTools",
+      "title": "Görsel Sansürleyici, Yüzleri, Plakaları ve Hassas Alanları Yerel Olarak Bulanıklaştırın | TheNexTools",
       "description": "Fotoğraflarınızdaki yüzlerin, plakaların, adreslerin ve hassas verilerin üzerine bulanıklaştırma alanları çizin. Kalıcıdır ve tarayıcınızda yerel olarak çalışır.",
       "steps": [
           {
@@ -435,7 +435,7 @@ const TRANSLATIONS = {
               "desc": "Orijinal verilerin kalıcı olarak yok edildiği temiz, düzleştirilmiş bir dosya indirin."
           }
       ],
-      "badge": "NexRedact — Varsayılan Olarak Gizli",
+      "badge": "NexRedact, Varsayılan Olarak Gizli",
       "h1": "Bir fotoğraftaki bazı şeyler paylaşılmak için değildir.",
       "p1": "NexRedact hassas olan her şeyin üzerine bulanıklaştırma bölgeleri çizmenize ve bulanıklığın kalıcı olduğu düzleştirilmiş bir görsel kaydetmenize olanak tanır.",
       "schemaTitle": "NexRedact Görsel Sansürleyici",
@@ -448,7 +448,7 @@ const TRANSLATIONS = {
       "feat1Title": "Farenizle bulanıklaştırma alanları çizin",
       "feat1Desc": "Dikdörtgen bir alan seçmek için tıklayıp sürükleyin ve bulanıklık yoğunluğunu ayarlayın.",
       "feat2Title": "Kalıcı, geri döndürülemez sansürleme",
-      "feat2Desc": "İndirilen görsel düzleştirilmiştir — altında birinin çıkarabileceği gizli bir katman yoktur.",
+      "feat2Desc": "İndirilen görsel düzleştirilmiştir, altında birinin çıkarabileceği gizli bir katman yoktur.",
       "feat3Title": "Yaygın kullanım alanları",
       "feat3Desc": "Araç ilanlarında plakaları, fatura ekran görüntülerinde hesap numaralarını veya kalabalık fotoğraflarda yüzleri gizleme.",
       "feat4Title": "Hiçbir şey yüklenmez",
@@ -468,7 +468,7 @@ const TRANSLATIONS = {
       "ctaButton": "Araca Dön"
   },
   sw: {
-      "title": "Kifuta Picha — Tia Ukungu Nyuso, Nambari za Magari na Maelezo Nyeti | TheNexTools",
+      "title": "Kifuta Picha, Tia Ukungu Nyuso, Nambari za Magari na Maelezo Nyeti | TheNexTools",
       "description": "Chora maeneo yenye ukungu juu ya nyuso, nambari za magari, anwani na data nyeti kwenye picha zako. Ukungu ni wa kudumu na hufanyika kwenye kivinjari chako.",
       "steps": [
           {
@@ -484,7 +484,7 @@ const TRANSLATIONS = {
               "desc": "Pakua faili iliyounganishwa ambapo data ya awali imefutwa kabisa."
           }
       ],
-      "badge": "NexRedact — Faragha kwa Chaguomsingi",
+      "badge": "NexRedact, Faragha kwa Chaguomsingi",
       "h1": "Baadhi ya vitu kwenye picha havipaswi kushirikiwa.",
       "p1": "NexRedact hukuruhusu kuchora maeneo ya ukungu juu ya kitu chochote nyeti, kisha kuhifadhi picha ambapo ukungu huo ni wa kudumu na hauwezi kutenduliwa.",
       "schemaTitle": "NexRedact Kifuta Picha",
@@ -517,7 +517,7 @@ const TRANSLATIONS = {
       "ctaButton": "Rudi kwenye Zana"
   },
   bn: {
-      "title": "ইমেজ রিডাক্টর — লোকালি মুখমণ্ডল, লাইসেন্স প্লেট ও সংবেদনশীল অংশ ব্লার করুন | TheNexTools",
+      "title": "ইমেজ রিডাক্টর, লোকালি মুখমণ্ডল, লাইসেন্স প্লেট ও সংবেদনশীল অংশ ব্লার করুন | TheNexTools",
       "description": "আপনার ছবিতে মুখমণ্ডল, লাইসেন্স প্লেট, ঠিকানা ও সংবেদনশীল তথ্যের ওপর ব্লার জোন আঁকুন। ব্লার স্থায়ী ও অপরিবর্তনীয় এবং ব্রাউজারে লোকালি চলে।",
       "steps": [
           {
@@ -533,7 +533,7 @@ const TRANSLATIONS = {
               "desc": "এমন একটি ফাইল ডাউনলোড করুন যেখানে মূল ডেটা স্থায়ীভাবে মুছে গেছে।"
           }
       ],
-      "badge": "NexRedact — ডিফল্টভাবে প্রাইভেট",
+      "badge": "NexRedact, ডিফল্টভাবে প্রাইভেট",
       "h1": "ছবির কিছু জিনিস শেয়ার করার জন্য নয়।",
       "p1": "NexRedact আপনাকে যেকোনো সংবেদনশীল অংশের ওপর ব্লার জোন আঁকতে এবং স্থায়ীভাবে ব্লার করা ফ্ল্যাটেনড ছবি সেভ করতে দেয়।",
       "schemaTitle": "NexRedact ইমেজ রিডাক্টর",
@@ -546,7 +546,7 @@ const TRANSLATIONS = {
       "feat1Title": "মাউস দিয়ে ব্লার জোন আঁকুন",
       "feat1Desc": "ক্লিক ও ড্র্যাগ করে আয়তাকার অংশ নির্বাচন করুন এবং ব্লারের মাত্রা নিয়ন্ত্রণ করুন।",
       "feat2Title": "স্থায়ী ও অপরিবর্তনীয় রিডাকশন",
-      "feat2Desc": "ডাউনলোড করা ছবিটি ফ্ল্যাটেনড — নিচে কোনো লুকানো লেয়ার থাকে না যা কেউ পুনরুদ্ধার করতে পারে।",
+      "feat2Desc": "ডাউনলোড করা ছবিটি ফ্ল্যাটেনড, নিচে কোনো লুকানো লেয়ার থাকে না যা কেউ পুনরুদ্ধার করতে পারে।",
       "feat3Title": "সাধারণ ব্যবহার",
       "feat3Desc": "গাড়ির লাইসেন্স প্লেট, ইনভয়েস স্ক্রিনশটে অ্যাকাউন্ট নম্বর বা ভিড়ের ছবিতে মুখমণ্ডল ব্লার করা।",
       "feat4Title": "কিছুই আপলোড হয় না",

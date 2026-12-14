@@ -3,8 +3,8 @@ import { locales, ogLocales } from '@/lib/i18n-config';
 
 const TRANSLATIONS = {
   en: {
-    title: 'Documentation | TheNexTools',
-    description: 'Learn how to use TheNexTools suite of privacy-first utilities.',
+    title: 'Documentation & Offline Setup Guides | TheNexTools',
+    description: 'Step-by-step guides for NexData Recovery, NexPDF Toolkit, NexImage Toolkit, and offline PWA installation. Learn how to process files 100% locally.',
     h1: 'Documentation',
     textMuted: 'Guides and quick-start tips for TheNexTools.',
     sec1Title: 'NexData Recovery',

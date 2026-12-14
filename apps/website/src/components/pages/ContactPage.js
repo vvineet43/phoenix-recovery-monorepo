@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Wrench, CreditCard, Mail, Lock, Clock, RotateCcw } from 'lucide-react';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
 
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }) {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
           width: 1200,
           height: 630,
-          alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+          alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
         },
       ],
     },
@@ -55,28 +56,28 @@ export default async function ContactPage({ params }) {
 
   const topics = [
     {
-      icon: '🛠️',
+      Icon: Wrench,
       title: t.supportTitle,
       desc: t.supportDesc,
       email: 'support@thenextools.com',
       subject: d.meta.contact.subjectSupport,
     },
     {
-      icon: '💳',
+      Icon: CreditCard,
       title: t.billingTitle,
       desc: t.billingDesc,
       email: 'support@thenextools.com',
       subject: d.meta.contact.subjectBilling,
     },
     {
-      icon: '📬',
+      Icon: Mail,
       title: t.generalTitle,
       desc: t.generalDesc,
       email: 'contact@thenextools.com',
       subject: d.meta.contact.subjectGeneral,
     },
     {
-      icon: '🔐',
+      Icon: Lock,
       title: t.securityTitle,
       desc: t.securityDesc,
       email: 'contact@thenextools.com',
@@ -129,14 +130,16 @@ export default async function ContactPage({ params }) {
       {/* Topic cards */}
       <div className="container" style={{ maxWidth: '900px' }}>
         <div className="grid-2" style={{ gap: '1.5rem', marginBottom: '4rem' }}>
-          {topics.map((item) => (
+          {topics.map(({ Icon, ...item }) => (
             <a
               key={item.title}
               href={`mailto:${item.email}?subject=${encodeURIComponent(item.subject)}`}
               style={{ textDecoration: 'none' }}
             >
               <div className="feature-card" style={{ height: '100%', cursor: 'pointer' }}>
-                <div style={{ fontSize: '2rem', marginBottom: '0.75rem', lineHeight: 1 }}>{item.icon}</div>
+                <div className="mono-icon-box" style={{ marginBottom: '0.85rem' }}>
+                  <Icon size={18} />
+                </div>
                 <h2 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.6rem' }}>{item.title}</h2>
                 <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: '1.65', flex: 1 }}>{item.desc}</p>
                 <div style={{
@@ -227,7 +230,7 @@ export default async function ContactPage({ params }) {
             borderRadius: 'var(--radius-lg)',
             padding: '1.75rem',
           }}>
-            <div style={{ fontSize: '1.5rem', marginBottom: '0.75rem' }}>⏱</div>
+            <div className="mono-icon-box" style={{ marginBottom: '0.85rem' }}><Clock size={18} /></div>
             <h2 style={{ fontSize: '1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{t.responseTimeTitle}</h2>
             <p style={{ fontSize: '0.875rem', color: 'var(--text-muted)', lineHeight: '1.65' }}>
               {t.responseTimeDesc}
@@ -239,7 +242,7 @@ export default async function ContactPage({ params }) {
             borderRadius: 'var(--radius-lg)',
             padding: '1.75rem',
           }}>
-            <div style={{ fontSize: '1.5rem', marginBottom: '0.75rem' }}>💸</div>
+            <div className="mono-icon-box" style={{ marginBottom: '0.85rem' }}><RotateCcw size={18} /></div>
             <h2 style={{ fontSize: '1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{t.refundRequestsTitle}</h2>
             <p style={{ fontSize: '0.875rem', color: 'var(--text-muted)', lineHeight: '1.65' }}>
               {t.refundRequestsDesc}

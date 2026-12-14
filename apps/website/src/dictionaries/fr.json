@@ -44,7 +44,8 @@
     "refund": "Politique de remboursement",
     "privacy": "politique de confidentialité",
     "terms": "Conditions d'utilisation",
-    "sitemap": "Plan du site"
+    "sitemap": "Plan du site",
+    "llmInfo": "Infos LLM"
   },
   "home": {
     "heroBadge": "Logiciel de bureau professionnel",
@@ -86,7 +87,7 @@
     "howTitle": "Comment NexData trouve ce qui manque aux autres outils",
     "howSubtitle": "La plupart des outils de récupération s'appuient sur le système de fichiers. Lorsque cela disparaît – formaté, corrompu ou tout simplement manquant – ils n'ont plus rien avec quoi travailler. NexData n'en a pas besoin.",
     "howCard1Title": "Analyse du secteur brut",
-    "howCard1Desc": "Au lieu de demander au système de fichiers ce qu'il y a sur le disque, NexData lit directement les secteurs physiques. Il reconnaît les types de fichiers par leurs en-têtes binaires — JPEG, MP4, PDF, DOCX — et les reconstruit indépendamment de ce que dit la table de partition. C'est ainsi que fonctionne la récupération sur les disques qui ne peuvent même pas être montés.",
+    "howCard1Desc": "Au lieu de demander au système de fichiers ce qu'il y a sur le disque, NexData lit directement les secteurs physiques. Il reconnaît les types de fichiers par leurs en-têtes binaires, JPEG, MP4, PDF, DOCX, et les reconstruit indépendamment de ce que dit la table de partition. C'est ainsi que fonctionne la récupération sur les disques qui ne peuvent même pas être montés.",
     "howCard2Title": "Réparation vidéo pour les séquences corrompues",
     "howCard2Desc": "Les fichiers vidéo récupérés à partir de lecteurs fragmentés sont presque toujours illisibles : les en-têtes des conteneurs sont mutilés pendant le processus de récupération. Le module de réparation de NexData prend un clip de référence fonctionnel de la même caméra et l'utilise pour reconstruire les en-têtes corrompus, rendant ainsi les images à nouveau visibles.",
     "howCard3Title": "Prise en charge des volumes chiffrés",
@@ -159,7 +160,7 @@
     "refundRequestsDesc": "NexData Pro est livré avec une garantie de remboursement de 10 jours. Envoyez un e-mail à l'assistance avec votre numéro de commande et nous le traiterons dans les plus brefs délais. Consultez notre politique de remboursement pour plus de détails."
   },
   "imageToolkit": {
-    "heroBadge": "NexImage — Local et privé",
+    "heroBadge": "NexImage, Local et privé",
     "heroTitle": "Quatre outils d'image qui ne touchent jamais à un serveur.",
     "heroDesc": "Compressez, convertissez, expurgez et nettoyez les métadonnées de vos images, le tout dans un seul onglet de navigateur. Rien n'est téléchargé. Les outils s'exécutent sur votre matériel à l'aide de l'API Canvas native du navigateur, de sorte qu'ils fonctionnent même après que vous vous soyez déconnecté d'Internet.",
     "heroCta": "Ouvrir NexImage",
@@ -178,13 +179,13 @@
     "converterFeature3": "Pas de plafond de taille de fichier ni de limite quotidienne",
     "converterCta": "Ouvrir le convertisseur →",
     "redactorTitle": "Rédacteur de la confidentialité",
-    "redactorDesc": "Dessinez des zones de flou sur les visages, les plaques, les adresses, les données financières — tout ce qui est sensible. Ajustez l’intensité du flou par zone. Le résultat est une image aplatie où le flou est permanent et irréversible.",
+    "redactorDesc": "Dessinez des zones de flou sur les visages, les plaques, les adresses, les données financières, tout ce qui est sensible. Ajustez l’intensité du flou par zone. Le résultat est une image aplatie où le flou est permanent et irréversible.",
     "redactorFeature1": "Force de flou variable par région",
     "redactorFeature2": "Plusieurs zones par image",
     "redactorFeature3": "Sortie aplatie – pas de couches récupérables",
     "redactorCta": "Ouvrir le rédacteur →",
     "stripperTitle": "Extracteur de métadonnées EXIF",
-    "stripperDesc": "Chaque photo de votre téléphone intègre les coordonnées GPS, les horodatages, les informations sur l'appareil, etc. NexStrip vous montre tous les champs, puis les supprime tous — de sorte que la photo que vous partagez ne porte pas votre adresse personnelle dans les propriétés du fichier.",
+    "stripperDesc": "Chaque photo de votre téléphone intègre les coordonnées GPS, les horodatages, les informations sur l'appareil, etc. NexStrip vous montre tous les champs, puis les supprime tous, de sorte que la photo que vous partagez ne porte pas votre adresse personnelle dans les propriétés du fichier.",
     "stripperFeature1": "Révèle et supprime les données de localisation GPS",
     "stripperFeature2": "Affiche tous les champs de métadonnées avant de les supprimer",
     "stripperFeature3": "Téléchargez des copies vierges individuellement ou au format ZIP",
@@ -201,13 +202,13 @@
     "ctaSubtitle": "Fonctionne dans Chrome, Firefox, Safari et Edge sur Mac, Windows et Linux."
   },
   "pdfToolkit": {
-    "heroBadge": "NexPDF — Gratuit et privé",
+    "heroBadge": "NexPDF, Gratuit et privé",
     "heroTitle": "Modifiez des PDF sans transmettre vos fichiers au serveur de quelqu'un d'autre.",
     "heroDesc": "Chaque fois que vous utilisez un outil PDF en ligne gratuit, votre document est téléchargé vers une entreprise dont vous n'avez jamais entendu parler, traité sur ses machines et (peut-être) supprimé par la suite. NexPDF ignore tout cela. Fusionner, signer, compresser, caviarder : tout se passe ici, dans votre navigateur. Aucun compte. Pas d'attente. Aucune trace laissée.",
     "includedTitle": "Ce que vous pouvez réellement faire avec",
     "includedSubtitle": "Les tâches PDF qui surviennent chaque semaine sont gérées localement, comme elles devraient l'être.",
     "signTitle": "Signer et annoter",
-    "signDesc": "Dessinez votre signature avec une souris ou votre doigt sur un écran tactile. Ou tapez-le et choisissez une police qui semble manuscrite. Placez-le n'importe où sur la page, redimensionnez-le, puis exportez un PDF aplati — aucun calque caché, aucun champ de signature modifiable laissé derrière.",
+    "signDesc": "Dessinez votre signature avec une souris ou votre doigt sur un écran tactile. Ou tapez-le et choisissez une police qui semble manuscrite. Placez-le n'importe où sur la page, redimensionnez-le, puis exportez un PDF aplati, aucun calque caché, aucun champ de signature modifiable laissé derrière.",
     "assembleTitle": "Fusionner, réorganiser et extraire des pages",
     "assembleDesc": "Chargez plusieurs PDF, faites glisser les pages jusqu'à ce qu'elles soient dans le bon ordre, faites pivoter latéralement tout ce qui est passé par le scanner et extrayez des pages spécifiques en tant que fichiers autonomes.",
     "compressTitle": "Compresser avec un aperçu",
@@ -337,7 +338,7 @@
       },
       "split-pdf": {
         "title": "Diviser un PDF localement : extraire des pages sans les télécharger | TheNexTools",
-        "description": "Extrayez des pages spécifiques d'un PDF ou divisez-le en documents distincts. S'exécute localement dans votre navigateur — aucun serveur impliqué.",
+        "description": "Extrayez des pages spécifiques d'un PDF ou divisez-le en documents distincts. S'exécute localement dans votre navigateur, aucun serveur impliqué.",
         "h1": "Retirez les pages dont vous avez besoin.",
         "p": "Vous disposez d'un rapport de 200 pages mais vous n'avez besoin que des pages 14 à 22. Ou vous souhaitez diviser un document en trois fichiers distincts par chapitre. NexPDF gère les deux sans rien télécharger.",
         "features": [
@@ -364,8 +365,8 @@
         "toolParam": "split"
       },
       "pdf-to-images": {
-        "title": "PDF en JPG/PNG localement — Convertir des pages en images | TheNexTools",
-        "description": "Transformez chaque page d'un PDF en une image JPEG ou PNG de haute qualité. Traité dans votre navigateur — aucun téléchargement requis.",
+        "title": "PDF en JPG/PNG localement: Convertir des pages en images | TheNexTools",
+        "description": "Transformez chaque page d'un PDF en une image JPEG ou PNG de haute qualité. Traité dans votre navigateur, aucun téléchargement requis.",
         "h1": "Transformez les pages PDF en images.",
         "p": "Besoin d'intégrer une page d'un contrat dans une présentation ? Ou enregistrer une maquette de conception PDF au format PNG individuel ? NexPDF convertit chaque page en une image haute résolution : choisissez JPEG pour les fichiers plus petits ou PNG pour une qualité sans perte.",
         "features": [
@@ -392,7 +393,7 @@
         "toolParam": "images"
       },
       "scan-to-pdf": {
-        "title": "Numériser vers PDF — Utilisez votre appareil photo comme scanner de documents | TheNexTools",
+        "title": "Numériser vers PDF: Utilisez votre appareil photo comme scanner de documents | TheNexTools",
         "description": "Capturez des documents physiques avec votre appareil photo et convertissez-les instantanément en pages PDF. Tout reste sur votre appareil.",
         "h1": "Utilisez l'appareil photo de votre téléphone comme scanner de documents.",
         "p": "Pointez votre appareil photo vers un reçu, un tableau blanc ou un formulaire papier : NexPDF le capture et le convertit en une page PDF propre. Aucun matériel de scanner dédié n'est nécessaire et les images ne quittent jamais votre appareil.",
@@ -504,7 +505,7 @@
         "toolParam": "watermark"
       },
       "ocr-pdf": {
-        "title": "OCR PDF localement — Extraire le texte des documents numérisés | TheNexTools",
+        "title": "OCR PDF localement: Extraire le texte des documents numérisés | TheNexTools",
         "description": "Convertissez les PDF et les images numérisés en texte consultable et sélectionnable à l'aide de l'OCR basé sur un navigateur. Aucun téléchargement requis.",
         "h1": "Obtenez du texte consultable à partir d’un document numérisé.",
         "p": "Quelqu'un vous a envoyé un scan d'un contrat et vous devez copier un paragraphe. Ou vous avez une pile de vieux documents papier photographiés au format PDF et devez les parcourir. Le moteur OCR de NexPDF lit le texte de l'image et vous donne un résultat copiable et consultable.",
@@ -532,7 +533,7 @@
         "toolParam": "ocr"
       },
       "redact-pdf": {
-        "title": "Masquer les PDF localement — Masquer définitivement le texte sensible | TheNexTools",
+        "title": "Masquer les PDF localement: Masquer définitivement le texte sensible | TheNexTools",
         "description": "Dessinez des cases noires sur les noms, les numéros et les adresses dans votre PDF. La rédaction est permanente : le texte masqué ne peut pas être récupéré.",
         "h1": "Noircissez ce qui ne devrait pas être visible.",
         "p": "Dessinez des cases de rédaction sur les numéros de sécurité sociale, les noms de clients, les chiffres financiers ou tout autre élément qui doit rester caché. La sortie est aplatie : le texte en dessous est définitivement détruit, pas seulement recouvert d'une forme.",
@@ -560,7 +561,7 @@
         "toolParam": "redact"
       },
       "html-to-pdf": {
-        "title": "HTML en PDF localement — Convertir le contenu Web en PDF | TheNexTools",
+        "title": "HTML en PDF localement: Convertir le contenu Web en PDF | TheNexTools",
         "description": "Collez le code HTML et récupérez instantanément un PDF formaté. Prend en charge le style CSS. S'exécute dans votre navigateur.",
         "h1": "Transformez le HTML en un PDF téléchargeable.",
         "p": "Collez votre HTML (un modèle de facture, une mise en page de rapport, un e-mail stylisé) et NexPDF le restitue sous la forme d'un PDF propre que vous pouvez enregistrer ou imprimer. Pratique pour les développeurs qui ont besoin d’un aperçu rapide du PDF sans configurer de navigateur sans tête.",
@@ -588,7 +589,7 @@
         "toolParam": "html"
       },
       "images-to-pdf": {
-        "title": "Images au format PDF localement — Combinez des photos dans un document | TheNexTools",
+        "title": "Images au format PDF localement: Combinez des photos dans un document | TheNexTools",
         "description": "Convertissez les images JPG, PNG et WebP en un seul document PDF. Réorganisez les pages, ajustez les marges et téléchargez, le tout dans votre navigateur.",
         "h1": "Transformez une pile d'images en un seul PDF.",
         "p": "Vous avez photographié un document de plusieurs pages avec votre téléphone et vous en avez maintenant besoin sous forme de PDF unique. Ou vous disposez d’un ensemble de maquettes de conception qui doivent être éditées sous forme d’un seul fichier. Déposez-les, organisez la commande et exportez.",
@@ -672,7 +673,7 @@
         "toolParam": "rearrange"
       },
       "sign-pdf": {
-        "title": "Signez un PDF localement — Ajoutez votre signature sans imprimer | TheNexTools",
+        "title": "Signez un PDF localement: Ajoutez votre signature sans imprimer | TheNexTools",
         "description": "Dessinez ou tapez votre signature sur n'importe quelle page PDF. La sortie est aplatie afin que la signature ne puisse pas être déplacée ou modifiée. Aucun téléchargement requis.",
         "h1": "Signez-le sans l’imprimer.",
         "p": "Dessinez votre signature avec une souris ou un écran tactile, ou saisissez-la et choisissez une police cursive. Placez-le sur la ligne de droite, redimensionnez-le et exportez un PDF aplati. La signature fait partie de la page : elle ne peut pas être sélectionnée, déplacée ou modifiée par le destinataire.",
@@ -700,7 +701,7 @@
         "toolParam": "sign"
       },
       "add-page-numbers": {
-        "title": "Ajouter des numéros de page au PDF localement — Pagination automatique | TheNexTools",
+        "title": "Ajouter des numéros de page au PDF localement: Pagination automatique | TheNexTools",
         "description": "Ajoutez des numéros de page séquentiels à votre PDF. Choisissez la position et le style. S'exécute localement dans votre navigateur.",
         "h1": "Numérotez automatiquement vos pages.",
         "p": "Rapports, manuscrits, dossiers judiciaires – tout ce qui dépasse quelques pages nécessite généralement des numéros de page. Choisissez où ils vont (en bas au centre, en haut à droite, etc.) et NexPDF les tamponne sur chaque page.",
@@ -728,7 +729,7 @@
         "toolParam": "page-numbers"
       },
       "text-to-pdf": {
-        "title": "Texte en PDF localement — Convertir du texte brut en un document formaté | TheNexTools",
+        "title": "Texte en PDF localement: Convertir du texte brut en un document formaté | TheNexTools",
         "description": "Collez du texte brut et obtenez un PDF propre et formaté. Préserve les sauts de ligne et l’espacement. S'exécute dans votre navigateur.",
         "h1": "Transformez du texte brut en un véritable PDF.",
         "p": "Vous avez des notes de réunion, des journaux de serveur ou un extrait de code qui doit être publié au format PDF. Collez le texte, vérifiez l'aperçu et téléchargez un document proprement formaté. Les sauts de ligne et l’espacement sont conservés exactement.",
@@ -788,7 +789,7 @@
       "ogLocale": "fr_FR"
     },
     "home": {
-      "title": "TheNexTools — Utilitaires de bureau privés et hors ligne",
+      "title": "TheNexTools: Utilitaires de bureau privés et hors ligne",
       "description": "Éditeur PDF hors ligne gratuit, compresseur d'images, convertisseur, suppresseur EXIF et récupération de données. 100 % local sans aucun envoi."
     },
     "contact": {
@@ -799,26 +800,26 @@
       "subjectSecurity": "Problème de sécurité/confidentialité"
     },
     "dataRecovery": {
-      "title": "NexData Recovery — Récupérer les fichiers supprimés des lecteurs formatés | LesOutilsNex",
+      "title": "NexData Recovery: Récupérer les fichiers supprimés des lecteurs formatés | LesOutilsNex",
       "description": "Récupérez photos, vidéos et documents supprimés de disques formatés et cartes SD par analyse de secteurs bruts. Analyse et aperçu gratuits."
     },
     "pdfToolkit": {
-      "title": "NexPDF — Modifier, signer, fusionner et compresser des PDF hors ligne | LesOutilsNex",
+      "title": "NexPDF: Modifier, signer, fusionner et compresser des PDF hors ligne | LesOutilsNex",
       "breadcrumbHome": "Maison",
       "description": "Éditez, fusionnez, divisez, compressez, signez, masquez et lancez l'OCR sur vos PDF hors ligne dans votre navigateur. Gratuit et sans upload."
     },
     "imageToolkit": {
-      "title": "NexImage Toolkit — Compresser, convertir, caviarder et supprimer les métadonnées | TheNexTools",
+      "title": "NexImage Toolkit: Compresser, convertir, caviarder et supprimer les métadonnées | TheNexTools",
       "description": "Compressez JPG/PNG/WebP, convertissez par lots, floutez visages et plaques et supprimez les données EXIF GPS localement sans téléversement."
     }
   },
   "imageTools": {
     "compressor": {
       "uploadTitle": "Déposez des images ici",
-      "uploadSubtitle": "JPG, PNG, WebP — pris en charge par lots",
+      "uploadSubtitle": "JPG, PNG, WebP, pris en charge par lots",
       "formatLabel": "Format de sortie",
       "qualityLabel": "Qualité:",
-      "losslessNotice": "(sans perte — ignoré pour PNG)",
+      "losslessNotice": "(sans perte, ignoré pour PNG)",
       "recompressBtn": "Tout recompresser",
       "addBtn": "Ajouter",
       "clearBtn": "Clair",
@@ -848,7 +849,7 @@
     },
     "exifStripper": {
       "uploadTitle": "Déposez des images ici",
-      "uploadSubtitle": "JPG, PNG, WebP — uniques ou par lots",
+      "uploadSubtitle": "JPG, PNG, WebP, uniques ou par lots",
       "processedInfo": "{done}de{total}traité",
       "gpsDanger": "⚠ Coordonnées GPS détectées et supprimées",
       "noGpsSuccess": "✓ Aucune donnée GPS trouvée",

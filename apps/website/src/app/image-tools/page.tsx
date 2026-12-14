@@ -2,7 +2,7 @@ import ImageCompressorWrapper from '../../components/image-tools/ImageCompressor
 
 export const metadata = {
   title: 'Image Compressor | TheNexTools',
-  description: 'Compress JPG, PNG, and WebP images locally in your browser. Adjust quality, choose output format, and download — no uploads, no accounts, no watermarks.',
+  description: 'Compress JPG, PNG, and WebP images locally in your browser. Adjust quality, choose output format, and download with no uploads or watermarks.',
   manifest: '/image-manifest.json',
   alternates: {
     canonical: '/image-tools',
@@ -13,7 +13,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Image Compressor | TheNexTools',
-    description: 'Compress JPG, PNG, and WebP images locally in your browser. Adjust quality, choose output format, and download — no uploads, no accounts, no watermarks.',
+    description: 'Compress JPG, PNG, and WebP images locally in your browser. Adjust quality, choose output format, and download with no uploads or watermarks.',
     type: 'website',
     images: [
       {
@@ -26,7 +26,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Image Compressor | TheNexTools',
-    description: 'Compress JPG, PNG, and WebP images locally in your browser. Adjust quality, choose output format, and download — no uploads, no accounts, no watermarks.',
+    description: 'Compress JPG, PNG, and WebP images locally in your browser. Adjust quality, choose output format, and download with no uploads or watermarks.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
 };

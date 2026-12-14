@@ -1,8 +1,9 @@
 {
-  "name": "NexStrip — EXIF Stripper",
+  "name": "NexStrip: EXIF Stripper",
   "short_name": "NexStrip",
   "description": "Strip GPS coordinates and camera metadata from your photos locally.",
   "start_url": "/exif-tools",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0f172a",

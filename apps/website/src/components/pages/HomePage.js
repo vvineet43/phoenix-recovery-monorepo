@@ -35,7 +35,7 @@ export async function generateMetadata({ params }) {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
           width: 1200,
           height: 630,
-          alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+          alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
         },
       ],
     },

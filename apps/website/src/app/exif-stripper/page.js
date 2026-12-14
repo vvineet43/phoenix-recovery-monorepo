@@ -9,8 +9,8 @@ const STRIPPER_STEPS = [
 ];
 
 export const metadata = {
-  title: 'EXIF Metadata Stripper — Remove Photo GPS Data | TheNexTools',
-  description: 'See the hidden data embedded in your photos — GPS location, device model, timestamps — and strip all of it before sharing. Runs locally in your browser.',
+  title: 'EXIF Metadata Stripper: Remove Photo GPS Data | TheNexTools',
+  description: 'See hidden metadata embedded in photos, including GPS coordinates, camera model, and timestamps, and strip all of it locally in your browser.',
   manifest: '/exif-manifest.json',
   alternates: {
     canonical: '/exif-stripper',
@@ -23,8 +23,8 @@ export const metadata = {
     }
   },
   openGraph: {
-    title: 'EXIF Metadata Stripper — Remove Photo GPS Data | TheNexTools',
-    description: 'See the hidden data embedded in your photos — GPS location, device model, timestamps — and strip all of it before sharing. Runs locally in your browser.',
+    title: 'EXIF Metadata Stripper: Remove Photo GPS Data | TheNexTools',
+    description: 'See hidden metadata embedded in photos, including GPS coordinates, camera model, and timestamps, and strip all of it locally in your browser.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
@@ -34,14 +34,14 @@ export const metadata = {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'EXIF Metadata Stripper — Remove Photo GPS Data | TheNexTools',
-    description: 'See the hidden data embedded in your photos — GPS location, device model, timestamps — and strip all of it before sharing. Runs locally in your browser.',
+    title: 'EXIF Metadata Stripper: Remove Photo GPS Data | TheNexTools',
+    description: 'See hidden metadata embedded in photos, including GPS coordinates, camera model, and timestamps, and strip all of it locally in your browser.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
 };
@@ -153,10 +153,10 @@ export default function ExifStripperLanding() {
       />
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexStrip — Free &amp; Private</div>
+        <div className="badge">NexStrip: Free &amp; Private</div>
         <h1>Your photos know where you live. Seriously.</h1>
         <p style={{ marginBottom: '3rem' }}>
-          Every photo from your phone has GPS coordinates baked into the file — accurate to a few meters. It also has your device model, the exact time you took the shot, and sometimes your name. Most people have no idea this data is there. NexStrip shows you everything, then strips it out before you share the photo with anyone.
+          Every photo from your phone embeds GPS coordinates accurate to a few meters, plus your device model, exact capture timestamp, and camera settings. NexStrip inspects all embedded metadata and strips it cleanly before you share a photo.
         </p>
         <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
           <ExifStripperPageWrapper hideHeader={true} />
@@ -196,11 +196,11 @@ export default function ExifStripperLanding() {
             </div>
             <div className="feature-card">
               <h3>Device fingerprint</h3>
-              <p>Camera make, model, serial number, software version, lens data — all of it is stored in the image file. In legal or investigative contexts, this can directly link a photo to a specific device and person. Most people sharing vacation photos don&apos;t realize they&apos;re also sharing their phone&apos;s identity.</p>
+              <p>Camera make, model, serial number, software version, and lens details are stored in the image file. In investigative contexts, this links a photo directly to a specific device, so stripping it protects your privacy.</p>
             </div>
             <div className="feature-card">
               <h3>Timestamps and capture settings</h3>
-              <p>The original capture time, any editing timestamps, ISO, shutter speed, aperture — it&apos;s all there. If you&apos;d rather not broadcast exactly when and how you took every photo, stripping this is basic digital hygiene.</p>
+              <p>The original capture time, editing timestamps, ISO, shutter speed, and aperture are all recorded inside photo headers. Stripping them is basic digital hygiene when you prefer not to broadcast when or how a photo was taken.</p>
             </div>
             <div className="feature-card">
               <h3>Everything processed locally</h3>

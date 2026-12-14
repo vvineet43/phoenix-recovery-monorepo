@@ -9,7 +9,7 @@ import { getDictionary } from '@/dictionaries';
 const TRANSLATIONS = {
   en: {
     title: 'Sitemap | TheNexTools',
-    description: 'Navigate through TheNexTools. Complete index of all our online PDF tools, image compressors, metadata strippers, and offline data recovery applications.',
+    description: 'Browse the complete index of TheNexTools local PDF tools, image compressors, EXIF metadata strippers, docs, and offline data recovery apps.',
     badge: 'Index',
     h1: 'Sitemap',
     sub: 'Find direct links to every utility, tool, documentation page, and policy document across TheNexTools.',
@@ -513,6 +513,7 @@ export async function generateMetadata({ params }) {
       type: 'website',
       siteName: 'TheNexTools',
       locale: ogLocales[lang] || 'en_US',
+      url: `https://thenextools.com/${lang}/sitemap`,
       images: [
         {
           url: 'https://thenextools.com/thenextools-com-og-image.png',
@@ -540,7 +541,7 @@ export default async function SitemapPage({ params }) {
   const pdfTools = Object.entries(TOOLS_METADATA).map(([slug, meta]) => {
     const locTool = d?.pdfTools?.tools?.[slug];
     const fallbackTitle = slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-    const cleanTitle = locTool?.title ? locTool.title.split('—')[0].split('–')[0].split('|')[0].trim() : fallbackTitle;
+    const cleanTitle = locTool?.title ? locTool.title.split(':')[0].split('–')[0].split('|')[0].trim() : fallbackTitle;
     return {
       slug,
       title: cleanTitle,
@@ -601,6 +602,13 @@ export default async function SitemapPage({ params }) {
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>{t.contactDesc}</p>
+              </Link>
+              <Link href={getLink('/llm-info')} className="dashboard-card">
+                <div className="dashboard-card-header">
+                  <h3>{d.footer?.llmInfo || 'LLM Info'}</h3>
+                  <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
+                </div>
+                <p>Structured product facts, tool specs, pricing, and machine-readable agent endpoints.</p>
               </Link>
             </div>
           </div>

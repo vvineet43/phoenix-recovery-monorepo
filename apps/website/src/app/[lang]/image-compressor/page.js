@@ -5,31 +5,31 @@ import { getDictionary } from '@/dictionaries';
 
 const TRANSLATIONS = {
   en: {
-    title: 'Image Compressor — Shrink JPG, PNG, WebP Locally | TheNexTools',
-    description: 'Compress images in your browser without uploading them. Adjust quality, compare before and after at full resolution, and download — individually or as a batch ZIP.',
+    title: 'Image Compressor: Shrink JPG, PNG & WebP Locally | TheNexTools',
+    description: 'Compress JPG, PNG, and WebP images offline in your browser. Adjust quality, compare full-res before/after, and download individually or as a ZIP.',
     steps: [
       { title: 'Add Images', desc: 'Select or drag JPG, PNG, or WebP files into the compressor.' },
       { title: 'Tune Compression', desc: 'Adjust the quality slider and preview original vs. compressed side-by-side.' },
       { title: 'Download Output', desc: 'Save your compressed images individually or as a single consolidated ZIP.' }
     ],
-    badge: 'NexCompress — Local & Private',
+    badge: 'NexCompress: Local & Private',
     h1: 'Compress images without uploading them anywhere.',
-    p1: 'Every other image compressor sends your files to a server, processes them remotely, and sends them back. That\'s fine until it isn\'t — the file is too large, the queue is slow, or the image is something you\'d rather keep private. NexCompress runs the same compression algorithms directly in your browser. Faster, no size limits, and nothing leaves your machine.',
+    p1: 'Every other image compressor sends your files to a server, processes them remotely, and sends them back. That\'s fine until it isn\'t, the file is too large, the queue is slow, or the image is something you\'d rather keep private. NexCompress runs the same compression algorithms directly in your browser. Faster, no size limits, and nothing leaves your machine.',
     schemaTitle: 'NexCompress Image Compressor',
     schemaHome: 'Home',
     schemaToolkit: 'Image Toolkit',
     schemaTool: 'Image Compressor',
     howToTitle: 'How to compress images offline',
     diffTitle: 'What makes this different from TinyPNG',
-    diffDesc: 'The things that actually matter when you\'re compressing images on a regular basis — not just one file at a time through a web form.',
+    diffDesc: 'The things that actually matter when you\'re compressing images on a regular basis, not just one file at a time through a web form.',
     feat1Title: 'Output to JPEG, PNG, or WebP',
     feat1Desc: 'Pick your output format as part of the compression step. PNGs with transparency stay lossless. For JPEG and WebP, drag the quality slider anywhere from 10% to 100% and the estimated file size updates as you move it. You see the trade-off before you commit.',
     feat2Title: 'Side-by-side comparison at full resolution',
-    feat2Desc: 'Every compressed image gets a compare view — original on the left, compressed on the right, both at full width. You can actually see the quality difference (or lack of it) before downloading anything.',
+    feat2Desc: 'Every compressed image gets a compare view, original on the left, compressed on the right, both at full width. You can actually see the quality difference (or lack of it) before downloading anything.',
     feat3Title: 'Batch processing with running totals',
     feat3Desc: 'Drop an entire folder in at once. NexCompress works through them sequentially and keeps a running tally of total space saved. Download files one at a time or grab the whole batch as a single ZIP.',
     feat4Title: 'No account, no upload, no artificial caps',
-    feat4Desc: 'Most web compressors limit you to 5MB per file unless you sign up. Some watermark the output. NexCompress doesn\'t do any of that — the only limit is your browser\'s available memory, which on any modern machine handles hundreds of megabytes easily.',
+    feat4Desc: 'Most web compressors limit you to 5MB per file unless you sign up. Some watermark the output. NexCompress doesn\'t do any of that, the only limit is your browser\'s available memory, which on any modern machine handles hundreds of megabytes easily.',
     faqTitle: 'Frequently Asked Questions',
     faqSubtitle: 'Everything you need to know about NexCompress image compression.',
     faqQ1: 'How does local image compression work?',
@@ -45,14 +45,14 @@ const TRANSLATIONS = {
     ctaButton: 'Back to Tool'
   },
   es: {
-    title: 'Compresor de Imágenes — Comprimir JPG, PNG, WebP Localmente | TheNexTools',
-    description: 'Comprime imágenes en tu navegador sin subirlas. Ajusta la calidad, compara antes y después a resolución completa y descarga — individual o en ZIP.',
+    title: 'Compresor de Imágenes: Comprimir JPG, PNG, WebP Localmente | TheNexTools',
+    description: 'Comprime imágenes en tu navegador sin subirlas. Ajusta la calidad, compara antes y después a resolución completa y descarga, individual o en ZIP.',
     steps: [
       { title: 'Añadir Imágenes', desc: 'Selecciona o arrastra archivos JPG, PNG o WebP al compresor.' },
       { title: 'Ajustar Compresión', desc: 'Ajusta la barra de calidad y compara el original contra el comprimido lado a lado.' },
       { title: 'Descargar Salida', desc: 'Guarda tus imágenes comprimidas de forma individual o como un archivo ZIP consolidado.' }
     ],
-    badge: 'NexCompress — Local y Privado',
+    badge: 'NexCompress: Local y Privado',
     h1: 'Comprime imágenes sin subirlas a ningún sitio.',
     p1: 'La mayoría de compresores envían tus archivos a un servidor, los procesan remotamente y los devuelven. Eso está bien hasta que deja de estarlo: la cola es lenta, el archivo es demasiado grande o la imagen es algo confidencial. NexCompress ejecuta los mismos algoritmos directamente en tu navegador. Más rápido, sin límites y tus archivos no salen de tu máquina.',
     schemaTitle: 'NexCompress Compresor de Imágenes',
@@ -85,31 +85,31 @@ const TRANSLATIONS = {
     ctaButton: 'Volver a la herramienta'
   },
   pt: {
-    title: 'Compressor de Imagens — Compactar JPG, PNG, WebP Localmente | TheNexTools',
-    description: 'Compacte imagens no seu navegador sem fazer upload. Ajuste a qualidade, compare antes e depois em resolução total e faça o download — individualmente ou em ZIP.',
+    title: 'Compressor de Imagens: Compactar JPG, PNG, WebP Localmente | TheNexTools',
+    description: 'Compacte imagens no seu navegador sem fazer upload. Ajuste a qualidade, compare antes e depois em resolução total e faça o download, individualmente ou em ZIP.',
     steps: [
       { title: 'Adicionar Imagens', desc: 'Selecione ou arraste arquivos JPG, PNG ou WebP para o compressor.' },
       { title: 'Ajustar Compactação', desc: 'Ajuste o controle deslizante de qualidade e compare o original com o compactado lado a lado.' },
       { title: 'Baixar Arquivos', desc: 'Salve suas imagens compactadas individualmente ou como um único arquivo ZIP consolidado.' }
     ],
-    badge: 'NexCompress — Local e Privado',
+    badge: 'NexCompress: Local e Privado',
     h1: 'Compacte imagens sem enviá-las a lugar nenhum.',
-    p1: 'A maioria dos compressores envia seus arquivos para um servidor, processa-os remotamente e os envia de volta. Isso é bom até que não seja — o arquivo é muito grande, a fila é lenta ou a imagem é algo que você prefere manter privado. NexCompress executa os mesmos algoritmos de compactação diretamente no seu navegador. Mais rápido, sem limites de tamanho e nada sai da sua máquina.',
+    p1: 'A maioria dos compressores envia seus arquivos para um servidor, processa-os remotamente e os envia de volta. Isso é bom até que não seja, o arquivo é muito grande, a fila é lenta ou a imagem é algo que você prefere manter privado. NexCompress executa os mesmos algoritmos de compactação diretamente no seu navegador. Mais rápido, sem limites de tamanho e nada sai da sua máquina.',
     schemaTitle: 'Compressor de Imagens NexCompress',
     schemaHome: 'Início',
     schemaToolkit: 'NexImage Toolkit',
     schemaTool: 'Compressor de Imagens',
     howToTitle: 'Como compactar imagens offline',
     diffTitle: 'O que nos diferencia do TinyPNG',
-    diffDesc: 'As características que realmente importam quando você compacta imagens regularmente — não apenas um arquivo de cada vez por meio de um formulário da web.',
+    diffDesc: 'As características que realmente importam quando você compacta imagens regularmente, não apenas um arquivo de cada vez por meio de um formulário da web.',
     feat1Title: 'Saída para JPEG, PNG ou WebP',
     feat1Desc: 'Escolha seu formato de saída como parte da etapa de compactação. PNGs com transparência permanecem sem perdas. Para JPEG e WebP, arraste o controle deslizante de qualidade de 10% a 100% e o tamanho estimado do arquivo é atualizado em tempo real.',
     feat2Title: 'Comparación lado a lado em resolução total',
-    feat2Desc: 'Cada imagem compactada obtém uma exibição de comparação — original à esquerda, compactada à direita. Você pode realmente ver a diferença de qualidade antes de baixar qualquer coisa.',
+    feat2Desc: 'Cada imagem compactada obtém uma exibição de comparação, original à esquerda, compactada à direita. Você pode realmente ver a diferença de qualidade antes de baixar qualquer coisa.',
     feat3Title: 'Processamento em lote e totais',
     feat3Desc: 'Solte uma pasta inteira de uma vez. NexCompress trabalha neles sequencialmente e mantém uma contagem contínua do espaço total economizado. Baixe os arquivos um de cada vez ou pegue o lote inteiro como um único ZIP.',
     feat4Title: 'Sem conta, sem upload, sem limites artificiais',
-    feat4Desc: 'A maioria dos compressores da web limita os usuários gratuitos a 5 MB por arquivo. NexCompress não faz nada disso — o único limite é a memória disponível do seu navegador.',
+    feat4Desc: 'A maioria dos compressores da web limita os usuários gratuitos a 5 MB por arquivo. NexCompress não faz nada disso, o único limite é a memória disponível do seu navegador.',
     faqTitle: 'Perguntas Frequentes',
     faqSubtitle: 'Tudo o que você precisa saber sobre a compactação local com NexCompress.',
     faqQ1: 'Como funciona a compactação de imagens local?',
@@ -125,7 +125,7 @@ const TRANSLATIONS = {
     ctaButton: 'Voltar à Ferramenta'
   },
   fr: {
-      "title": "Compresseur d'Images — Réduire JPG, PNG, WebP Localement | TheNexTools",
+      "title": "Compresseur d'Images, Réduire JPG, PNG, WebP Localement | TheNexTools",
       "description": "Compressez des images dans votre navigateur sans les téléverser. Ajustez la qualité, comparez avant/après en pleine résolution et téléchargez en ZIP.",
       "steps": [
           {
@@ -141,7 +141,7 @@ const TRANSLATIONS = {
               "desc": "Enregistrez vos images compressées individuellement ou dans une archive ZIP unique."
           }
       ],
-      "badge": "NexCompress — Local et Privé",
+      "badge": "NexCompress, Local et Privé",
       "h1": "Compressez vos images sans les envoyer nulle part.",
       "p1": "Les autres compresseurs envoient vos fichiers sur un serveur distant. NexCompress exécute les algorithmes de compression directement dans votre navigateur : plus rapide, sans limite de taille, et rien ne quitte votre appareil.",
       "schemaTitle": "Compresseur d'Images NexCompress",
@@ -154,7 +154,7 @@ const TRANSLATIONS = {
       "feat1Title": "Sortie en JPEG, PNG ou WebP",
       "feat1Desc": "Choisissez votre format de sortie. Les PNG transparents restent sans perte. Pour JPEG et WebP, réglez la qualité de 10 % à 100 % avec estimation de taille en temps réel.",
       "feat2Title": "Comparaison côte à côte en pleine résolution",
-      "feat2Desc": "Chaque image compressée dispose d'une vue comparative — original à gauche, compressé à droite — avant tout téléchargement.",
+      "feat2Desc": "Chaque image compressée dispose d'une vue comparative, original à gauche, compressé à droite, avant tout téléchargement.",
       "feat3Title": "Traitement par lots et total économisé",
       "feat3Desc": "Déposez un dossier entier d'un coup. Téléchargez les fichiers individuellement ou récupérez tout le lot en un seul fichier ZIP.",
       "feat4Title": "Sans compte, sans envoi, sans limites artificielles",
@@ -174,7 +174,7 @@ const TRANSLATIONS = {
       "ctaButton": "Retour à l'outil"
   },
   de: {
-      "title": "Bildkompressor — JPG, PNG, WebP Lokal Verkleinern | TheNexTools",
+      "title": "Bildkompressor, JPG, PNG, WebP Lokal Verkleinern | TheNexTools",
       "description": "Komprimieren Sie Bilder direkt im Browser ohne Upload. Qualität anpassen, Vorher-Nachher in voller Auflösung vergleichen und einzeln oder als ZIP herunterladen.",
       "steps": [
           {
@@ -190,9 +190,9 @@ const TRANSLATIONS = {
               "desc": "Speichern Sie komprimierte Bilder einzeln oder gesammelt als ZIP-Archiv."
           }
       ],
-      "badge": "NexCompress — Lokal & Privat",
+      "badge": "NexCompress, Lokal & Privat",
       "h1": "Bilder komprimieren, ohne sie irgendwo hochzuladen.",
-      "p1": "Andere Bildkompressoren senden Ihre Dateien an einen Server. NexCompress führt die Komprimierung direkt in Ihrem Browser aus — schneller, ohne Größenlimits und ohne dass Daten Ihr Gerät verlassen.",
+      "p1": "Andere Bildkompressoren senden Ihre Dateien an einen Server. NexCompress führt die Komprimierung direkt in Ihrem Browser aus, schneller, ohne Größenlimits und ohne dass Daten Ihr Gerät verlassen.",
       "schemaTitle": "NexCompress Bildkompressor",
       "schemaHome": "Startseite",
       "schemaToolkit": "Bild-Toolkit",
@@ -203,7 +203,7 @@ const TRANSLATIONS = {
       "feat1Title": "Ausgabe als JPEG, PNG oder WebP",
       "feat1Desc": "Wählen Sie Ihr Ausgabeformat direkt beim Komprimieren. PNGs mit Transparenz bleiben verlustfrei. Für JPEG und WebP regeln Sie die Qualität von 10 % bis 100 %.",
       "feat2Title": "Direkter Vergleich in voller Auflösung",
-      "feat2Desc": "Jedes komprimierte Bild bietet eine Vergleichsansicht — Original links, komprimiert rechts — bevor Sie etwas herunterladen.",
+      "feat2Desc": "Jedes komprimierte Bild bietet eine Vergleichsansicht, Original links, komprimiert rechts, bevor Sie etwas herunterladen.",
       "feat3Title": "Stapelverarbeitung mit Gesamtersparnis",
       "feat3Desc": "Legen Sie ganze Ordner auf einmal ab und laden Sie alle Bilder einzeln oder als ZIP-Datei herunter.",
       "feat4Title": "Kein Konto, kein Upload, keine künstlichen Limits",
@@ -223,7 +223,7 @@ const TRANSLATIONS = {
       "ctaButton": "Zurück zum Tool"
   },
   nl: {
-      "title": "Afbeelding Compressor — Verklein JPG, PNG, WebP Lokaal | TheNexTools",
+      "title": "Afbeelding Compressor, Verklein JPG, PNG, WebP Lokaal | TheNexTools",
       "description": "Comprimeer afbeeldingen in uw browser zonder uploaden. Pas kwaliteit aan, vergelijk voor en na op volledige resolutie en download los of als ZIP.",
       "steps": [
           {
@@ -239,9 +239,9 @@ const TRANSLATIONS = {
               "desc": "Sla uw gecomprimeerde afbeeldingen afzonderlijk of als één ZIP-bestand op."
           }
       ],
-      "badge": "NexCompress — Lokaal & Privé",
+      "badge": "NexCompress, Lokaal & Privé",
       "h1": "Comprimeer afbeeldingen zonder ze ergens te uploaden.",
-      "p1": "Andere compressors sturen uw bestanden naar een server. NexCompress voert de compressie rechtstreeks in uw browser uit — sneller, zonder groottebeperkingen en er verlaat niets uw apparaat.",
+      "p1": "Andere compressors sturen uw bestanden naar een server. NexCompress voert de compressie rechtstreeks in uw browser uit, sneller, zonder groottebeperkingen en er verlaat niets uw apparaat.",
       "schemaTitle": "NexCompress Afbeelding Compressor",
       "schemaHome": "Home",
       "schemaToolkit": "Afbeelding Toolkit",
@@ -272,7 +272,7 @@ const TRANSLATIONS = {
       "ctaButton": "Terug naar Tool"
   },
   it: {
-      "title": "Compressore Immagini — Riduci JPG, PNG, WebP Localmente | TheNexTools",
+      "title": "Compressore Immagini, Riduci JPG, PNG, WebP Localmente | TheNexTools",
       "description": "Comprimi immagini nel browser senza caricarle. Regola la qualità, confronta prima e dopo a piena risoluzione e scarica singolarmente o in ZIP.",
       "steps": [
           {
@@ -288,7 +288,7 @@ const TRANSLATIONS = {
               "desc": "Salva le immagini compresse singolarmente o in un unico pacchetto ZIP."
           }
       ],
-      "badge": "NexCompress — Locale e Privato",
+      "badge": "NexCompress, Locale e Privato",
       "h1": "Comprimi le immagini senza caricarle da nessuna parte.",
       "p1": "Gli altri compressori inviano i tuoi file a un server remoto. NexCompress esegue gli algoritmi di compressione direttamente nel tuo browser: più veloce, senza limiti di dimensione e nulla esce dal tuo dispositivo.",
       "schemaTitle": "Compressore Immagini NexCompress",
@@ -301,7 +301,7 @@ const TRANSLATIONS = {
       "feat1Title": "Output in JPEG, PNG o WebP",
       "feat1Desc": "Scegli il formato di output. I PNG con trasparenza restano lossless. Per JPEG e WebP regola la qualità dal 10% al 100% con stima in tempo reale.",
       "feat2Title": "Confronto fianco a fianco a piena risoluzione",
-      "feat2Desc": "Ogni immagine compressa offre una vista comparativa — originale a sinistra, compressa a destra — prima del download.",
+      "feat2Desc": "Ogni immagine compressa offre una vista comparativa, originale a sinistra, compressa a destra, prima del download.",
       "feat3Title": "Elaborazione in batch con totale risparmiato",
       "feat3Desc": "Trascina un'intera cartella in una volta. Scarica i file singolarmente o l'intero gruppo come singolo ZIP.",
       "feat4Title": "Nessun account, nessun upload, nessun limite artificiale",
@@ -321,7 +321,7 @@ const TRANSLATIONS = {
       "ctaButton": "Torna allo Strumento"
   },
   ja: {
-      "title": "画像圧縮ツール — JPG・PNG・WebPをローカルで軽量化 | TheNexTools",
+      "title": "画像圧縮ツール, JPG・PNG・WebPをローカルで軽量化 | TheNexTools",
       "description": "画像をアップロードせずにブラウザ内で圧縮。品質調整、フル解像度での前後比較、個別または一括ZIPダウンロードに対応。",
       "steps": [
           {
@@ -337,7 +337,7 @@ const TRANSLATIONS = {
               "desc": "圧縮した画像を個別に、または1つのZIPファイルとして保存します。"
           }
       ],
-      "badge": "NexCompress — ローカル＆プライベート",
+      "badge": "NexCompress, ローカル＆プライベート",
       "h1": "画像をどこにもアップロードせずに圧縮。",
       "p1": "他の画像圧縮ツールはファイルを外部サーバーに送信しますが、NexCompressはブラウザ内で直接圧縮アルゴリズムを実行します。高速でサイズ制限もなく、データが端末から外部へ出ることはありません。",
       "schemaTitle": "NexCompress 画像圧縮ツール",
@@ -370,7 +370,7 @@ const TRANSLATIONS = {
       "ctaButton": "ツールに戻る"
   },
   hi: {
-      "title": "इमेज कंप्रेसर — JPG, PNG, WebP को लोकली छोटा करें | TheNexTools",
+      "title": "इमेज कंप्रेसर, JPG, PNG, WebP को लोकली छोटा करें | TheNexTools",
       "description": "अपलोड किए बिना अपने ब्राउज़र में इमेज कंप्रेस करें। क्वालिटी सेट करें, पहले और बाद की तुलना करें, और अकेले या ZIP में डाउनलोड करें।",
       "steps": [
           {
@@ -386,9 +386,9 @@ const TRANSLATIONS = {
               "desc": "अपनी कंप्रेस्ड इमेज को अलग-अलग या एकल ZIP फ़ाइल के रूप में सहेजें।"
           }
       ],
-      "badge": "NexCompress — लोकल और प्राइवेट",
+      "badge": "NexCompress, लोकल और प्राइवेट",
       "h1": "इमेज को कहीं भी अपलोड किए बिना कंप्रेस करें।",
-      "p1": "अन्य इमेज कंप्रेसर आपकी फ़ाइलों को सर्वर पर भेजते हैं। NexCompress सीधे आपके ब्राउज़र में कंप्रेशन एल्गोरिदम चलाता है — तेज़, बिना किसी साइज़ सीमा के, और आपकी फ़ाइलें आपके डिवाइस से बाहर नहीं जातीं।",
+      "p1": "अन्य इमेज कंप्रेसर आपकी फ़ाइलों को सर्वर पर भेजते हैं। NexCompress सीधे आपके ब्राउज़र में कंप्रेशन एल्गोरिदम चलाता है, तेज़, बिना किसी साइज़ सीमा के, और आपकी फ़ाइलें आपके डिवाइस से बाहर नहीं जातीं।",
       "schemaTitle": "NexCompress इमेज कंप्रेसर",
       "schemaHome": "होम",
       "schemaToolkit": "इमेज टूलकिट",
@@ -419,7 +419,7 @@ const TRANSLATIONS = {
       "ctaButton": "टूल पर वापस जाएं"
   },
   tr: {
-      "title": "Görsel Sıkıştırıcı — JPG, PNG, WebP Dosyalarını Yerel Olarak Küçültün | TheNexTools",
+      "title": "Görsel Sıkıştırıcı, JPG, PNG, WebP Dosyalarını Yerel Olarak Küçültün | TheNexTools",
       "description": "Görsellerinizi hiçbir yere yüklemeden tarayıcınızda sıkıştırın. Kaliteyi ayarlayın, tam çözünürlükte karşılaştırın ve tek tek veya ZIP olarak indirin.",
       "steps": [
           {
@@ -435,9 +435,9 @@ const TRANSLATIONS = {
               "desc": "Sıkıştırılmış görsellerinizi tek tek veya tek bir ZIP arşivi olarak kaydedin."
           }
       ],
-      "badge": "NexCompress — Yerel ve Gizli",
+      "badge": "NexCompress, Yerel ve Gizli",
       "h1": "Görselleri hiçbir yere yüklemeden sıkıştırın.",
-      "p1": "Diğer görsel sıkıştırıcılar dosyalarınızı uzak bir sunucuya gönderir. NexCompress aynı sıkıştırma algoritmalarını doğrudan tarayıcınızda çalıştırır — daha hızlıdır, boyut sınırı yoktur ve hiçbir veri cihazınızdan çıkmaz.",
+      "p1": "Diğer görsel sıkıştırıcılar dosyalarınızı uzak bir sunucuya gönderir. NexCompress aynı sıkıştırma algoritmalarını doğrudan tarayıcınızda çalıştırır, daha hızlıdır, boyut sınırı yoktur ve hiçbir veri cihazınızdan çıkmaz.",
       "schemaTitle": "NexCompress Görsel Sıkıştırıcı",
       "schemaHome": "Ana Sayfa",
       "schemaToolkit": "Görsel Araç Seti",
@@ -468,7 +468,7 @@ const TRANSLATIONS = {
       "ctaButton": "Araca Dön"
   },
   sw: {
-      "title": "Kibana Picha — Punguza Ukubwa wa JPG, PNG, WebP Ndani ya Kifaa | TheNexTools",
+      "title": "Kibana Picha, Punguza Ukubwa wa JPG, PNG, WebP Ndani ya Kifaa | TheNexTools",
       "description": "Bana picha kwenye kivinjari chako bila kuzipakia mtandaoni. Rekebisha ubora, linganisha kabla na baada, na pakua moja moja au kama ZIP.",
       "steps": [
           {
@@ -484,9 +484,9 @@ const TRANSLATIONS = {
               "desc": "Hifadhi picha zilizobanwa moja moja au kama kifurushi kimoja cha ZIP."
           }
       ],
-      "badge": "NexCompress — Ndani na Faragha",
+      "badge": "NexCompress, Ndani na Faragha",
       "h1": "Bana picha bila kuzipakia popote.",
-      "p1": "Vibana picha vingine hutuma faili zako kwenye seva. NexCompress huendesha kanuni za ubanaji moja kwa moja kwenye kivinjari chako — haraka zaidi, bila kikomo cha ukubwa, na hakuna kinachotoka kwenye kifaa chako.",
+      "p1": "Vibana picha vingine hutuma faili zako kwenye seva. NexCompress huendesha kanuni za ubanaji moja kwa moja kwenye kivinjari chako, haraka zaidi, bila kikomo cha ukubwa, na hakuna kinachotoka kwenye kifaa chako.",
       "schemaTitle": "NexCompress Kibana Picha",
       "schemaHome": "Nyumbani",
       "schemaToolkit": "Zana za Picha",
@@ -517,7 +517,7 @@ const TRANSLATIONS = {
       "ctaButton": "Rudi kwenye Zana"
   },
   bn: {
-      "title": "ইমেজ কম্প্রেসর — লোকালি JPG, PNG, WebP সাইজ কমান | TheNexTools",
+      "title": "ইমেজ কম্প্রেসর, লোকালি JPG, PNG, WebP সাইজ কমান | TheNexTools",
       "description": "আপলোড ছাড়াই আপনার ব্রাউজারে ছবি কম্প্রেস করুন। কোয়ালিটি অ্যাডজাস্ট করুন, আগে ও পরে তুলনা করুন এবং আলাদাভাবে বা ZIP হিসেবে ডাউনলোড করুন।",
       "steps": [
           {
@@ -533,9 +533,9 @@ const TRANSLATIONS = {
               "desc": "কম্প্রেস করা ছবিগুলো আলাদাভাবে বা একটি একক ZIP ফাইল হিসেবে সেভ করুন।"
           }
       ],
-      "badge": "NexCompress — লোকাল ও প্রাইভেট",
+      "badge": "NexCompress, লোকাল ও প্রাইভেট",
       "h1": "কোথাও আপলোড না করেই ছবি কম্প্রেস করুন।",
-      "p1": "অন্যান্য ইমেজ কম্প্রেসর আপনার ফাইল সার্ভারে পাঠায়। NexCompress সরাসরি আপনার ব্রাউজারে কম্প্রেশন অ্যালগরিদম চালায় — দ্রুততর, কোনো সাইজ লিমিট নেই এবং আপনার ফাইল কখনোই আপনার ডিভাইস ছেড়ে যায় না।",
+      "p1": "অন্যান্য ইমেজ কম্প্রেসর আপনার ফাইল সার্ভারে পাঠায়। NexCompress সরাসরি আপনার ব্রাউজারে কম্প্রেশন অ্যালগরিদম চালায়, দ্রুততর, কোনো সাইজ লিমিট নেই এবং আপনার ফাইল কখনোই আপনার ডিভাইস ছেড়ে যায় না।",
       "schemaTitle": "NexCompress ইমেজ কম্প্রেসর",
       "schemaHome": "হোম",
       "schemaToolkit": "ইমেজ টুলকিট",

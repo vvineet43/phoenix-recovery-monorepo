@@ -5,16 +5,16 @@ import { getDictionary } from '@/dictionaries';
 
 const TRANSLATIONS = {
   en: {
-    title: 'EXIF Metadata Stripper — Remove GPS & Camera Data from Photos | TheNexTools',
-    description: 'See the hidden data embedded in your photos — GPS location, device model, timestamps — and strip all of it before sharing. Runs locally in your browser.',
+    title: 'EXIF Metadata Stripper: Remove Photo GPS Data | TheNexTools',
+    description: 'See hidden metadata embedded in photos, including GPS coordinates, camera model, and timestamps, and strip all of it locally in your browser.',
     steps: [
       { title: 'Drop Photos', desc: 'Select or drag your photos into the EXIF analyzer area.' },
       { title: 'Inspect Metadata', desc: 'View all embedded GPS coordinates, camera models, and timestamps.' },
       { title: 'Strip & Download', desc: 'Click strip EXIF to generate sanitized image files without any hidden fields.' }
     ],
-    badge: 'NexStrip — Free & Private',
+    badge: 'NexStrip: Free & Private',
     h1: 'Your photos know where you live. Seriously.',
-    p1: 'Every photo from your phone has GPS coordinates baked into the file — accurate to a few meters. It also has your device model, the exact time you took the shot, and sometimes your name. Most people have no idea this data is there. NexStrip shows you everything, then strips it out before you share the photo with anyone.',
+    p1: 'Every photo from your phone has GPS coordinates baked into the file, accurate to a few meters. It also has your device model, the exact time you took the shot, and sometimes your name. Most people have no idea this data is there. NexStrip shows you everything, then strips it out before you share the photo with anyone.',
     schemaTitle: 'NexStrip EXIF Metadata Stripper',
     schemaHome: 'Home',
     schemaToolkit: 'Image Toolkit',
@@ -25,9 +25,9 @@ const TRANSLATIONS = {
     feat1Title: 'GPS coordinates',
     feat1Desc: 'If location services were on when you took the photo (and on most phones, they are by default), the file contains exact latitude and longitude. Posting a photo of your living room? You just posted your home address to anyone who knows how to right-click and check file properties.',
     feat2Title: 'Device fingerprint',
-    feat2Desc: 'Camera make, model, serial number, software version, lens data — all of it is stored in the image file. In legal or investigative contexts, this can directly link a photo to a specific device and person. Most people sharing vacation photos don\'t realize they\'re also sharing their phone\'s identity.',
+    feat2Desc: 'Camera make, model, serial number, software version, lens data, all of it is stored in the image file. In legal or investigative contexts, this can directly link a photo to a specific device and person. Most people sharing vacation photos don\'t realize they\'re also sharing their phone\'s identity.',
     feat3Title: 'Timestamps and capture settings',
-    feat3Desc: 'The original capture time, any editing timestamps, ISO, shutter speed, aperture — it\'s all there. If you\'d rather not broadcast exactly when and how you took every photo, stripping this is basic digital hygiene.',
+    feat3Desc: 'The original capture time, any editing timestamps, ISO, shutter speed, aperture, it\'s all there. If you\'d rather not broadcast exactly when and how you took every photo, stripping this is basic digital hygiene.',
     feat4Title: 'Everything processed locally',
     feat4Desc: 'NexStrip reads and removes metadata entirely inside your browser. No server involved. Batch-process a whole folder and download clean copies individually or as a ZIP. After the first page load, it even works offline.',
     faqTitle: 'Frequently Asked Questions',
@@ -45,14 +45,14 @@ const TRANSLATIONS = {
     ctaButton: 'Back to Tool'
   },
   es: {
-    title: 'Limpiador de Metadatos EXIF — Eliminar Datos de GPS y Cámara de Fotos | TheNexTools',
-    description: 'Mira los datos ocultos en tus fotos — ubicación GPS, modelo de dispositivo, marcas de tiempo — y elimínalos antes de compartir. Se ejecuta en tu navegador.',
+    title: 'Limpiador de Metadatos EXIF: Eliminar Datos de GPS y Cámara de Fotos | TheNexTools',
+    description: 'Mira los datos ocultos en tus fotos, ubicación GPS, modelo de dispositivo, marcas de tiempo, y elimínalos antes de compartir. Se ejecuta en tu navegador.',
     steps: [
       { title: 'Soltar Fotos', desc: 'Selecciona o arrastra tus fotos al área del analizador EXIF.' },
       { title: 'Inspeccionar Metadados', desc: 'Ver todas las coordenadas GPS incrustadas, modelos de cámara y marcas de tiempo.' },
       { title: 'Limpiar y Descargar', desc: 'Haz clic en limpiar EXIF para generar archivos de imagen sanitizados sin campos ocultos.' }
     ],
-    badge: 'NexStrip — Gratis y Privado',
+    badge: 'NexStrip: Gratis y Privado',
     h1: 'Tus fotos saben dónde vives. En serio.',
     p1: 'Cada foto de tu teléfono tiene coordenadas GPS guardadas en el archivo, con precisión de pocos metros. También tiene el modelo de tu dispositivo, la hora exacta de la captura y, a veces, tu nombre. La mayoría de la gente no sabe que estos datos existen. NexStrip te muestra todo y luego lo elimina antes de que compartas la foto.',
     schemaTitle: 'NexStrip Limpiador de Metadatos EXIF',
@@ -85,16 +85,16 @@ const TRANSLATIONS = {
     ctaButton: 'Volver a la herramienta'
   },
   pt: {
-    title: 'Removedor de Metadados EXIF — Remover Dados de GPS e Câmera das Fotos | TheNexTools',
-    description: 'Veja os dados ocultos em suas fotos — localização GPS, modelo do dispositivo, carimbos de data/hora — e remova tudo antes de compartilhar. Funciona localmente em seu navegador.',
+    title: 'Removedor de Metadados EXIF: Remover Dados de GPS e Câmera das Fotos | TheNexTools',
+    description: 'Veja os dados ocultos em suas fotos, localização GPS, modelo do dispositivo, carimbos de data/hora, e remova tudo antes de compartilhar. Funciona localmente em seu navegador.',
     steps: [
       { title: 'Soltar Fotos', desc: 'Selecione ou arraste suas fotos para a área do analisador EXIF.' },
       { title: 'Inspecionar Metadados', desc: 'Visualizar todas as coordenadas GPS incorporadas, modelos de câmera e carimbos de data/hora.' },
       { title: 'Remover e Baixar', desc: 'Clique em remover EXIF para gerar arquivos de imagem limpos e sem campos ocultos.' }
     ],
-    badge: 'NexStrip — Grátis e Privado',
+    badge: 'NexStrip: Grátis e Privado',
     h1: 'Suas fotos sabem onde você mora. Sério.',
-    p1: 'Cada foto do seu telefone tem coordenadas GPS gravadas no arquivo — precisas a poucos metros. Também tem o modelo do seu dispositivo, a hora exata em que tirou a foto e, às vezes, seu nome. A maioria das pessoas não tem ideia de que esses dados estão lá. NexStrip mostra tudo a você e, em seguida, remove antes de você compartilhar a foto.',
+    p1: 'Cada foto do seu telefone tem coordenadas GPS gravadas no arquivo, precisas a poucos metros. Também tem o modelo do seu dispositivo, a hora exata em que tirou a foto e, às vezes, seu nome. A maioria das pessoas não tem ideia de que esses dados estão lá. NexStrip mostra tudo a você e, em seguida, remove antes de você compartilhar a foto.',
     schemaTitle: 'Removedor de Metadados EXIF NexStrip',
     schemaHome: 'Início',
     schemaToolkit: 'NexImage Toolkit',
@@ -125,8 +125,8 @@ const TRANSLATIONS = {
     ctaButton: 'Voltar à Ferramenta'
   },
   fr: {
-      "title": "Suppresseur de Métadonnées EXIF — Retirer GPS et Données Caméra des Photos | TheNexTools",
-      "description": "Visualisez les données cachées dans vos photos — position GPS, modèle d'appareil, horodatage — et supprimez-les avant de partager. Exécuté localement dans votre navigateur.",
+      "title": "Suppresseur de Métadonnées EXIF, Retirer GPS et Données Caméra des Photos | TheNexTools",
+      "description": "Visualisez les données cachées dans vos photos, position GPS, modèle d'appareil, horodatage, et supprimez-les avant de partager. Exécuté localement dans votre navigateur.",
       "steps": [
           {
               "title": "Déposer des Photos",
@@ -141,7 +141,7 @@ const TRANSLATIONS = {
               "desc": "Cliquez sur supprimer EXIF pour générer des fichiers propres sans champs cachés."
           }
       ],
-      "badge": "NexStrip — Gratuit et Privé",
+      "badge": "NexStrip, Gratuit et Privé",
       "h1": "Vos photos savent où vous habitez. Sérieusement.",
       "p1": "Chaque photo prise avec votre téléphone contient des coordonnées GPS précises à quelques mètres près ainsi que le modèle de votre appareil. NexStrip vous montre tout, puis l'efface avant que vous ne partagiez la photo.",
       "schemaTitle": "Suppresseur de Métadonnées EXIF NexStrip",
@@ -174,8 +174,8 @@ const TRANSLATIONS = {
       "ctaButton": "Retour à l'outil"
   },
   de: {
-      "title": "EXIF-Metadaten Entferner — GPS- & Kameradaten aus Fotos Löschen | TheNexTools",
-      "description": "Sehen Sie versteckte Daten in Ihren Fotos — GPS-Standort, Gerätemodell, Zeitstempel — und entfernen Sie alles vor dem Teilen lokal im Browser.",
+      "title": "EXIF-Metadaten Entferner, GPS- & Kameradaten aus Fotos Löschen | TheNexTools",
+      "description": "Sehen Sie versteckte Daten in Ihren Fotos, GPS-Standort, Gerätemodell, Zeitstempel, und entfernen Sie alles vor dem Teilen lokal im Browser.",
       "steps": [
           {
               "title": "Fotos Ablegen",
@@ -190,7 +190,7 @@ const TRANSLATIONS = {
               "desc": "Klicken Sie auf EXIF entfernen, um bereinigte Bilddateien ohne versteckte Felder zu erzeugen."
           }
       ],
-      "badge": "NexStrip — Kostenlos & Privat",
+      "badge": "NexStrip, Kostenlos & Privat",
       "h1": "Ihre Fotos wissen, wo Sie wohnen. Ernsthaft.",
       "p1": "Jedes Smartphone-Foto enthält metergenaue GPS-Koordinaten, Ihr Gerätemodell und die genaue Aufnahmezeit. NexStrip zeigt Ihnen alle Daten und entfernt sie vor dem Teilen.",
       "schemaTitle": "NexStrip EXIF-Metadaten Entferner",
@@ -223,8 +223,8 @@ const TRANSLATIONS = {
       "ctaButton": "Zurück zum Tool"
   },
   nl: {
-      "title": "EXIF Metadata Verwijderaar — Verwijder GPS & Cameragegevens uit Foto's | TheNexTools",
-      "description": "Bekijk de verborgen gegevens in uw foto's — GPS-locatie, apparaatmodel, tijdstempels — en verwijder alles voordat u ze deelt. Werkt lokaal in uw browser.",
+      "title": "EXIF Metadata Verwijderaar, Verwijder GPS & Cameragegevens uit Foto's | TheNexTools",
+      "description": "Bekijk de verborgen gegevens in uw foto's, GPS-locatie, apparaatmodel, tijdstempels, en verwijder alles voordat u ze deelt. Werkt lokaal in uw browser.",
       "steps": [
           {
               "title": "Foto's Slepen",
@@ -239,7 +239,7 @@ const TRANSLATIONS = {
               "desc": "Klik op EXIF wissen om schone afbeeldingsbestanden zonder verborgen velden te genereren."
           }
       ],
-      "badge": "NexStrip — Gratis & Privé",
+      "badge": "NexStrip, Gratis & Privé",
       "h1": "Uw foto's weten waar u woont. Echt waar.",
       "p1": "Elke foto van uw telefoon bevat exacte GPS-coördinaten, uw toestelmodel en het tijdstip van de opname. NexStrip laat u alles zien en verwijdert het voordat u de foto deelt.",
       "schemaTitle": "NexStrip EXIF Metadata Verwijderaar",
@@ -272,8 +272,8 @@ const TRANSLATIONS = {
       "ctaButton": "Terug naar Tool"
   },
   it: {
-      "title": "Rimozione Metadati EXIF — Rimuovi Dati GPS e Fotocamera dalle Foto | TheNexTools",
-      "description": "Visualizza i dati nascosti nelle tue foto — posizione GPS, modello del dispositivo, timestamp — e rimuovili prima di condividere. Funziona localmente nel browser.",
+      "title": "Rimozione Metadati EXIF, Rimuovi Dati GPS e Fotocamera dalle Foto | TheNexTools",
+      "description": "Visualizza i dati nascosti nelle tue foto, posizione GPS, modello del dispositivo, timestamp, e rimuovili prima di condividere. Funziona localmente nel browser.",
       "steps": [
           {
               "title": "Trascina Foto",
@@ -288,7 +288,7 @@ const TRANSLATIONS = {
               "desc": "Clicca su rimuovi EXIF per generare file immagine puliti senza campi nascosti."
           }
       ],
-      "badge": "NexStrip — Gratuito e Privato",
+      "badge": "NexStrip, Gratuito e Privato",
       "h1": "Le tue foto sanno dove vivi. Sul serio.",
       "p1": "Ogni foto scattata col telefono contiene coordinate GPS precise a pochi metri, il modello del dispositivo e l'ora esatta dello scatto. NexStrip ti mostra tutto e lo rimuove prima che tu condivida la foto.",
       "schemaTitle": "Rimozione Metadati EXIF NexStrip",
@@ -321,7 +321,7 @@ const TRANSLATIONS = {
       "ctaButton": "Torna allo Strumento"
   },
   ja: {
-      "title": "EXIFメタデータ削除ツール — 写真からGPS位置情報やカメラデータを消去 | TheNexTools",
+      "title": "EXIFメタデータ削除ツール, 写真からGPS位置情報やカメラデータを消去 | TheNexTools",
       "description": "写真に埋め込まれたGPS位置情報、端末モデル、撮影日時などの隠しデータを確認し、共有前に一括削除。ブラウザ内でローカル動作します。",
       "steps": [
           {
@@ -337,7 +337,7 @@ const TRANSLATIONS = {
               "desc": "EXIF削除をクリックし、隠しフィールドのないクリーンな画像を保存します。"
           }
       ],
-      "badge": "NexStrip — 無料＆プライベート",
+      "badge": "NexStrip, 無料＆プライベート",
       "h1": "あなたの写真は、あなたの自宅を知っています。",
       "p1": "スマートフォンで撮影した写真には、数メートル単位の正確なGPS座標や端末モデル、撮影日時が記録されています。NexStripはそれらを可視化し、共有前に完全に消去します。",
       "schemaTitle": "NexStrip EXIFメタデータ削除ツール",
@@ -370,8 +370,8 @@ const TRANSLATIONS = {
       "ctaButton": "ツールに戻る"
   },
   hi: {
-      "title": "EXIF मेटाडेटा स्ट्रिपर — फ़ोटो से GPS और कैमरा डेटा हटाएं | TheNexTools",
-      "description": "अपनी तस्वीरों में छुपे डेटा — GPS लोकेशन, डिवाइस मॉडल, टाइमस्टैम्प — को देखें और साझा करने से पहले हटा दें। आपके ब्राउज़र में लोकली चलता है।",
+      "title": "EXIF मेटाडेटा स्ट्रिपर, फ़ोटो से GPS और कैमरा डेटा हटाएं | TheNexTools",
+      "description": "अपनी तस्वीरों में छुपे डेटा, GPS लोकेशन, डिवाइस मॉडल, टाइमस्टैम्प, को देखें और साझा करने से पहले हटा दें। आपके ब्राउज़र में लोकली चलता है।",
       "steps": [
           {
               "title": "फ़ोटो ड्रॉप करें",
@@ -386,7 +386,7 @@ const TRANSLATIONS = {
               "desc": "बिना किसी छुपे फ़ील्ड के साफ इमेज फ़ाइलें बनाने के लिए स्ट्रिप EXIF पर क्लिक करें।"
           }
       ],
-      "badge": "NexStrip — मुफ़्त और प्राइवेट",
+      "badge": "NexStrip, मुफ़्त और प्राइवेट",
       "h1": "आपकी तस्वीरें जानती हैं कि आप कहाँ रहते हैं। सच में।",
       "p1": "आपके फ़ोन से ली गई हर तस्वीर में कुछ मीटर तक सटीक GPS निर्देशांक, डिवाइस मॉडल और समय दर्ज होता है। NexStrip आपको सब कुछ दिखाता है और फ़ोटो साझा करने से पहले उसे हटा देता है।",
       "schemaTitle": "NexStrip EXIF मेटाडेटा स्ट्रिपर",
@@ -401,7 +401,7 @@ const TRANSLATIONS = {
       "feat2Title": "डिवाइस फ़िंगरप्रिंट",
       "feat2Desc": "कैमरा मेक, मॉडल, सीरियल नंबर, सॉफ़्टवेयर वर्ज़न और लेंस डेटा इमेज फ़ाइल में संग्रहीत होते हैं।",
       "feat3Title": "टाइमस्टैम्प और कैप्चर सेटिंग्स",
-      "feat3Desc": "मूल कैप्चर समय, ISO, शटर स्पीड और अपर्चर — यह सब साफ किया जा सकता है।",
+      "feat3Desc": "मूल कैप्चर समय, ISO, शटर स्पीड और अपर्चर, यह सब साफ किया जा सकता है।",
       "feat4Title": "सब कुछ लोकली प्रोसेस किया गया",
       "feat4Desc": "NexStrip बिना किसी सर्वर के पूरी तरह से आपके ब्राउज़र के अंदर मेटाडेटा पढ़ता और हटाता है।",
       "faqTitle": "अक्सर पूछे जाने वाले प्रश्न",
@@ -419,8 +419,8 @@ const TRANSLATIONS = {
       "ctaButton": "टूल पर वापस जाएं"
   },
   tr: {
-      "title": "EXIF Meta Veri Temizleyici — Fotoğraflardan GPS ve Kamera Verilerini Kaldırın | TheNexTools",
-      "description": "Fotoğraflarınıza gömülü gizli verileri — GPS konumu, cihaz modeli, zaman damgaları — görün ve paylaşmadan önce temizleyin. Tarayıcınızda yerel olarak çalışır.",
+      "title": "EXIF Meta Veri Temizleyici, Fotoğraflardan GPS ve Kamera Verilerini Kaldırın | TheNexTools",
+      "description": "Fotoğraflarınıza gömülü gizli verileri, GPS konumu, cihaz modeli, zaman damgaları, görün ve paylaşmadan önce temizleyin. Tarayıcınızda yerel olarak çalışır.",
       "steps": [
           {
               "title": "Fotoğrafları Bırakın",
@@ -435,7 +435,7 @@ const TRANSLATIONS = {
               "desc": "Gizli alanlar içermeyen temiz görsel dosyaları oluşturmak için EXIF temizle'ye tıklayın."
           }
       ],
-      "badge": "NexStrip — Ücretsiz ve Gizli",
+      "badge": "NexStrip, Ücretsiz ve Gizli",
       "h1": "Fotoğraflarınız nerede yaşadığınızı biliyor. Cidden.",
       "p1": "Telefonunuzdan çekilen her fotoğraf birkaç metre hassasiyetinde GPS koordinatları, cihaz modeliniz ve çekim zamanını içerir. NexStrip size her şeyi gösterir ve fotoğrafı paylaşmadan önce bunları temizler.",
       "schemaTitle": "NexStrip EXIF Meta Veri Temizleyici",
@@ -468,8 +468,8 @@ const TRANSLATIONS = {
       "ctaButton": "Araca Dön"
   },
   sw: {
-      "title": "Kiondoa Metadata cha EXIF — Ondoa Data ya GPS na Kamera kwenye Picha | TheNexTools",
-      "description": "Ona data iliyofichwa ndani ya picha zako — eneo la GPS, muundo wa kifaa, alama za muda — na uiondoe yote kabla ya kushiriki. Inafanya kazi kwenye kivinjari chako.",
+      "title": "Kiondoa Metadata cha EXIF, Ondoa Data ya GPS na Kamera kwenye Picha | TheNexTools",
+      "description": "Ona data iliyofichwa ndani ya picha zako, eneo la GPS, muundo wa kifaa, alama za muda, na uiondoe yote kabla ya kushiriki. Inafanya kazi kwenye kivinjari chako.",
       "steps": [
           {
               "title": "Weka Picha",
@@ -484,7 +484,7 @@ const TRANSLATIONS = {
               "desc": "Bofya ondoa EXIF ili kutoa faili safi za picha bila sehemu zilizofichwa."
           }
       ],
-      "badge": "NexStrip — Bure na Faragha",
+      "badge": "NexStrip, Bure na Faragha",
       "h1": "Picha zako zinajua unapoishi. Kweli kabisa.",
       "p1": "Kila picha kutoka kwa simu yako ina uratibu wa GPS, muundo wa kifaa chako na muda halisi uliopiga picha. NexStrip inakuonyesha kila kitu, kisha inakiondoa kabla hujashiriki picha hiyo.",
       "schemaTitle": "NexStrip Kiondoa Metadata cha EXIF",
@@ -517,8 +517,8 @@ const TRANSLATIONS = {
       "ctaButton": "Rudi kwenye Zana"
   },
   bn: {
-      "title": "EXIF মেটাডেটা স্ট্রিপার — ছবি থেকে GPS ও ক্যামেরা ডেটা মুছে ফেলুন | TheNexTools",
-      "description": "আপনার ছবিতে লুকানো ডেটা — GPS লোকেশন, ডিভাইস মডেল, টাইমস্ট্যাম্প — দেখুন এবং শেয়ার করার আগে সব মুছে ফেলুন। আপনার ব্রাউজারে লোকালি চলে।",
+      "title": "EXIF মেটাডেটা স্ট্রিপার, ছবি থেকে GPS ও ক্যামেরা ডেটা মুছে ফেলুন | TheNexTools",
+      "description": "আপনার ছবিতে লুকানো ডেটা, GPS লোকেশন, ডিভাইস মডেল, টাইমস্ট্যাম্প, দেখুন এবং শেয়ার করার আগে সব মুছে ফেলুন। আপনার ব্রাউজারে লোকালি চলে।",
       "steps": [
           {
               "title": "ছবি ড্রপ করুন",
@@ -533,7 +533,7 @@ const TRANSLATIONS = {
               "desc": "লুকানো ফিল্ড ছাড়া পরিষ্কার ইমেজ ফাইল পেতে স্ট্রিপ EXIF-এ ক্লিক করুন।"
           }
       ],
-      "badge": "NexStrip — ফ্রি ও প্রাইভেট",
+      "badge": "NexStrip, ফ্রি ও প্রাইভেট",
       "h1": "আপনার ছবি জানে আপনি কোথায় থাকেন। সত্যিই।",
       "p1": "আপনার ফোনে তোলা প্রতিটি ছবিতে কয়েক মিটার নিখুঁত GPS কোঅর্ডিনেট, ডিভাইসের মডেল এবং ছবি তোলার সঠিক সময় লেখা থাকে। NexStrip আপনাকে সব দেখায় এবং শেয়ার করার আগে তা মুছে ফেলে।",
       "schemaTitle": "NexStrip EXIF মেটাডেটা স্ট্রিপার",
@@ -548,7 +548,7 @@ const TRANSLATIONS = {
       "feat2Title": "ডিভাইস ফিঙ্গারপ্রিন্ট",
       "feat2Desc": "ক্যামেরার ব্র্যান্ড, মডেল, সিরিয়াল নম্বর, সফটওয়্যার ভার্সন এবং লেন্স ডেটা ছবির ভেতর সংরক্ষিত থাকে।",
       "feat3Title": "টাইমস্ট্যাম্প ও ক্যাপচার সেটিংস",
-      "feat3Desc": "ছবি তোলার সময়, এডিটিং টাইমস্ট্যাম্প, ISO, শাটার স্পিড ও অ্যাপারচার — সবই মুছে ফেলা যায়।",
+      "feat3Desc": "ছবি তোলার সময়, এডিটিং টাইমস্ট্যাম্প, ISO, শাটার স্পিড ও অ্যাপারচার, সবই মুছে ফেলা যায়।",
       "feat4Title": "সবকিছু লোকালি প্রসেস হয়",
       "feat4Desc": "NexStrip কোনো সার্ভার ছাড়াই সম্পূর্ণ আপনার ব্রাউজারের ভেতরে মেটাডেটা পড়ে এবং মুছে ফেলে।",
       "faqTitle": "সচরাচর জিজ্ঞাসিত প্রশ্নাবলী",

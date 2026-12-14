@@ -1,8 +1,9 @@
 {
-  "name": "NexCompress — Image Compressor",
+  "name": "NexCompress: Image Compressor",
   "short_name": "NexCompress",
   "description": "Compress JPG, PNG, and WebP images locally with side-by-side comparison.",
   "start_url": "/image-tools",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0f172a",

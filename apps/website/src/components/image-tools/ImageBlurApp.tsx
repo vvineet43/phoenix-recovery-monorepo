@@ -340,7 +340,7 @@ export function ImageBlurApp({ hideHeader }: { hideHeader?: boolean }) {
       <div className="tool-container">
         {!hideHeader && (
           <header className="tool-header">
-            <div className="tool-badge">NexRedact — Privacy &amp; Security</div>
+            <div className="tool-badge">NexRedact: Privacy &amp; Security</div>
             <h1>Privacy Blur &amp; Redact</h1>
             <p>Hide sensitive data on screenshots, files, and credentials locally in your browser before uploading them elsewhere.</p>
           </header>
@@ -487,7 +487,7 @@ export function ImageBlurApp({ hideHeader }: { hideHeader?: boolean }) {
             </div>
             
             <p className="editor-instructions" style={{ margin: '1rem 0 0 0', textAlign: 'center', color: '#64748b', fontSize: '0.9rem' }}>
-              💡 Click and drag any rectangle on the image to blur or blackout details. Click the &times; on a box to remove it.
+              Tip: Click and drag any rectangle on the image to blur or blackout details. Click the &times; on a box to remove it.
             </p>
           </div>
         )}

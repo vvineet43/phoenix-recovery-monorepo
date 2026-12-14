@@ -9,7 +9,7 @@ const CONVERTER_STEPS = [
 ];
 
 export const metadata = {
-  title: 'Free Offline Image Converter — JPG, PNG, WebP | TheNexTools',
+  title: 'Image Converter: JPG, PNG & WebP Batch Tool | TheNexTools',
   description: 'Convert JPG, PNG, and WebP images offline in your browser. Batch-convert folders, preserve transparency, and download as a ZIP with zero uploads.',
   manifest: '/image-manifest.json',
   alternates: {
@@ -23,23 +23,24 @@ export const metadata = {
     }
   },
   openGraph: {
-    title: 'Free Offline Image Converter — JPG, PNG, WebP | TheNexTools',
+    title: 'Image Converter: JPG, PNG & WebP Batch Tool | TheNexTools',
     description: 'Convert JPG, PNG, and WebP images offline in your browser. Batch-convert folders, preserve transparency, and download as a ZIP with zero uploads.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
+    url: 'https://thenextools.com/image-converter',
     images: [
       {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free Offline Image Converter — JPG, PNG, WebP | TheNexTools',
+    title: 'Image Converter: JPG, PNG & WebP Batch Tool | TheNexTools',
     description: 'Convert JPG, PNG, and WebP images offline in your browser. Batch-convert folders, preserve transparency, and download as a ZIP with zero uploads.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
@@ -152,10 +153,10 @@ export default function ImageConverterLanding() {
       />
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexConvert — Local &amp; Private</div>
+        <div className="badge">NexConvert: Local &amp; Private</div>
         <h1>Stop uploading images just to change the format.</h1>
         <p style={{ marginBottom: '3rem' }}>
-          You have a folder of PNGs that need to be WebP for your website. Or a batch of WebPs that a client needs as JPEGs. Every online converter wants you to upload them one at a time, wait, download, repeat. NexConvert handles the whole folder at once — locally, in your browser, with no queue and no file size cap.
+          You have a folder of PNGs that need to be WebP for your website, or a batch of WebPs that a client needs as JPEGs. Instead of uploading one file at a time, NexConvert processes the whole folder locally in your browser with no queue and no file size cap.
         </p>
         <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
           <ImageConverterPageWrapper hideHeader={true} />
@@ -191,7 +192,7 @@ export default function ImageConverterLanding() {
           <div className="grid-2">
             <div className="feature-card">
               <h3>Every format combination</h3>
-              <p>JPG to WebP, PNG to JPG, WebP to PNG — any direction. Drop a mixed folder and convert everything to one target format in a single operation. Adjust quality for JPG and WebP output with a slider.</p>
+              <p>Convert JPG to WebP, PNG to JPG, or WebP to PNG in any direction. Drop a mixed folder to convert everything to one target format in a single operation, and adjust quality for JPG and WebP output with a slider.</p>
             </div>
             <div className="feature-card">
               <h3>Transparency handled correctly</h3>
@@ -199,7 +200,7 @@ export default function ImageConverterLanding() {
             </div>
             <div className="feature-card">
               <h3>No upload, no sign-up, no daily limit</h3>
-              <p>Most free converters cap at 5MB or 20 files per day. NexConvert has no limits because there&apos;s no server involved — it&apos;s just your CPU doing the work. The only practical ceiling is your browser&apos;s available memory.</p>
+              <p>Most free converters cap at 5MB or 20 files per day. NexConvert has no arbitrary limits because your CPU does all the work locally, bounded only by your browser&apos;s available memory.</p>
             </div>
             <div className="feature-card">
               <h3>Works offline after first visit</h3>

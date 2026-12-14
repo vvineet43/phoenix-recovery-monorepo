@@ -9,8 +9,8 @@ const REDACTOR_STEPS = [
 ];
 
 export const metadata = {
-  title: 'Blur & Redact Images Offline — Faces & Plates | TheNexTools',
-  description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent, flattened pixel redaction in your browser — files never leave your device.',
+  title: 'Image Redactor: Blur Faces & Plates Locally | TheNexTools',
+  description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent pixel redaction runs in your browser so files never leave your device.',
   manifest: '/image-manifest.json',
   alternates: {
     canonical: '/image-redactor',
@@ -23,24 +23,25 @@ export const metadata = {
     }
   },
   openGraph: {
-    title: 'Blur & Redact Images Offline — Faces & Plates | TheNexTools',
-    description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent, flattened pixel redaction in your browser — files never leave your device.',
+    title: 'Image Redactor: Blur Faces & Plates Locally | TheNexTools',
+    description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent pixel redaction runs in your browser so files never leave your device.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
+    url: 'https://thenextools.com/image-redactor',
     images: [
       {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Blur & Redact Images Offline — Faces & Plates | TheNexTools',
-    description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent, flattened pixel redaction in your browser — files never leave your device.',
+    title: 'Image Redactor: Blur Faces & Plates Locally | TheNexTools',
+    description: 'Blur faces, license plates, and sensitive data in photos offline. Permanent pixel redaction runs in your browser so files never leave your device.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
 };
@@ -152,7 +153,7 @@ export default function ImageRedactorLanding() {
       />
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexRedact — Private by Default</div>
+        <div className="badge">NexRedact: Private by Default</div>
         <h1>Some things in a photo aren&apos;t meant to be shared.</h1>
         <p style={{ marginBottom: '3rem' }}>
           You&apos;re selling a car and need to blur the plates. You&apos;re sharing a screenshot of a receipt but the card number is visible. You took a great event photo but a stranger&apos;s kid is in frame. NexRedact lets you draw blur zones over anything sensitive, then saves a flattened image where the blur is permanent and cannot be undone.
@@ -191,11 +192,11 @@ export default function ImageRedactorLanding() {
           <div className="grid-2">
             <div className="feature-card">
               <h3>Draw blur zones with your mouse</h3>
-              <p>Click and drag to select a rectangular area. Adjust the blur intensity — from a subtle gaussian to a heavy pixelation that makes text completely unreadable. Add as many zones as you need before saving.</p>
+              <p>Click and drag to select a rectangular area. Choose between heavy pixelation or solid blackout boxes that make text unreadable, and add as many zones as you need before saving.</p>
             </div>
             <div className="feature-card">
               <h3>Permanent, irreversible redaction</h3>
-              <p>The downloaded image is flattened. The blurred pixels are baked into the file — there&apos;s no hidden layer underneath that someone could extract. This matters for legal, medical, and journalistic work where partial redaction isn&apos;t acceptable.</p>
+              <p>The downloaded image is flattened so redacted pixels are baked into the file with no hidden layers underneath. That matters for legal, medical, and journalistic workflows.</p>
             </div>
             <div className="feature-card">
               <h3>Common use cases</h3>
@@ -203,7 +204,7 @@ export default function ImageRedactorLanding() {
             </div>
             <div className="feature-card">
               <h3>Nothing gets uploaded</h3>
-              <p>The image stays in your browser the entire time. NexRedact uses the Canvas API to apply the blur filter locally — no server, no account, no file size cap. Download the result as JPG or PNG and you&apos;re done.</p>
+              <p>The image stays in your browser the entire time. NexRedact uses the Canvas API locally with no server, no account, and no file size cap. Download the flattened output as PNG and you are done.</p>
             </div>
           </div>
         </div>

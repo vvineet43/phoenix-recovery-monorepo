@@ -44,7 +44,8 @@
     "refund": "Política de Reembolso",
     "privacy": "política de Privacidade",
     "terms": "Termos de Serviço",
-    "sitemap": "Mapa do site"
+    "sitemap": "Mapa do site",
+    "llmInfo": "Info LLM"
   },
   "home": {
     "heroBadge": "Software de desktop profissional",
@@ -67,12 +68,12 @@
     "dataRecoveryFeature2": "Repara arquivos de vídeo MP4 e MOV corrompidos",
     "dataRecoveryFeature3": "Digitalize gratuitamente, pague apenas quando realmente recuperar",
     "pdfToolkitTitle": "Kit de ferramentas NexPDF",
-    "pdfToolkitDesc": "Um editor de PDF completo que roda em seu navegador. Mesclar documentos, reordenar páginas, assinar contratos, carimbar datas, redigir textos confidenciais e compactar digitalizações pesadas — sem fazer upload de nada.",
+    "pdfToolkitDesc": "Um editor de PDF completo que roda em seu navegador. Mesclar documentos, reordenar páginas, assinar contratos, carimbar datas, redigir textos confidenciais e compactar digitalizações pesadas, sem fazer upload de nada.",
     "pdfToolkitFeature1": "Gerenciamento de páginas de arrastar e soltar com anotações",
     "pdfToolkitFeature2": "Suporte para assinatura manuscrita e digitada",
     "pdfToolkitFeature3": "Compactação com visualização do tamanho do arquivo em tempo real",
     "imageToolkitTitle": "Kit de ferramentas NexImage",
-    "imageToolkitDesc": "Quatro ferramentas de imagem em um espaço de trabalho — compactar, converter formatos, desfocar áreas sensíveis e remover metadados EXIF ​​ocultos. Tudo roda no seu navegador, nada é carregado.",
+    "imageToolkitDesc": "Quatro ferramentas de imagem em um espaço de trabalho, compactar, converter formatos, desfocar áreas sensíveis e remover metadados EXIF ​​ocultos. Tudo roda no seu navegador, nada é carregado.",
     "imageToolkitFeature1": "Compacte JPG, PNG e WebP com visualização de qualidade em tempo real",
     "imageToolkitFeature2": "Converta entre formatos e baixe em lote como ZIP",
     "imageToolkitFeature3": "Desfoque rostos e placas, retire dados de GPS e dispositivos das fotos",
@@ -81,7 +82,7 @@
   "dataRecovery": {
     "heroBadge": "Recuperação de dados Nex",
     "heroTitle": "O que parece excluído permanentemente geralmente não é.",
-    "heroDesc": "Quando uma unidade é formatada ou uma partição desaparece, os arquivos não desaparecem — o sistema de arquivos simplesmente esquece onde eles estão. NexData lê os setores brutos diretamente, reconstrói o que ainda está lá e permite recuperá-lo. Digitalize gratuitamente. Visualize tudo. Recupere o que importa.",
+    "heroDesc": "Quando uma unidade é formatada ou uma partição desaparece, os arquivos não desaparecem, o sistema de arquivos simplesmente esquece onde eles estão. NexData lê os setores brutos diretamente, reconstrói o que ainda está lá e permite recuperá-lo. Digitalize gratuitamente. Visualize tudo. Recupere o que importa.",
     "heroCta": "Comece gratuitamente",
     "howTitle": "Como NexData encontra o que outras ferramentas não percebem",
     "howSubtitle": "A maioria das ferramentas de recuperação depende do sistema de arquivos. Quando isso acaba – formatado, corrompido ou simplesmente faltando – eles não têm nada com que trabalhar. NexData não precisa disso.",
@@ -178,7 +179,7 @@
     "converterFeature3": "Sem limites de tamanho de arquivo ou limites diários",
     "converterCta": "Abra o Conversor →",
     "redactorTitle": "Redator de privacidade",
-    "redactorDesc": "Desenhe zonas de desfoque em rostos, placas, endereços, dados financeiros — qualquer coisa sensível. Ajuste a intensidade do desfoque por zona. A saída é uma imagem achatada onde o desfoque é permanente e irreversível.",
+    "redactorDesc": "Desenhe zonas de desfoque em rostos, placas, endereços, dados financeiros, qualquer coisa sensível. Ajuste a intensidade do desfoque por zona. A saída é uma imagem achatada onde o desfoque é permanente e irreversível.",
     "redactorFeature1": "Intensidade de desfoque variável por região",
     "redactorFeature2": "Várias zonas por imagem",
     "redactorFeature3": "Saída nivelada – sem camadas recuperáveis",
@@ -205,9 +206,9 @@
     "heroTitle": "Edite PDFs sem entregar seus arquivos ao servidor de outra pessoa.",
     "heroDesc": "Cada vez que você usa uma ferramenta PDF online gratuita, seu documento é enviado para uma empresa da qual você nunca ouviu falar, processado em suas máquinas e (talvez) excluído posteriormente. NexPDF ignora tudo isso. Mesclar, assinar, compactar, redigir – tudo acontece aqui mesmo no seu navegador. Nenhuma conta. Não há espera. Nenhum vestígio deixado para trás.",
     "includedTitle": "O que você realmente pode fazer com isso",
-    "includedSubtitle": "As tarefas de PDF que surgem toda semana — tratadas localmente, como deveriam ser.",
+    "includedSubtitle": "As tarefas de PDF que surgem toda semana, tratadas localmente, como deveriam ser.",
     "signTitle": "Assinar e anotar",
-    "signDesc": "Desenhe sua assinatura com o mouse ou o dedo em uma tela sensível ao toque. Ou digite e escolha uma fonte que pareça manuscrita. Coloque-o em qualquer lugar da página, redimensione-o e exporte um PDF nivelado — sem camadas ocultas, sem campos de assinatura editáveis ​​deixados para trás.",
+    "signDesc": "Desenhe sua assinatura com o mouse ou o dedo em uma tela sensível ao toque. Ou digite e escolha uma fonte que pareça manuscrita. Coloque-o em qualquer lugar da página, redimensione-o e exporte um PDF nivelado, sem camadas ocultas, sem campos de assinatura editáveis ​​deixados para trás.",
     "assembleTitle": "Mesclar, reordenar e extrair páginas",
     "assembleDesc": "Carregue vários PDFs, arraste as páginas até que estejam na ordem correta, gire lateralmente tudo o que passou pelo scanner e extraia páginas específicas como arquivos independentes.",
     "compressTitle": "Compactar com uma visualização",
@@ -308,7 +309,7 @@
         "toolParam": "compress"
       },
       "merge-pdf": {
-        "title": "Mesclar PDFs localmente — Combine documentos sem fazer upload | TheNexTools",
+        "title": "Mesclar PDFs localmente: Combine documentos sem fazer upload | TheNexTools",
         "description": "Combine vários arquivos PDF em um único documento. Arraste para reordenar páginas, adicionar imagens e fazer download – tudo processado em seu navegador.",
         "h1": "Combine vários PDFs em um documento.",
         "p": "Carregue todos os arquivos, arraste as páginas na ordem correta e mescle. Tudo acontece na sua máquina – sem fila de upload, sem limite de tamanho de arquivo, sem necessidade de conta.",
@@ -337,7 +338,7 @@
       },
       "split-pdf": {
         "title": "Dividir PDF localmente – Extraia páginas sem fazer upload | TheNexTools",
-        "description": "Extraia páginas específicas de um PDF ou divida-o em documentos separados. É executado localmente no seu navegador — sem envolvimento de servidor.",
+        "description": "Extraia páginas específicas de um PDF ou divida-o em documentos separados. É executado localmente no seu navegador, sem envolvimento de servidor.",
         "h1": "Retire as páginas que você precisa.",
         "p": "Você tem um relatório de 200 páginas, mas só precisa das páginas 14 a 22. Ou deseja dividir um documento em três arquivos separados por capítulo. NexPDF lida com ambos sem carregar nada.",
         "features": [
@@ -364,8 +365,8 @@
         "toolParam": "split"
       },
       "pdf-to-images": {
-        "title": "PDF para JPG/PNG localmente — Converta páginas em imagens | TheNexTools",
-        "description": "Transforme cada página de um PDF em uma imagem JPEG ou PNG de alta qualidade. Processado em seu navegador — não é necessário fazer upload.",
+        "title": "PDF para JPG/PNG localmente: Converta páginas em imagens | TheNexTools",
+        "description": "Transforme cada página de um PDF em uma imagem JPEG ou PNG de alta qualidade. Processado em seu navegador, não é necessário fazer upload.",
         "h1": "Transforme páginas PDF em imagens.",
         "p": "Precisa incorporar uma página de um contrato em uma apresentação? Ou salvar um PDF de maquete de design como PNGs individuais? NexPDF converte cada página em uma imagem de alta resolução – escolha JPEG para arquivos menores ou PNG para qualidade sem perdas.",
         "features": [
@@ -392,7 +393,7 @@
         "toolParam": "images"
       },
       "scan-to-pdf": {
-        "title": "Digitalize para PDF — Use sua câmera como scanner de documentos | TheNexTools",
+        "title": "Digitalize para PDF: Use sua câmera como scanner de documentos | TheNexTools",
         "description": "Capture documentos físicos com sua câmera e converta-os em páginas PDF instantaneamente. Tudo permanece no seu dispositivo.",
         "h1": "Use a câmera do seu telefone como um scanner de documentos.",
         "p": "Aponte sua câmera para um recibo, quadro branco ou formulário em papel – o NexPDF captura e converte em uma página PDF limpa. Não é necessário nenhum hardware de scanner dedicado e as imagens nunca saem do seu dispositivo.",
@@ -420,7 +421,7 @@
         "toolParam": "scan"
       },
       "protect-pdf": {
-        "title": "Proteja PDF com senha localmente — Criptografe sem fazer upload | TheNexTools",
+        "title": "Proteja PDF com senha localmente: Criptografe sem fazer upload | TheNexTools",
         "description": "Adicione proteção por senha e criptografia AES aos seus PDFs. Funciona inteiramente no seu navegador – a senha nunca chega ao servidor.",
         "h1": "Bloqueie seu PDF com uma senha.",
         "p": "Defina uma senha de abertura para que apenas pessoas autorizadas possam visualizar o documento e, opcionalmente, defina uma senha de proprietário separada para restringir a impressão e a edição. A criptografia acontece localmente – sua senha nunca é transmitida a lugar nenhum.",
@@ -476,8 +477,8 @@
         "toolParam": "unlock"
       },
       "watermark-pdf": {
-        "title": "Adicionar marca d'água ao PDF localmente — Carimbo de texto nas páginas | TheNexTools",
-        "description": "Carimbe \"CONFIDENCIAL\", \"RASCUNHO\" ou texto personalizado nas páginas do PDF. Personalize a opacidade, o tamanho e a posição — tudo no seu navegador.",
+        "title": "Adicionar marca d'água ao PDF localmente: Carimbo de texto nas páginas | TheNexTools",
+        "description": "Carimbe \"CONFIDENCIAL\", \"RASCUNHO\" ou texto personalizado nas páginas do PDF. Personalize a opacidade, o tamanho e a posição, tudo no seu navegador.",
         "h1": "Carimbe seus PDFs antes de compartilhá-los.",
         "p": "Marque um rascunho com \"DRAFT\" para que ninguém o trate como final. Carimbo “CONFIDENCIAL” em relatório interno. Ou adicione o nome da sua empresa como uma marca d'água sutil em todas as páginas. Ajuste o texto, o tamanho, a opacidade e a posição para obter exatamente a aparência desejada.",
         "features": [
@@ -532,8 +533,8 @@
         "toolParam": "ocr"
       },
       "redact-pdf": {
-        "title": "Redigir PDF localmente — ocultar permanentemente texto sensível | TheNexTools",
-        "description": "Desenhe caixas pretas sobre nomes, números e endereços em seu PDF. A redação é permanente — o texto oculto não pode ser recuperado.",
+        "title": "Redigir PDF localmente: ocultar permanentemente texto sensível | TheNexTools",
+        "description": "Desenhe caixas pretas sobre nomes, números e endereços em seu PDF. A redação é permanente, o texto oculto não pode ser recuperado.",
         "h1": "Apague o que não deveria estar visível.",
         "p": "Desenhe caixas de redação sobre números de segurança social, nomes de clientes, números financeiros ou qualquer outra coisa que precise permanecer oculta. A saída é achatada – o texto abaixo é permanentemente destruído, e não apenas coberto por uma forma.",
         "features": [
@@ -560,7 +561,7 @@
         "toolParam": "redact"
       },
       "html-to-pdf": {
-        "title": "HTML para PDF localmente — Converta conteúdo da Web em PDF | TheNexTools",
+        "title": "HTML para PDF localmente: Converta conteúdo da Web em PDF | TheNexTools",
         "description": "Cole o código HTML e obtenha um PDF formatado instantaneamente. Suporta estilo CSS. É executado no seu navegador.",
         "h1": "Transforme HTML em um PDF para download.",
         "p": "Cole seu HTML – um modelo de fatura, um layout de relatório, um e-mail estilizado – e o NexPDF o renderiza como um PDF limpo que você pode salvar ou imprimir. Útil para desenvolvedores que precisam de uma visualização rápida de PDF sem configurar um navegador headless.",
@@ -588,8 +589,8 @@
         "toolParam": "html"
       },
       "images-to-pdf": {
-        "title": "Imagens para PDF localmente — Combine fotos em um documento | TheNexTools",
-        "description": "Converta imagens JPG, PNG e WebP em um único documento PDF. Reorganize páginas, ajuste margens e faça download — tudo no seu navegador.",
+        "title": "Imagens para PDF localmente: Combine fotos em um documento | TheNexTools",
+        "description": "Converta imagens JPG, PNG e WebP em um único documento PDF. Reorganize páginas, ajuste margens e faça download, tudo no seu navegador.",
         "h1": "Transforme uma pilha de imagens em um único PDF.",
         "p": "Você fotografou um documento de várias páginas com seu telefone e agora precisa dele como um único PDF. Ou você tem um conjunto de modelos de design que precisam ser lançados como um único arquivo. Entregue-os, organize o pedido e exporte.",
         "features": [
@@ -616,10 +617,10 @@
         "toolParam": "batch-upload"
       },
       "rotate-pdf": {
-        "title": "Gire páginas PDF localmente — corrija digitalizações laterais | TheNexTools",
+        "title": "Gire páginas PDF localmente: corrija digitalizações laterais | TheNexTools",
         "description": "Gire páginas individuais ou o PDF inteiro em 90, 180 ou 270 graus. Salvo permanentemente. Não é necessário fazer upload.",
         "h1": "Corrija as páginas que passaram lateralmente.",
-        "p": "Documentos digitalizados e fotos de telefone acabam sempre na orientação errada. Clique para girar páginas individuais ou todo o documento e salve a versão corrigida. A rotação é permanente — não é apenas uma configuração do visualizador.",
+        "p": "Documentos digitalizados e fotos de telefone acabam sempre na orientação errada. Clique para girar páginas individuais ou todo o documento e salve a versão corrigida. A rotação é permanente, não é apenas uma configuração do visualizador.",
         "features": [
           "Gire páginas individuais ou o documento completo",
           "Pré-visualização visual de cada rotação",
@@ -644,7 +645,7 @@
         "toolParam": "rotate"
       },
       "rearrange-pdf": {
-        "title": "Reorganizar páginas PDF localmente — Reordenação com arrastar e soltar | TheNexTools",
+        "title": "Reorganizar páginas PDF localmente: Reordenação com arrastar e soltar | TheNexTools",
         "description": "Reordene, remova e reorganize páginas em seu PDF arrastando e soltando. Executa localmente no seu navegador.",
         "h1": "Coloque as páginas na ordem correta.",
         "p": "O apêndice acabou antes da introdução, ou há três páginas em branco no meio que precisam ser eliminadas. Arraste as miniaturas para reordenar, clique para excluir e baixe a versão limpa.",
@@ -672,10 +673,10 @@
         "toolParam": "rearrange"
       },
       "sign-pdf": {
-        "title": "Assine PDF localmente — Adicione sua assinatura sem imprimir | TheNexTools",
+        "title": "Assine PDF localmente: Adicione sua assinatura sem imprimir | TheNexTools",
         "description": "Desenhe ou digite sua assinatura em qualquer página PDF. A saída é nivelada para que a assinatura não possa ser movida ou editada. Não é necessário fazer upload.",
         "h1": "Assine sem imprimir.",
-        "p": "Desenhe sua assinatura com um mouse ou tela sensível ao toque, ou digite-a e escolha uma fonte cursiva. Coloque-o na linha direita, redimensione-o e exporte um PDF nivelado. A assinatura passa a fazer parte da página — ela não pode ser selecionada, movida ou editada pelo destinatário.",
+        "p": "Desenhe sua assinatura com um mouse ou tela sensível ao toque, ou digite-a e escolha uma fonte cursiva. Coloque-o na linha direita, redimensione-o e exporte um PDF nivelado. A assinatura passa a fazer parte da página, ela não pode ser selecionada, movida ou editada pelo destinatário.",
         "features": [
           "Modos de assinatura manuscrita (desenhar) e digitada",
           "Salve assinaturas para reutilização em documentos",
@@ -700,7 +701,7 @@
         "toolParam": "sign"
       },
       "add-page-numbers": {
-        "title": "Adicionar números de página ao PDF localmente — Paginação automática | TheNexTools",
+        "title": "Adicionar números de página ao PDF localmente: Paginação automática | TheNexTools",
         "description": "Adicione números de páginas sequenciais ao seu PDF. Escolha a posição e o estilo. Executa localmente no seu navegador.",
         "h1": "Numere suas páginas automaticamente.",
         "p": "Relatórios, manuscritos, processos judiciais – qualquer coisa com mais de algumas páginas geralmente precisa de números de página. Escolha para onde eles vão (parte inferior central, canto superior direito, etc.) e o NexPDF os carimba em todas as páginas.",
@@ -728,7 +729,7 @@
         "toolParam": "page-numbers"
       },
       "text-to-pdf": {
-        "title": "Texto para PDF localmente — Converta texto simples em um documento formatado | TheNexTools",
+        "title": "Texto para PDF localmente: Converta texto simples em um documento formatado | TheNexTools",
         "description": "Cole texto simples e obtenha um PDF limpo e formatado. Preserva quebras de linha e espaçamento. É executado no seu navegador.",
         "h1": "Transforme texto simples em um PDF adequado.",
         "p": "Você tem notas de reuniões, registros do servidor ou um trecho de código que precisa ser publicado em PDF. Cole o texto, verifique a visualização e baixe um documento formatado de forma limpa. As quebras de linha e o espaçamento são preservados com exatidão.",
@@ -799,16 +800,16 @@
       "subjectSecurity": "Preocupação com segurança/privacidade"
     },
     "dataRecovery": {
-      "title": "NexData Recovery — Recupere arquivos excluídos de unidades formatadas | TheNexTools",
+      "title": "NexData Recovery: Recupere arquivos excluídos de unidades formatadas | TheNexTools",
       "description": "Recupere fotos, vídeos e documentos apagados de discos formatados e cartões SD lendo setores brutos. Escaneie e visualize gratuitamente."
     },
     "pdfToolkit": {
-      "title": "NexPDF — Edite, assine, mescle e compacte PDFs offline | TheNexTools",
+      "title": "NexPDF: Edite, assine, mescle e compacte PDFs offline | TheNexTools",
       "breadcrumbHome": "Lar",
       "description": "Edite, mescle, divida, compacte, assine, censure e faça OCR em PDFs offline no navegador. Zero uploads, sem limites de tamanho e grátis."
     },
     "imageToolkit": {
-      "title": "NexImage Toolkit — Compactar, converter, redigir e remover metadados | TheNexTools",
+      "title": "NexImage Toolkit: Compactar, converter, redigir e remover metadados | TheNexTools",
       "description": "Compacte JPG/PNG/WebP, converta formatos em lote, desfoque rostos e placas e remova metadados EXIF GPS localmente no seu navegador."
     }
   },

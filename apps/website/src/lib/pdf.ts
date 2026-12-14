@@ -209,7 +209,7 @@ export async function loadPdfFile(file: File, fileId: string, password?: string)
   }
 
   // If the PDF was encrypted and unlocked via password, rebuild an unencrypted ArrayBuffer
-  // so downstream pdf-lib operations (merge, split, export) work seamlessly and produce an unlocked PDF.
+  // so downstream pdf-lib operations (merge, split, export) work reliably and produce an unlocked PDF.
   let unlockedBytes = arrayBuffer;
   if (currentPassword) {
     try {

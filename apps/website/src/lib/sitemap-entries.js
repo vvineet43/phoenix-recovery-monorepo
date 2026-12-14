@@ -4,7 +4,7 @@ import { locales, defaultLocale } from './i18n-config';
 export function getSitemapEntries() {
   const baseUrl = 'https://thenextools.com';
   // Update when making significant site-wide content changes.
-  const lastModified = '2026-11-19T00:00:00.000Z';
+  const lastModified = '2026-12-13T00:00:00.000Z';
 
   const coreStaticRoutes = [
     '',
@@ -19,7 +19,9 @@ export function getSitemapEntries() {
 
   const resourceRoutes = [
     '/docs',
+    '/llm-info',
     '/contact',
+    '/sitemap',
   ];
 
   const legalRoutes = [

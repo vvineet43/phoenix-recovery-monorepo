@@ -3,7 +3,7 @@ import { locales } from '@/lib/i18n-config';
 
 export const metadata = {
   title: 'Privacy Policy | TheNexTools',
-  description: 'Our privacy policy is simple: we don\'t want your data. All tools run locally on your device.',
+  description: 'Read TheNexTools privacy policy. All browser PDF and image utilities and NexData desktop tools process files locally with zero server uploads.',
   alternates: {
     canonical: '/privacy',
     languages: {
@@ -16,7 +16,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Privacy Policy | TheNexTools',
-    description: 'Our privacy policy is simple: we don\'t want your data. All tools run locally on your device.',
+    description: 'Read TheNexTools privacy policy. All browser PDF and image utilities and NexData desktop tools process files locally with zero server uploads.',
     type: 'website',
     siteName: 'TheNexTools',
     locale: 'en_US',
@@ -26,14 +26,14 @@ export const metadata = {
         url: 'https://thenextools.com/thenextools-com-og-image.png',
         width: 1200,
         height: 630,
-        alt: 'TheNexTools — Free Offline PDF, Image & Data Recovery Tools',
+        alt: 'TheNexTools: Free Offline PDF, Image & Data Recovery Tools',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Privacy Policy | TheNexTools',
-    description: 'Our privacy policy is simple: we don\'t want your data. All tools run locally on your device.',
+    description: 'Read TheNexTools privacy policy. All browser PDF and image utilities and NexData desktop tools process files locally with zero server uploads.',
     images: ['https://thenextools.com/thenextools-com-og-image.png'],
   }
 };
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
       <main className="container" style={{ paddingTop: 'calc(var(--nav-h) + 4rem)', paddingBottom: '6rem', maxWidth: '800px' }}>
         <header style={{ marginBottom: '3rem' }}>
           <h1>Privacy Policy</h1>
-          <p className="text-muted">Effective Date: {new Date().toLocaleDateString()}</p>
+          <p className="text-muted">Effective Date: May 20, 2026</p>
         </header>
 
         <section className="text-content" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
 
           <div>
             <h2 style={{ fontSize: '1.25rem' }}>No File Uploads</h2>
-            <p>Every web-based tool in our suite (NexPDF, NexStrip, NexCompress) uses modern browser APIs to process your files <strong>locally</strong> in your browser tab. Your files never transit our servers. We cannot see them, and we certainly do not store them.</p>
+            <p>Every web-based tool in our suite (NexPDF, NexStrip, NexCompress) uses modern browser APIs to process your files locally in your browser tab. Your files never transit our servers. We cannot see them, and we certainly do not store them.</p>
           </div>
 
           <div>
