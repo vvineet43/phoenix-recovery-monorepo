@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Minimize2, RefreshCw, EyeOff, ShieldAlert, Lock, Cpu, WifiOff } from 'lucide-react';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
 
@@ -121,16 +122,18 @@ export default async function ImageToolkitPage({ params }) {
           ])
         }}
       />
-      <header className="hero container">
-        <div className="badge">{t.heroBadge}</div>
-        <h1>{t.heroTitle}</h1>
-        <p>{t.heroDesc}</p>
-        <div className="hero-actions">
-          <Link href={getLink('/image-compressor')} className="btn btn-primary">{t.heroCta}</Link>
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container">
+          <div className="badge">{t.heroBadge}</div>
+          <h1>{t.heroTitle}</h1>
+          <p>{t.heroDesc}</p>
+          <div className="hero-actions">
+            <Link href={getLink('/image-compressor')} className="btn btn-primary">{t.heroCta}</Link>
+          </div>
+        </header>
+      </div>
 
-      <section id="tools" style={{ background: 'var(--bg-2)' }} className="divider">
+      <section id="tools" style={{ background: 'var(--bg-2)' }}>
         <div className="container">
           <div className="section-header">
             <h2>{t.includedTitle}</h2>
@@ -139,6 +142,9 @@ export default async function ImageToolkitPage({ params }) {
           <div className="grid-tools">
 
             <div className="tool-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <Minimize2 size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.compressorTitle}</h3>
               <p>{t.compressorDesc}</p>
               <ul>
@@ -152,6 +158,9 @@ export default async function ImageToolkitPage({ params }) {
             </div>
 
             <div className="tool-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <RefreshCw size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.converterTitle}</h3>
               <p>{t.converterDesc}</p>
               <ul>
@@ -165,6 +174,9 @@ export default async function ImageToolkitPage({ params }) {
             </div>
 
             <div className="tool-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <EyeOff size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.redactorTitle}</h3>
               <p>{t.redactorDesc}</p>
               <ul>
@@ -178,6 +190,9 @@ export default async function ImageToolkitPage({ params }) {
             </div>
 
             <div className="tool-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <ShieldAlert size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.stripperTitle}</h3>
               <p>{t.stripperDesc}</p>
               <ul>
@@ -202,14 +217,23 @@ export default async function ImageToolkitPage({ params }) {
           </div>
           <div className="grid-3">
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <Lock size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.whyCard1Title}</h3>
               <p>{t.whyCard1Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <Cpu size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.whyCard2Title}</h3>
               <p>{t.whyCard2Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <WifiOff size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.whyCard3Title}</h3>
               <p>{t.whyCard3Desc}</p>
             </div>

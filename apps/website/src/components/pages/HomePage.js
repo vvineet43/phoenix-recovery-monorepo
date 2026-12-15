@@ -1,4 +1,15 @@
 import Link from 'next/link';
+import {
+  ShieldCheck,
+  WifiOff,
+  Lock,
+  FileText,
+  Image as ImageIcon,
+  HardDrive,
+  Minimize2,
+  EyeOff,
+  Cpu,
+} from 'lucide-react';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
 
@@ -89,17 +100,72 @@ export default async function HomePage({ params }) {
           ])
         }}
       />
-      <header className="hero container">
-        <div className="badge">{t.heroBadge}</div>
-        <h1>{t.heroTitle}</h1>
-        <p>{t.heroDesc}</p>
-        <div className="hero-actions">
-          <a href="#tools" className="btn btn-primary">{t.heroCta}</a>
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container">
+          <div className="badge">{t.heroBadge}</div>
+          <h1>{t.heroTitle}</h1>
+          <p>{t.heroDesc}</p>
+          <div className="hero-actions">
+            <a href="#tools" className="btn btn-primary">{t.heroCta}</a>
+            <Link href={getLink('/pdf-toolkit')} className="btn btn-outline">Open NexPDF Toolkit</Link>
+          </div>
+          <div className="hero-trust-strip">
+            <span className="hero-trust-item">
+              <Cpu size={15} strokeWidth={1.75} aria-hidden="true" />
+              <span>100% browser-side</span>
+            </span>
+            <span className="hero-trust-item">
+              <ShieldCheck size={15} strokeWidth={1.75} aria-hidden="true" />
+              <span>Zero file uploads</span>
+            </span>
+            <span className="hero-trust-item">
+              <Lock size={15} strokeWidth={1.75} aria-hidden="true" />
+              <span>No account required</span>
+            </span>
+          </div>
+          <div className="hero-dock">
+            <Link href={getLink('/pdf-toolkit')} className="hero-dock-card">
+              <span className="mono-icon-box" aria-hidden="true">
+                <FileText size={18} strokeWidth={1.75} />
+              </span>
+              <span>
+                <span className="hero-dock-title">NexPDF Toolkit</span>
+                <span className="hero-dock-sub">17 offline PDF tools</span>
+              </span>
+            </Link>
+            <Link href={getLink('/image-compressor')} className="hero-dock-card">
+              <span className="mono-icon-box" aria-hidden="true">
+                <Minimize2 size={18} strokeWidth={1.75} />
+              </span>
+              <span>
+                <span className="hero-dock-title">Image Compressor</span>
+                <span className="hero-dock-sub">Shrink JPG, PNG &amp; WebP</span>
+              </span>
+            </Link>
+            <Link href={getLink('/exif-stripper')} className="hero-dock-card">
+              <span className="mono-icon-box" aria-hidden="true">
+                <EyeOff size={18} strokeWidth={1.75} />
+              </span>
+              <span>
+                <span className="hero-dock-title">EXIF Stripper</span>
+                <span className="hero-dock-sub">Erase GPS &amp; camera metadata</span>
+              </span>
+            </Link>
+            <Link href={getLink('/data-recovery')} className="hero-dock-card">
+              <span className="mono-icon-box" aria-hidden="true">
+                <HardDrive size={18} strokeWidth={1.75} />
+              </span>
+              <span>
+                <span className="hero-dock-title">NexData Recovery</span>
+                <span className="hero-dock-sub">Desktop macOS &amp; Windows</span>
+              </span>
+            </Link>
+          </div>
+        </header>
+      </div>
 
       {/* Why offline */}
-      <section id="why" className="divider" style={{ background: 'var(--bg-2)' }}>
+      <section id="why" style={{ background: 'var(--bg-2)' }}>
         <div className="container">
           <div className="section-header">
             <h2>{t.whyTitle}</h2>
@@ -107,14 +173,32 @@ export default async function HomePage({ params }) {
           </div>
           <div className="grid-3">
             <div className="feature-card">
+              <div className="card-eyebrow-row">
+                <span className="mono-icon-box" aria-hidden="true">
+                  <WifiOff size={18} strokeWidth={1.75} />
+                </span>
+                <span className="card-pill">Offline</span>
+              </div>
               <h3>{t.whyCard1Title}</h3>
               <p>{t.whyCard1Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="card-eyebrow-row">
+                <span className="mono-icon-box" aria-hidden="true">
+                  <ShieldCheck size={18} strokeWidth={1.75} />
+                </span>
+                <span className="card-pill">Private</span>
+              </div>
               <h3>{t.whyCard2Title}</h3>
               <p>{t.whyCard2Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="card-eyebrow-row">
+                <span className="mono-icon-box" aria-hidden="true">
+                  <Cpu size={18} strokeWidth={1.75} />
+                </span>
+                <span className="card-pill">Fast</span>
+              </div>
               <h3>{t.whyCard3Title}</h3>
               <p>{t.whyCard3Desc}</p>
             </div>
@@ -132,6 +216,12 @@ export default async function HomePage({ params }) {
           <div className="grid-tools">
 
             <div className="tool-card">
+              <div className="card-eyebrow-row">
+                <span className="mono-icon-box" aria-hidden="true">
+                  <HardDrive size={18} strokeWidth={1.75} />
+                </span>
+                <span className="card-pill">Desktop</span>
+              </div>
               <h3>{t.dataRecoveryTitle}</h3>
               <p>{t.dataRecoveryDesc}</p>
               <ul>
@@ -145,6 +235,12 @@ export default async function HomePage({ params }) {
             </div>
 
             <div className="tool-card">
+              <div className="card-eyebrow-row">
+                <span className="mono-icon-box" aria-hidden="true">
+                  <FileText size={18} strokeWidth={1.75} />
+                </span>
+                <span className="card-pill">17 Browser Tools</span>
+              </div>
               <h3>{t.pdfToolkitTitle}</h3>
               <p>{t.pdfToolkitDesc}</p>
               <ul>
@@ -158,6 +254,12 @@ export default async function HomePage({ params }) {
             </div>
 
             <div className="tool-card">
+              <div className="card-eyebrow-row">
+                <span className="mono-icon-box" aria-hidden="true">
+                  <ImageIcon size={18} strokeWidth={1.75} />
+                </span>
+                <span className="card-pill">4 Browser Tools</span>
+              </div>
               <h3>{t.imageToolkitTitle}</h3>
               <p>{t.imageToolkitDesc}</p>
               <ul>
@@ -194,9 +296,12 @@ export default async function HomePage({ params }) {
 
       <section className="cta-section">
         <div className="container">
-          <h2>{t.whyTitle}</h2>
-          <p>{t.whySubtitle}</p>
-          <a href="#tools" className="btn btn-primary">{t.heroCta}</a>
+          <h2>{t.ctaTitle || t.whyTitle}</h2>
+          <p>{t.ctaDesc || t.whySubtitle}</p>
+          <div className="hero-actions">
+            <Link href={getLink('/pdf-toolkit')} className="btn btn-primary">Open NexPDF Toolkit</Link>
+            <Link href={getLink('/data-recovery')} className="btn btn-outline">Download NexData Recovery</Link>
+          </div>
         </div>
       </section>
     </main>

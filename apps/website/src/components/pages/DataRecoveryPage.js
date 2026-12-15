@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Info, Check, Eye, Laptop, Monitor } from 'lucide-react';
+import { Info, Check, Eye, Laptop, Monitor, HardDrive, ShieldCheck, Search, CheckCircle2 } from 'lucide-react';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
 
@@ -106,16 +106,18 @@ export default async function DataRecoveryPage({ params }) {
           ])
         }}
       />
-      <header className="hero container">
-        <div className="badge">{t.heroBadge}</div>
-        <h1>{t.heroTitle}</h1>
-        <p>{t.heroDesc}</p>
-        <div className="hero-actions">
-          <a href="#pricing" className="btn btn-primary">{t.heroCta}</a>
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container">
+          <div className="badge">{t.heroBadge}</div>
+          <h1>{t.heroTitle}</h1>
+          <p>{t.heroDesc}</p>
+          <div className="hero-actions">
+            <a href="#pricing" className="btn btn-primary">{t.heroCta}</a>
+          </div>
+        </header>
+      </div>
 
-      <section id="features" style={{ background: 'var(--bg-2)' }} className="divider">
+      <section id="features" style={{ background: 'var(--bg-2)' }}>
         <div className="container">
           <div className="section-header">
             <h2>{t.howTitle}</h2>
@@ -123,18 +125,30 @@ export default async function DataRecoveryPage({ params }) {
           </div>
           <div className="grid-2">
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <HardDrive size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.howCard1Title}</h3>
               <p>{t.howCard1Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <CheckCircle2 size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.howCard2Title}</h3>
               <p>{t.howCard2Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <Search size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.howCard3Title}</h3>
               <p>{t.howCard3Desc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <ShieldCheck size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.howCard4Title}</h3>
               <p>{t.howCard4Desc}</p>
             </div>

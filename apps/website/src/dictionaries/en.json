@@ -80,7 +80,9 @@
     "learnMore": "Learn more →",
     "dataRecoveryCta": "Explore NexData Recovery →",
     "pdfToolkitCta": "Open NexPDF Toolkit →",
-    "imageToolkitCta": "Open NexImage Toolkit →"
+    "imageToolkitCta": "Open NexImage Toolkit →",
+    "ctaTitle": "Start working offline in seconds",
+    "ctaDesc": "Open any browser PDF or image utility with zero sign-up, or download NexData Recovery to scan and preview drives for free."
   },
   "dataRecovery": {
     "heroBadge": "NexData Recovery",

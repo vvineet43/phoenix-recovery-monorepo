@@ -168,16 +168,18 @@ export default async function PdfToolkitPage({ params }) {
         }}
       />
 
-      <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">{t.heroBadge}</div>
-        <h1>{t.heroTitle}</h1>
-        <p style={{ marginBottom: '3rem' }}>{t.heroDesc}</p>
-        <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
-          <PdfUploadLandingWrapper />
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
+          <div className="badge">{t.heroBadge}</div>
+          <h1>{t.heroTitle}</h1>
+          <p style={{ marginBottom: '3rem' }}>{t.heroDesc}</p>
+          <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
+            <PdfUploadLandingWrapper />
+          </div>
+        </header>
+      </div>
 
-      <section id="features" style={{ background: 'var(--bg-2)' }} className="divider">
+      <section id="features" style={{ background: 'var(--bg-2)' }}>
         <div className="container">
           <div className="section-header">
             <h2>{t.includedTitle}</h2>
@@ -185,18 +187,30 @@ export default async function PdfToolkitPage({ params }) {
           </div>
           <div className="grid-2">
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <FileText size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.signTitle}</h3>
               <p>{t.signDesc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <Layers size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.assembleTitle}</h3>
               <p>{t.assembleDesc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <Minimize2 size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.compressTitle}</h3>
               <p>{t.compressDesc}</p>
             </div>
             <div className="feature-card">
+              <div className="mono-icon-box" style={{ marginBottom: '0.9rem' }} aria-hidden="true">
+                <ShieldAlert size={18} strokeWidth={1.75} />
+              </div>
               <h3>{t.offlineTitle}</h3>
               <p>{t.offlineDesc}</p>
             </div>
