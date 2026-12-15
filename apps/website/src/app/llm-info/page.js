@@ -16,14 +16,7 @@ export async function generateMetadata({ params }) {
     title: TITLE,
     description: DESCRIPTION,
     alternates: {
-      canonical,
-      languages: {
-        ...locales.reduce((acc, l) => {
-          acc[l] = l === 'en' ? '/llm-info' : `/${l}/llm-info`;
-          return acc;
-        }, {}),
-        'x-default': '/llm-info',
-      },
+      canonical: '/llm-info',
     },
     openGraph: {
       title: TITLE,

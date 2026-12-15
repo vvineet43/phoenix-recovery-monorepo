@@ -3,7 +3,19 @@ import LlmInfoPage, { generateMetadata as sharedGenerateMetadata } from '@/app/l
 
 export const dynamicParams = false;
 
-export const generateMetadata = sharedGenerateMetadata;
+export async function generateMetadata({ params }) {
+  const base = await sharedGenerateMetadata({ params });
+  return {
+    ...base,
+    alternates: {
+      canonical: '/llm-info',
+    },
+    robots: {
+      index: false,
+      follow: true,
+    },
+  };
+}
 
 export async function generateStaticParams() {
   return locales

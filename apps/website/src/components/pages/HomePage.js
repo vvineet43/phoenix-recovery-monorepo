@@ -179,6 +179,11 @@ export default async function HomePage({ params }) {
             <Link href={getLink('/pdf-toolkit/tools/split-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.nav.splitPdfTitle}</Link>
             <Link href={getLink('/pdf-toolkit/tools/pdf-to-images')} className="badge" style={{ textDecoration: 'none' }}>{d.nav.pdfToImagesTitle}</Link>
             <Link href={getLink('/pdf-toolkit/tools/redact-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.nav.redactPdfTitle}</Link>
+            <Link href={getLink('/pdf-toolkit/tools/sign-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.pdfToolkit.signature1Title}</Link>
+            <Link href={getLink('/pdf-toolkit/tools/ocr-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.pdfToolkit.signature3Title}</Link>
+            <Link href={getLink('/pdf-toolkit/tools/protect-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.pdfToolkit.security1Title}</Link>
+            <Link href={getLink('/pdf-toolkit/tools/images-to-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.pdfToolkit.conversion3Title}</Link>
+            <Link href={getLink('/pdf-toolkit/tools/scan-to-pdf')} className="badge" style={{ textDecoration: 'none' }}>{d.pdfToolkit.signature2Title}</Link>
             <Link href={getLink('/image-compressor')} className="badge" style={{ textDecoration: 'none' }}>{d.nav.imageCompressTitle}</Link>
             <Link href={getLink('/image-converter')} className="badge" style={{ textDecoration: 'none' }}>{d.nav.imageConvertTitle}</Link>
             <Link href={getLink('/image-redactor')} className="badge" style={{ textDecoration: 'none' }}>{d.nav.imageRedactTitle}</Link>

@@ -4,7 +4,7 @@ import { locales, defaultLocale } from './i18n-config';
 export function getSitemapEntries() {
   const baseUrl = 'https://thenextools.com';
   // Update when making significant site-wide content changes.
-  const lastModified = '2026-12-13T00:00:00.000Z';
+  const lastModified = '2026-12-14T00:00:00.000Z';
 
   const coreStaticRoutes = [
     '',
@@ -17,11 +17,10 @@ export function getSitemapEntries() {
     '/data-recovery',
   ];
 
-  const resourceRoutes = [
-    '/docs',
-    '/llm-info',
-    '/contact',
-    '/sitemap',
+  const canonicalResourceRoutes = [
+    { path: '/llm-info', priority: 0.6 },
+    { path: '/docs', priority: 0.5, withAlternates: true },
+    { path: '/contact', priority: 0.5, withAlternates: true },
   ];
 
   const legalRoutes = [
@@ -70,19 +69,18 @@ export function getSitemapEntries() {
     }
   }
 
-  // 2. Documentation & contact pages (medium priority, English + localized)
-  for (const locale of locales) {
-    for (const route of resourceRoutes) {
-      const isDefault = locale === defaultLocale;
-      const url = isDefault ? `${baseUrl}${route}` : `${baseUrl}/${locale}${route}`;
-      entries.push({
-        url,
-        lastModified,
-        changeFrequency: 'monthly',
-        priority: isDefault ? 0.5 : 0.3,
-        alternates: buildAlternates(route),
-      });
+  // 2. Core info & documentation pages (canonical English only to concentrate crawl budget)
+  for (const route of canonicalResourceRoutes) {
+    const entry = {
+      url: `${baseUrl}${route.path}`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: route.priority,
+    };
+    if (route.withAlternates) {
+      entry.alternates = buildAlternates(route.path);
     }
+    entries.push(entry);
   }
 
   // 3. Legal pages (low priority, canonical English only to preserve crawl budget for tool pages)
