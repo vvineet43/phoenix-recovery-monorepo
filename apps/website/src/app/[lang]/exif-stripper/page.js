@@ -13,7 +13,7 @@ const TRANSLATIONS = {
       { title: 'Strip & Download', desc: 'Click strip EXIF to generate sanitized image files without any hidden fields.' }
     ],
     badge: 'NexStrip: Free & Private',
-    h1: 'Your photos know where you live. Seriously.',
+    h1: 'Strip EXIF metadata and GPS coordinates from photos locally',
     p1: 'Every photo from your phone has GPS coordinates baked into the file, accurate to a few meters. It also has your device model, the exact time you took the shot, and sometimes your name. Most people have no idea this data is there. NexStrip shows you everything, then strips it out before you share the photo with anyone.',
     schemaTitle: 'NexStrip EXIF Metadata Stripper',
     schemaHome: 'Home',
@@ -30,7 +30,7 @@ const TRANSLATIONS = {
     feat3Desc: 'The original capture time, any editing timestamps, ISO, shutter speed, aperture, it\'s all there. If you\'d rather not broadcast exactly when and how you took every photo, stripping this is basic digital hygiene.',
     feat4Title: 'Everything processed locally',
     feat4Desc: 'NexStrip reads and removes metadata entirely inside your browser. No server involved. Batch-process a whole folder and download clean copies individually or as a ZIP. After the first page load, it even works offline.',
-    faqTitle: 'Frequently Asked Questions',
+    faqTitle: 'Frequently asked questions',
     faqSubtitle: 'Everything you need to know about NexStrip metadata stripping.',
     faqQ1: 'What is EXIF metadata?',
     faqA1: 'EXIF (Exchangeable Image File Format) is data embedded directly inside image files when photos are captured. It contains details like camera models, timestamps, exposure settings, and sometimes exact GPS coordinates.',

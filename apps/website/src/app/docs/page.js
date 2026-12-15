@@ -78,42 +78,42 @@ export default function DocsPage() {
         <section className="docs-grid" style={{ display: 'grid', gap: '3rem' }}>
           <div>
             <h2 style={{ fontSize: '1.25rem' }}>NexData Recovery</h2>
-            <p className="mt-sm">NexData works by scanning physical drive sectors. For best results:</p>
+            <p className="mt-sm">NexData works by scanning physical drive sectors. Follow these steps for reliable results:</p>
             <ul style={{ paddingLeft: '1.25rem', marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
               <li>Connect the target drive via a stable USB or SATA connection.</li>
-              <li>Ensure you have enough space on a <strong>separate</strong> drive to save recovered files.</li>
+              <li>Ensure you have enough free space on a separate destination drive to save recovered files.</li>
               <li>Avoid writing any new data to the drive you are scanning.</li>
             </ul>
           </div>
 
           <div>
             <h2 style={{ fontSize: '1.25rem' }}>NexPDF Toolkit</h2>
-            <p className="mt-sm">All PDF operations happen in your browser using the local CPU. Supported features include:</p>
+            <p className="mt-sm">All PDF operations happen in your browser using your local CPU, covering these core tasks:</p>
             <ul style={{ paddingLeft: '1.25rem', marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-              <li><strong>Merge:</strong> Combine multiple files in any order.</li>
-              <li><strong>Sign:</strong> Place signatures as flattened vector elements.</li>
-              <li><strong>Compress:</strong> Reduce file size with live quality presets.</li>
+              <li>Merge multiple PDF files in any order with visual page sorting.</li>
+              <li>Place handwritten or typed signatures onto pages as flattened vector elements.</li>
+              <li>Compress large scans and reports with real-time quality presets.</li>
             </ul>
           </div>
 
           <div>
             <h2 style={{ fontSize: '1.25rem' }}>NexImage Toolkit</h2>
-            <p className="mt-sm">Process photos completely offline in your browser. Supported operations include:</p>
+            <p className="mt-sm">Process photos completely offline in your browser with 4 focused utilities:</p>
             <ul style={{ paddingLeft: '1.25rem', marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-              <li><strong>EXIF Stripper:</strong> Remove GPS coordinates, camera model, and timestamp data before sharing.</li>
-              <li><strong>Compressor:</strong> Optimize image file sizes with real-time compression level previews.</li>
-              <li><strong>Converter:</strong> Convert between formats (JPG, PNG, WebP) in bulk.</li>
-              <li><strong>Redactor:</strong> Blur faces, license plates, and sensitive details.</li>
+              <li>Inspect and strip GPS coordinates, camera model tags, and timestamps before sharing photos.</li>
+              <li>Compress JPG, PNG, and WebP file sizes using real-time quality previews.</li>
+              <li>Batch-convert folders between JPG, PNG, and WebP while keeping transparency intact.</li>
+              <li>Blur faces, license plates, and private text permanently on screenshots and photos.</li>
             </ul>
           </div>
 
           <div>
             <h2 style={{ fontSize: '1.25rem' }}>Troubleshooting PWAs</h2>
-            <p className="mt-sm">To install our tools as standalone apps:</p>
+            <p className="mt-sm">Install any NexTools web app locally on desktop or mobile by following your browser step:</p>
             <ul style={{ paddingLeft: '1.25rem', marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-              <li><strong>Chrome:</strong> Look for the "Install" icon in the right side of the address bar.</li>
-              <li><strong>iOS Safari:</strong> Tap Share &rarr; Add to Home Screen.</li>
-              <li><strong>Android:</strong> Tap the "Add to Home Screen" banner or browser menu.</li>
+              <li>In Chrome or Edge desktop, click the install icon on the right side of the address bar.</li>
+              <li>In iOS Safari, open Share and choose Add to Home Screen.</li>
+              <li>In Android browsers, tap the Add to Home Screen prompt in the browser menu.</li>
             </ul>
           </div>
         </section>

@@ -49,7 +49,7 @@
   },
   "home": {
     "heroBadge": "Professionele Desktop Software",
-    "heroTitle": "Tools die werken waar het internet ze niet kan bereiken.",
+    "heroTitle": "Tools die werken waar het internet ze niet kan bereiken",
     "heroDesc": "Een kleine, gerichte verzameling hulpprogramma's die rond één idee zijn gebouwd: uw bestanden hoeven uw machine niet te verlassen om hun werk te doen. PDF bewerken, afbeeldingen verwerken, metadaten opschonen, dataherstel, het draait allemaal lokaal.",
     "heroCta": "Bekijk Wat Beschikbaar Is",
     "whyTitle": "Gebouwd voor mensen die met gevoelige bestanden omgaan",
@@ -77,11 +77,14 @@
     "imageToolkitFeature1": "JPG, PNG en WebP comprimeren met real-time kwaliteitspreview",
     "imageToolkitFeature2": "Converteren tussen formaten en batch-download als ZIP",
     "imageToolkitFeature3": "Gezichten en kentekens vervagen, GPS- en apparaatgegevens uit foto's verwijderen",
-    "learnMore": "Meer informatie →"
+    "learnMore": "Meer informatie →",
+    "dataRecoveryCta": "Bekijk NexData Recovery →",
+    "pdfToolkitCta": "Open NexPDF Toolkit →",
+    "imageToolkitCta": "Open NexImage Toolkit →"
   },
   "dataRecovery": {
     "heroBadge": "NexData Herstel",
-    "heroTitle": "Wat definitief verwijderd lijkt, is dat meestal niet.",
+    "heroTitle": "Wat definitief verwijderd lijkt, is dat meestal niet",
     "heroDesc": "Wanneer een schijf wordt geformatteerd of een partitie verdwijnt, verdwijnen de bestanden niet, het bestandssysteem vergeet alleen waar ze staan. NexData leest de ruwe sectoren rechtstreeks uit, reconstrueert wat er nog is en stelt u in staat het terug te halen. Scan gratis. Bekijk alles in de preview. Herstel wat belangrijk is.",
     "heroCta": "Gratis Aan de Slag",
     "howTitle": "Hoe NexData vindt wat andere tools missen",
@@ -133,13 +136,13 @@
     "cantCard4Title": "Gecodeerde volumes zonder sleutel",
     "cantCard4Desc": "Als een schijf is gecodeerd met BitLocker, FileVault of APFS-encryptie en u het wachtwoord en de herstelsleutel bent kwijtgeraakt, kunnen de gegevens niet worden gedecodeerd.",
     "cantNote": "Deze scenario's vallen niet onder ons terugbetalingsbeleid. We raden aan om eerst te scannen mit de gratis versie om de herstelbaarheid te bevestigen.",
-    "ctaTitle": "Eerst scannen. Zien wat er is. Later beslissen.",
+    "ctaTitle": "Eerst scannen. Zien wat er is. Later beslissen",
     "ctaDesc": "De gratis versie voert een volledige scan uit en laat u elk herstelbaar bestand in de preview bekijken, zodat u precies weet wat u krijgt voordat u betaalt.",
     "ctaButton": "Gratis Versie Downloaden"
   },
   "contact": {
     "heroBadge": "Contact opnemen",
-    "heroTitle": "We lezen elk bericht.",
+    "heroTitle": "We lezen elk bericht",
     "heroDesc": "TheNexTools is een klein team, dus u hoort van een echt persoon, geen bot. Kies het juiste adres hieronder, en we nemen zo snel mogelijk contact met u op.",
     "supportTitle": "Technische Ondersteuning",
     "supportDesc": "Werkt de tool niet zoals verwacht? Foutrapporten, onverwacht gedrag of vragen over de werking van specifieke tools.",
@@ -161,7 +164,7 @@
   },
   "imageToolkit": {
     "heroBadge": "NexImage, Lokaal & Privé",
-    "heroTitle": "Vier afbeeldingstools die nooit een server aanraken.",
+    "heroTitle": "Vier afbeeldingstools die nooit een server aanraken",
     "heroDesc": "Afbeeldingen comprimeren, formaat converteren, anonimiseren en metadaten verwijderen, allemaal in één tabblad van uw browser. Er wordt niets geüpload. De tools gebruiken de native Canvas API van uw browser en werken ook offline.",
     "heroCta": "Open NexImage",
     "includedTitle": "Wat inbegrepen is",
@@ -198,12 +201,12 @@
     "whyCard2Desc": "Het comprimeren van foto's van klanten, het vervagen van een juridische screenshot of het verwijderen van metadaten uit gevoelige documenten zou nooit via de infrastructuur van derden mogen lopen.",
     "whyCard3Title": "Geen limieten betekent soepel gebruik",
     "whyCard3Desc": "Cloud-tools beperken gratis gebruikers vaak tot 5-10 MB per bestand. NexImage heeft geen dergelijk limiet, uw browser kan gemakkelijk bestanden van honderden megabytes verwerken.",
-    "ctaTitle": "Alles wat u nodig heeft voor de bewerking van afbeeldingen, rechtstreeks in de browser.",
+    "ctaTitle": "Alles wat u nodig heeft voor de bewerking van afbeeldingen, rechtstreeks in de browser",
     "ctaSubtitle": "Werkt in Chrome, Firefox, Safari en Edge onder Mac, Windows en Linux."
   },
   "pdfToolkit": {
     "heroBadge": "NexPDF, Gratis & Privé",
-    "heroTitle": "PDF's bewerken, zonder uw bestanden naar een externe server te sturen.",
+    "heroTitle": "PDF's bewerken, zonder uw bestanden naar een externe server te sturen",
     "heroDesc": "Elke keer dat u een gratis online PDF-tool gebruikt, wordt uw document geüpload. NexPDF slaat dat over. Samenvoegen, ondertekenen, comprimeren, anonimiseren, alles gebeurt direct in uw browser. Geen account. Geen wachttijd. Geen sporen.",
     "includedTitle": "Wat u ermee kunt doen",
     "includedSubtitle": "De PDF-taken die elke week voorkomen, lokaal verwerkt, zoals het hoort.",
@@ -265,7 +268,7 @@
     "faqA3": "Nee. De enige grens is het beschikbare werkgeheugen van uw apparaat, dat grote documenten probleemloos kan verwerken.",
     "faqQ4": "Werkt het offline?",
     "faqA4": "Ja, NexPDF wordt na het eerste laden in de browser gecached en werkt volledig zonder internetverbinding.",
-    "ctaTitle": "Klaar als u dat bent.",
+    "ctaTitle": "Klaar als u dat bent",
     "ctaDesc": "Open de editor, sleep een document erin en ga aan de slag. Geen registratie vereist.",
     "ctaButton": "Terug naar Tool",
     "upload": {
@@ -283,7 +286,7 @@
       "compress-pdf": {
         "title": "PDF lokaal comprimeren: Bestandsgrootte verkleinen zonder upload | TheNexTools",
         "description": "Verklein PDF-bestanden direct in uw browser. Pas de kwaliteit aan met een regelaar, bekijk de geschatte grootte voor het opslaan.",
-        "h1": "Maak de PDF klein genoeg om te e-mailen.",
+        "h1": "Maak de PDF klein genoeg om te e-mailen",
         "p": "U heeft een scan van 40 MB die voor een e-mailbijlage kleiner dan 10 MB moet zijn. In plaats van deze naar een online platform te uploaden, doet NexPDF dit lokaal.",
         "features": [
           "Kwaliteitsregelaar met real-time grootteschatting",
@@ -311,7 +314,7 @@
       "merge-pdf": {
         "title": "PDFs lokaal samenvoegen: Documenten combineren zonder upload | TheNexTools",
         "description": "Combineer meerdere PDF-bestanden tot één document. Pagina's via drag-and-drop ordenen, afbeeldingen toevoegen, alles in de browser.",
-        "h1": "Meerdere PDF's combineren tot één document.",
+        "h1": "Meerdere PDF's combineren tot één document",
         "p": "Laad alle bestanden, sleep de pagina's in de juiste volgorde en voeg ze samen. Het hele proces draait lokaal op uw machine.",
         "features": [
           "Zoveel PDF's als u wilt in één keer samenvoegen",
@@ -339,7 +342,7 @@
       "split-pdf": {
         "title": "PDF lokaal splitsen: Pagina's extraheren zonder upload | TheNexTools",
         "description": "Extraheer specifieke pagina's uit een PDF-bestand of splits het in afzonderlijke documenten. Draait lokaal in de browser.",
-        "h1": "Haal precies de pagina's eruit die u nodig heeft.",
+        "h1": "Haal precies de pagina's eruit die u nodig heeft",
         "p": "U heeft een rapport van 200 pagina's, maar heeft alleen pagina's 14 tot 22 nodig. Of u wilt een document per hoofdstuk splitsen. NexPDF regelt dit lokaal.",
         "features": [
           "Aangepaste paginabereiken (bijv. 1-3, 7, 12-18)",
@@ -367,7 +370,7 @@
       "pdf-to-images": {
         "title": "PDF naar JPG/PNG lokaal omzetten: Pagina's als afbeelding opslaan | TheNexTools",
         "description": "Converteer PDF-pagina's in hoogwaardige JPEG- of PNG-afbeeldingen direct in uw browser. Geen server-upload vereist.",
-        "h1": "PDF-pagina's in afbeeldingen omzetten.",
+        "h1": "PDF-pagina's in afbeeldingen omzetten",
         "p": "Moet u een pagina uit een contract in een presentatie invoegen? NexPDF converteert elke pagina in een hoge-resolutie afbeelding, kies JPEG voor kleinere bestanden of PNG for verliesvrije kwaliteit.",
         "features": [
           "Hoge-resolutie uitvoer met selecteerbare DPI",
@@ -395,7 +398,7 @@
       "scan-to-pdf": {
         "title": "Scannen naar PDF: Camera als documentenscanner gebruiken | TheNexTools",
         "description": "Leg fysieke documenten vast met uw camera en converteer ze direct in PDF-pagina's. Alles lokaal.",
-        "h1": "Gebruik uw telefooncamera als scanner.",
+        "h1": "Gebruik uw telefooncamera als scanner",
         "p": "Richt uw camera op een beleg, een whiteboard of een document. NexPDF legt het vast en maakt er een schone PDF-pagina van.",
         "features": [
           "Vastleggen direct via de camera van uw apparaat",
@@ -423,7 +426,7 @@
       "protect-pdf": {
         "title": "PDF lokaal versleutelen: Wachtwoordbeveiliging toevoegen | TheNexTools",
         "description": "Voeg een wachtwoordbeveiliging met AES-encryptie toe aan uw PDF's. Het wachtwoord verlaat nooit uw browser.",
-        "h1": "Beveilig uw PDF met een wachtwoord.",
+        "h1": "Beveilig uw PDF met een wachtwoord",
         "p": "Stel een gebruikerswachtwoord in om weergave te blokkeren, en een optioneel eigenaarswachtwoord om afdrukken of kopiëren te voorkomen.",
         "features": [
           "AES-encryptie direct in de browser uitgevoerd",
@@ -451,7 +454,7 @@
       "unlock-pdf": {
         "title": "PDF-wachtwoord lokaal entfernen: Document ontgrendelen | TheNexTools",
         "description": "Verwijder de wachtwoordbeveiliging uit uw PDF-bestanden. Wachtwoord eenmalig invoeren en onbeveiligde kopie downloaden.",
-        "h1": "Wachtwoord uit PDF verwijderen.",
+        "h1": "Wachtwoord uit PDF verwijderen",
         "p": "U kent het wachtwoord, maar wilt het niet bij elke opening opnieuw hoeven in te voeren? Ontgrendel het document permanent lokaal.",
         "features": [
           "Verwijdert gebruikerswachtwoorden direct",
@@ -479,7 +482,7 @@
       "watermark-pdf": {
         "title": "PDF-watermerk lokaal toevoegen: Tekst op pagina's stempelen | TheNexTools",
         "description": "Voeg tekst zoals \"CONCEPT\" of \"VERTROUWELIJK\" toe aan uw PDF. Deckkraft, grootte en positie instellen.",
-        "h1": "Stempel uw PDF's voor het delen.",
+        "h1": "Stempel uw PDF's voor het delen",
         "p": "Markeer concepten of vertrouwelijke rapporten met een aanpasbare stempel. Grootte, transparantie en hoek zijn vrij in te stellen.",
         "features": [
           "Eigen tekst met aanpasbare lettergrootte en deckkraft",
@@ -507,7 +510,7 @@
       "ocr-pdf": {
         "title": "PDF-OCR lokaal uitvoeren: Tekst uit scans extraheren | TheNexTools",
         "description": "Converteer gescande PDF's in doorzoekbare tekst met browser-gebaseerde OCR. Geen upload vereist.",
-        "h1": "Kopieerbare tekst uit een gescand document extraheren.",
+        "h1": "Kopieerbare tekst uit een gescand document extraheren",
         "p": "U heeft een scan ontvangen en moet een alinea kopiëren? De OCR-engine van NexPDF leest de tekst direct in de browser uit.",
         "features": [
           "Gebaseerd op Tesseract.js, draait direct in uw browser",
@@ -535,7 +538,7 @@
       "redact-pdf": {
         "title": "PDF lokaal anonimiseren: Gevoelige inhoud permanent wissen | TheNexTools",
         "description": "Anonimiser namen, adressen en nummers in uw PDF permanent. De gegevens worden fysiek verwijderd en zijn niet herstelbaar.",
-        "h1": "Anonimiser inhoud die privé moet blijven.",
+        "h1": "Anonimiser inhoud die privé moet blijven",
         "p": "Teken anonimiseringsboxen over vertrouwelijke gegevens. De uitvoer wordt plat gerenderd, de tekst eronder wordt permanent gewist.",
         "features": [
           "Vlakgebaseerde anonimisering met permanente verwijdering",
@@ -563,7 +566,7 @@
       "html-to-pdf": {
         "title": "HTML in PDF lokaal converteren: Webpagina-code rendern | TheNexTools",
         "description": "HTML-code invoegen en direct een geformatteerde PDF ontvangen. Ondersteunt CSS-styling. Draait lokaal in de browser.",
-        "h1": "HTML-code in een opslaanbare PDF converteren.",
+        "h1": "HTML-code in een opslaanbare PDF converteren",
         "p": "Voeg uw HTML-code in en NexPDF rendert deze als PDF. Handig voor ontwikkelaars om snel facturen of rapporten te testen.",
         "features": [
           "Rendert HTML met volledige CSS-styling",
@@ -591,7 +594,7 @@
       "images-to-pdf": {
         "title": "Bilder in PDF lokaal converteren: Foto's samenvoegen | TheNexTools",
         "description": "Converteer JPG, PNG en WebP in een PDF-document. Pagina's ordenen, rander aanpassen en downloaden, alles in de browser.",
-        "h1": "Bilder in een PDF-bestand samenvoegen.",
+        "h1": "Bilder in een PDF-bestand samenvoegen",
         "p": "Heeft u documentpagina's met de mobiel gefotografeerd en wilt u deze als PDF samenvoegen? Bilder droppen, ordenen en PDF maken.",
         "features": [
           "Ondersteunt JPG, PNG en WebP",
@@ -619,7 +622,7 @@
       "rotate-pdf": {
         "title": "PDF-pagina's lokaal roteren: Richting corrigeren | TheNexTools",
         "description": "Roteer afzonderlijke PDF-pagina's permanent met 90, 180 of 270 graden. Geen bestandsgroottebeperkingen. Draait lokaal.",
-        "h1": "Verkeerd om gescande pagina's corrigeren.",
+        "h1": "Verkeerd om gescande pagina's corrigeren",
         "p": "Scans eindigen vaak in de verkeerde richting. Roteer afzonderlijke pagina's of het gehele document en sla het resultaat op.",
         "features": [
           "Afzonderlijke pagina's of het gehele document roteren",
@@ -647,7 +650,7 @@
       "rearrange-pdf": {
         "title": "PDF-pagina's lokaal reorganiseren: Drag-and-drop-sortering | TheNexTools",
         "description": "Pagina's in uw PDF per drag-and-drop opnieuw ordenen of wissen. Draait volledig lokaal in uw browser.",
-        "h1": "Breng de pagina's in de juiste volgorde.",
+        "h1": "Breng de pagina's in de juiste volgorde",
         "p": "Een bijlage is op de verkeerde plaats of lege pagina's moeten worden gewist? Sorteer de pagina's visueel per drag-and-drop.",
         "features": [
           "Visuele drag-and-drop-sortering van PDF-pagina's",
@@ -675,7 +678,7 @@
       "sign-pdf": {
         "title": "PDF lokaal ondertekenen: Handtekening toevoegen zonder printen | TheNexTools",
         "description": "Onderteken PDF's direct in de browser. Teken of typ uw handtekening. Uitvoer wordt plat geëxporteerd.",
-        "h1": "Onderteken documenten digitaal.",
+        "h1": "Onderteken documenten digitaal",
         "p": "Teken uw handtekening of typ deze in en kies een cursief lettertype. Plaatsen, schalen en plat exporteren.",
         "features": [
           "Modi voor getekende and getypte handtekeningen",
@@ -703,7 +706,7 @@
       "add-page-numbers": {
         "title": "Paginanummers lokaal toevoegen: Automatische paginering | TheNexTools",
         "description": "Voeg paginanummers toe aan uw PDF. Kies de positie en de stijl. Draait lokaal in de browser.",
-        "h1": "Paginanummers automatisch toevoegen.",
+        "h1": "Paginanummers automatisch toevoegen",
         "p": "Langere documenten hebben paginanummers nodig. Kies de positie en NexPDF pagineert de gehele PDF.",
         "features": [
           "Sequentiële nummering van alle pagina's",
@@ -731,7 +734,7 @@
       "text-to-pdf": {
         "title": "Text in PDF lokaal converteren: Platte tekst formatteren | TheNexTools",
         "description": "Voeg tekst in en ontvang een geformatteerde PDF terug. Behält Zeilenumbrüche und Abstände bei. Draait in de browser.",
-        "h1": "Van platte tekst een fatsoenlijke PDF maken.",
+        "h1": "Van platte tekst een fatsoenlijke PDF maken",
         "p": "U heeft notities, broncode of logs, die u als PDF wilt verdelen. Text invoegen, lay-out controleren en PDF exporteren.",
         "features": [
           "Schone typografie met consistente formatierung",

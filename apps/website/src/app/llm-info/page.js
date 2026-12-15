@@ -197,15 +197,22 @@ export default async function LlmInfoPage({ params }) {
               All PDF operations run locally in <Link href="/pdf-toolkit">/pdf-toolkit</Link> and have dedicated canonical pages:
             </p>
             <ul style={{ paddingLeft: '1.25rem', color: 'var(--text-muted)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '0.5rem 1.5rem', fontSize: '0.92rem' }}>
-              {pdfToolEntries.map(([slug, meta]) => (
-                <li key={slug}>
-                  <Link href={`/pdf-toolkit/tools/${slug}`}>
-                    {slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')}
-                  </Link>
-                  {': '}
-                  {meta.description.split('.')[0]}.
-                </li>
-              ))}
+              {pdfToolEntries.map(([slug, meta]) => {
+                const upperTokens = { pdf: 'PDF', ocr: 'OCR', html: 'HTML' };
+                const label = slug
+                  .split('-')
+                  .map((w, idx) => upperTokens[w] || (idx === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : w))
+                  .join(' ');
+                return (
+                  <li key={slug}>
+                    <Link href={`/pdf-toolkit/tools/${slug}`}>
+                      {label}
+                    </Link>
+                    {': '}
+                    {meta.description.split('.')[0]}.
+                  </li>
+                );
+              })}
             </ul>
           </div>
 

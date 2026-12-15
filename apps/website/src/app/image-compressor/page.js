@@ -3,9 +3,9 @@ import { ImageCompressorPageWrapper } from '../../components/image-tools/ImageCo
 import { locales } from '@/lib/i18n-config';
 
 const COMPRESSOR_STEPS = [
-  { title: 'Add Images', desc: 'Select or drag JPG, PNG, or WebP files into the compressor.' },
-  { title: 'Tune Compression', desc: 'Adjust the quality slider and preview original vs. compressed side-by-side.' },
-  { title: 'Download Output', desc: 'Save your compressed images individually or as a single consolidated ZIP.' }
+  { title: 'Add images', desc: 'Select or drag JPG, PNG, or WebP files into the compressor.' },
+  { title: 'Tune compression', desc: 'Adjust the quality slider and preview original vs. compressed side-by-side.' },
+  { title: 'Download output', desc: 'Save your compressed images individually or as a single consolidated ZIP.' }
 ];
 
 export const metadata = {
@@ -154,7 +154,7 @@ export default function ImageCompressorLanding() {
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
         <div className="badge">NexCompress: Local &amp; Private</div>
-        <h1>Compress images without uploading them anywhere.</h1>
+        <h1>Compress JPG, PNG, and WebP images locally without uploading</h1>
         <p style={{ marginBottom: '3rem' }}>
           Every other image compressor sends your files to a server, processes them remotely, and sends them back. That stops working well when the file is too large, the queue is slow, or the photo is private. NexCompress runs compression directly in your browser with no file size limits and nothing leaving your machine.
         </p>
@@ -213,7 +213,7 @@ export default function ImageCompressorLanding() {
       <section className="divider" style={{ background: 'var(--bg-body)' }}>
         <div className="container" style={{ maxWidth: '800px' }}>
           <div className="section-header">
-            <h2>Frequently Asked Questions</h2>
+            <h2>Frequently asked questions</h2>
             <p>Everything you need to know about NexCompress image compression.</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -255,7 +255,7 @@ export default function ImageCompressorLanding() {
 
             <section className="divider" style={{ background: 'var(--bg-2)', padding: '3rem 0' }}>
         <div className="container" style={{ textAlign: 'center' }}>
-          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More Image Tools</h2>
+          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More image tools</h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center' }}>
               <Link href="/image-converter" className="badge" style={{ textDecoration: 'none' }}>Image Converter</Link>
               <Link href="/image-redactor" className="badge" style={{ textDecoration: 'none' }}>Image Redactor & Blur</Link>

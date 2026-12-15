@@ -540,7 +540,8 @@ export default async function SitemapPage({ params }) {
   const d = await getDictionary(lang);
   const pdfTools = Object.entries(TOOLS_METADATA).map(([slug, meta]) => {
     const locTool = d?.pdfTools?.tools?.[slug];
-    const fallbackTitle = slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    const UPPER = { pdf: 'PDF', ocr: 'OCR', html: 'HTML' };
+    const fallbackTitle = slug.split('-').map((w, idx) => UPPER[w] || (idx === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : w)).join(' ');
     const cleanTitle = locTool?.title ? locTool.title.split(':')[0].split('–')[0].split('|')[0].trim() : fallbackTitle;
     return {
       slug,
@@ -605,7 +606,7 @@ export default async function SitemapPage({ params }) {
               </Link>
               <Link href={getLink('/llm-info')} className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>{d.footer?.llmInfo || 'LLM Info'}</h3>
+                  <h3>{d.footer?.llmInfo || 'LLM and AI assistant fact sheet'}</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Structured product facts, tool specs, pricing, and machine-readable agent endpoints.</p>

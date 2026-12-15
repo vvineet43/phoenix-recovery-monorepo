@@ -13,7 +13,7 @@ const TRANSLATIONS = {
       { title: 'Batch Export', desc: 'Click convert and download the converted files as a clean ZIP package.' }
     ],
     badge: 'NexConvert: Local & Private',
-    h1: 'Stop uploading images just to change the format.',
+    h1: 'Convert JPG, PNG, and WebP images in batches locally',
     p1: 'You have a folder of PNGs that need to be WebP for your website. Or a batch of WebPs that a client needs as JPEGs. Every online converter wants you to upload them one at a time, wait, download, repeat. NexConvert handles the whole folder at once, locally, in your browser, with no queue and no file size cap.',
     schemaTitle: 'NexConvert Image Converter',
     schemaHome: 'Home',
@@ -30,7 +30,7 @@ const TRANSLATIONS = {
     feat3Desc: 'Most free converters cap at 5MB or 20 files per day. NexConvert has no limits because there\'s no server involved, it\'s just your CPU doing the work. The only practical ceiling is your browser\'s available memory.',
     feat4Title: 'Works offline after first visit',
     feat4Desc: 'NexConvert is a Progressive Web App. Load it once, and it works without an internet connection going forward. Pin it to your dock or home screen and it behaves like a native app.',
-    faqTitle: 'Frequently Asked Questions',
+    faqTitle: 'Frequently asked questions',
     faqSubtitle: 'Everything you need to know about NexConvert format conversion.',
     faqQ1: 'How does browser-based image conversion work?',
     faqA1: 'It uses the HTML5 Canvas API in your browser to decode the uploaded image format (like PNG, JPG, or WebP) and re-encode it directly to your desired target format. The process executes locally on your CPU.',

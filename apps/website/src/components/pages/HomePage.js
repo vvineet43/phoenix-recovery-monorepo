@@ -140,7 +140,7 @@ export default async function HomePage({ params }) {
                 <li>{t.dataRecoveryFeature3}</li>
               </ul>
               <Link href={getLink('/data-recovery')} className="btn btn-outline" style={{ width: 'fit-content' }}>
-                {t.learnMore}
+                {t.dataRecoveryCta || t.learnMore}
               </Link>
             </div>
 
@@ -153,7 +153,7 @@ export default async function HomePage({ params }) {
                 <li>{t.pdfToolkitFeature3}</li>
               </ul>
               <Link href={getLink('/pdf-toolkit')} className="btn btn-outline" style={{ width: 'fit-content' }}>
-                {t.learnMore}
+                {t.pdfToolkitCta || t.learnMore}
               </Link>
             </div>
 
@@ -166,7 +166,7 @@ export default async function HomePage({ params }) {
                 <li>{t.imageToolkitFeature3}</li>
               </ul>
               <Link href={getLink('/image-toolkit')} className="btn btn-outline" style={{ width: 'fit-content' }}>
-                {t.learnMore}
+                {t.imageToolkitCta || t.learnMore}
               </Link>
             </div>
 

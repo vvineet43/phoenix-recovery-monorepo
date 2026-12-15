@@ -13,7 +13,7 @@ const TRANSLATIONS = {
       { title: 'Download Output', desc: 'Save your compressed images individually or as a single consolidated ZIP.' }
     ],
     badge: 'NexCompress: Local & Private',
-    h1: 'Compress images without uploading them anywhere.',
+    h1: 'Compress JPG, PNG, and WebP images locally without uploading',
     p1: 'Every other image compressor sends your files to a server, processes them remotely, and sends them back. That\'s fine until it isn\'t, the file is too large, the queue is slow, or the image is something you\'d rather keep private. NexCompress runs the same compression algorithms directly in your browser. Faster, no size limits, and nothing leaves your machine.',
     schemaTitle: 'NexCompress Image Compressor',
     schemaHome: 'Home',
@@ -30,7 +30,7 @@ const TRANSLATIONS = {
     feat3Desc: 'Drop an entire folder in at once. NexCompress works through them sequentially and keeps a running tally of total space saved. Download files one at a time or grab the whole batch as a single ZIP.',
     feat4Title: 'No account, no upload, no artificial caps',
     feat4Desc: 'Most web compressors limit you to 5MB per file unless you sign up. Some watermark the output. NexCompress doesn\'t do any of that, the only limit is your browser\'s available memory, which on any modern machine handles hundreds of megabytes easily.',
-    faqTitle: 'Frequently Asked Questions',
+    faqTitle: 'Frequently asked questions',
     faqSubtitle: 'Everything you need to know about NexCompress image compression.',
     faqQ1: 'How does local image compression work?',
     faqA1: 'It uses your browser\'s native Canvas API to decode the uploaded image, processes the pixels locally at your chosen quality level, and exports it back as a compressed JPEG, PNG, or WebP. No external servers are contacted.',

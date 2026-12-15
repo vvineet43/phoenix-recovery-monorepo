@@ -77,7 +77,10 @@
     "imageToolkitFeature1": "রিয়েল-টাইম প্রিভিউসহ JPG, PNG এবং WebP সংকুচিত করুন",
     "imageToolkitFeature2": "ফরম্যাট রূপান্তর করুন এবং একসাথে ZIP হিসেবে ডাউনলোড করুন",
     "imageToolkitFeature3": "মুখমণ্ডল বা লাইসেন্স প্লেট ব্লার করুন, ছবি থেকে জিপিএস ও ডিভাইসের তথ্য মুছুন",
-    "learnMore": "আরও জানুন →"
+    "learnMore": "আরও জানুন →",
+    "dataRecoveryCta": "NexData Recovery দেখুন →",
+    "pdfToolkitCta": "NexPDF Toolkit খুলুন →",
+    "imageToolkitCta": "NexImage Toolkit খুলুন →"
   },
   "dataRecovery": {
     "heroBadge": "NexData পুনরুদ্ধার",

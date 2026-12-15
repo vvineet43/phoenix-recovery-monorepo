@@ -1,8 +1,8 @@
 export const TOOLS_METADATA = {
   'compress-pdf': {
     title: 'Compress PDF Offline: Shrink File Size Free | TheNexTools',
-    description: 'Shrink heavy PDF files right in your browser. Adjust quality with a slider, see the estimated size before downloading, and keep your documents private.',
-    h1: 'Make that PDF small enough to email.',
+    description: 'Shrink heavy PDF files in your browser. Adjust quality with a slider, preview estimated file size before saving, and keep documents private.',
+    h1: 'Compress PDF files locally without uploading',
     p: 'You have a 40MB scan that needs to be under 10MB for an email attachment. Instead of uploading it to some random compression site, NexPDF handles it locally, you set the quality, see the estimated size, and download the result.',
     features: [
       'Quality slider with real-time file size estimate',
@@ -21,7 +21,7 @@ export const TOOLS_METADATA = {
   'merge-pdf': {
     title: 'Merge PDF Offline: Combine PDF Files Free | TheNexTools',
     description: 'Combine multiple PDF files into a single document. Drag to reorder pages, add images, and download, all processed in your browser.',
-    h1: 'Combine multiple PDFs into one document.',
+    h1: 'Merge multiple PDF files into one document',
     p: 'Load up all the files, drag pages into the right order, and merge. The whole thing happens on your machine, no upload queue, no file size cap, no account required.',
     features: [
       'Combine as many PDFs as you need in one pass',
@@ -40,10 +40,10 @@ export const TOOLS_METADATA = {
   'split-pdf': {
     title: 'Split PDF Locally: Extract Pages Without Uploading | TheNexTools',
     description: 'Pull specific pages out of a PDF or split it into separate documents. Runs locally in your browser, no server involved.',
-    h1: 'Pull out the pages you need.',
+    h1: 'Split PDF files and extract pages locally',
     p: 'You have a 200-page report but only need pages 14 through 22. Or you want to split a document into three separate files by chapter. NexPDF handles both without uploading anything.',
     features: [
-      'Custom page ranges (e.g., 1-3, 7, 12-18)',
+      'Custom page ranges (e.g., 1–3, 7, 12–18)',
       'Split into equal parts automatically',
       'Download as separate PDFs or a single ZIP',
       'Handles encrypted and large documents'
@@ -59,7 +59,7 @@ export const TOOLS_METADATA = {
   'pdf-to-images': {
     title: 'PDF to JPG/PNG Locally: Convert Pages to Images | TheNexTools',
     description: 'Turn each page of a PDF into a high-quality JPEG or PNG image. Processed in your browser, no upload required.',
-    h1: 'Turn PDF pages into images.',
+    h1: 'Convert PDF pages into JPG or PNG images',
     p: 'Need to embed a page from a contract in a presentation? Or save a design mockup PDF as individual PNGs? NexPDF converts each page to a high-res image, pick JPEG for smaller files or PNG for lossless quality.',
     features: [
       'High-resolution output at your chosen DPI',
@@ -78,7 +78,7 @@ export const TOOLS_METADATA = {
   'scan-to-pdf': {
     title: 'Scan to PDF: Use Your Camera as a Document Scanner | TheNexTools',
     description: 'Capture physical documents with your camera and convert them to PDF pages instantly. Everything stays on your device.',
-    h1: 'Use your phone camera as a document scanner.',
+    h1: 'Scan physical documents to PDF with your camera',
     p: 'Point your camera at a receipt, a whiteboard, or a paper form, NexPDF captures it and converts it to a clean PDF page. No dedicated scanner hardware needed, and the images never leave your device.',
     features: [
       'Capture directly from your device camera',
@@ -97,7 +97,7 @@ export const TOOLS_METADATA = {
   'protect-pdf': {
     title: 'Protect PDF with Password Offline: Free Tool | TheNexTools',
     description: 'Add password protection and AES encryption to your PDFs. Runs entirely in your browser, the password never touches a server.',
-    h1: 'Lock your PDF with a password.',
+    h1: 'Password-protect PDF files with local AES encryption',
     p: 'Set an open password so only authorized people can view the document, and optionally set a separate owner password to restrict printing and editing. The encryption happens locally, your password is never transmitted anywhere.',
     features: [
       'AES encryption applied in your browser',
@@ -116,7 +116,7 @@ export const TOOLS_METADATA = {
   'unlock-pdf': {
     title: 'Unlock PDF Offline: Remove PDF Password Free | TheNexTools',
     description: 'Remove password protection from your PDF files. Enter the password once and download an unprotected copy, all in your browser.',
-    h1: 'Remove the password from your PDF.',
+    h1: 'Unlock password-protected PDF files locally',
     p: 'You know the password but you\'re tired of typing it every time you open the file. Or you need to share an unlocked version with someone. Enter the password once here and download a clean, unprotected copy.',
     features: [
       'Removes open passwords instantly',
@@ -135,7 +135,7 @@ export const TOOLS_METADATA = {
   'watermark-pdf': {
     title: 'Add Watermark to PDF Locally: Stamp Text on Pages | TheNexTools',
     description: 'Stamp "CONFIDENTIAL", "DRAFT", or custom text across your PDF pages. Customize opacity, size, and position, all in your browser.',
-    h1: 'Stamp your PDFs before sharing them.',
+    h1: 'Add custom watermarks to PDF pages locally',
     p: 'Mark a draft with "DRAFT" so nobody treats it as final. Stamp "CONFIDENTIAL" on an internal report. Or add your company name as a subtle watermark across every page. Adjust the text, size, opacity, and position to get exactly the look you want.',
     features: [
       'Custom text with adjustable font size and opacity',
@@ -154,7 +154,7 @@ export const TOOLS_METADATA = {
   'ocr-pdf': {
     title: 'OCR PDF Offline: Extract Text from Scans Free | TheNexTools',
     description: 'Convert scanned PDFs and images into searchable, selectable text using browser-based OCR. No upload required.',
-    h1: 'Get searchable text out of a scanned document.',
+    h1: 'Extract searchable text from scanned PDFs with local OCR',
     p: 'Someone sent you a scan of a contract and you need to copy a paragraph. Or you have a stack of old paper documents photographed as PDFs and need to search through them. NexPDF\'s OCR engine reads the text from the image and gives you a copyable, searchable result.',
     features: [
       'Powered by Tesseract.js, runs in your browser',
@@ -173,7 +173,7 @@ export const TOOLS_METADATA = {
   'redact-pdf': {
     title: 'Redact PDF Offline: Permanently Hide Text | TheNexTools',
     description: 'Draw black boxes over names, numbers, and addresses in your PDF. The redaction is permanent, the hidden text cannot be recovered.',
-    h1: 'Black out what shouldn\'t be visible.',
+    h1: 'Permanently redact sensitive text in a PDF locally',
     p: 'Draw redaction boxes over social security numbers, client names, financial figures, or anything else that needs to stay hidden. The output is flattened, the text underneath is permanently destroyed, not just covered with a shape.',
     features: [
       'Area-based redaction with permanent flattening',
@@ -192,7 +192,7 @@ export const TOOLS_METADATA = {
   'html-to-pdf': {
     title: 'HTML to PDF Locally: Convert Web Content to PDF | TheNexTools',
     description: 'Paste HTML and CSS code and convert it into a formatted PDF document locally. Live preview runs directly in your browser with zero uploads.',
-    h1: 'Turn HTML into a downloadable PDF.',
+    h1: 'Convert HTML and CSS into a downloadable PDF',
     p: 'Paste in your HTML, an invoice template, a report layout, a styled email, and NexPDF renders it as a clean PDF you can save or print. Handy for developers who need a quick PDF preview without setting up a headless browser.',
     features: [
       'Renders HTML with CSS styling',
@@ -211,7 +211,7 @@ export const TOOLS_METADATA = {
   'images-to-pdf': {
     title: 'Images to PDF Offline: Convert JPG/PNG Free | TheNexTools',
     description: 'Convert JPG, PNG, and WebP images into a single PDF document. Rearrange pages, adjust margins, and download, all in your browser.',
-    h1: 'Turn a stack of images into a single PDF.',
+    h1: 'Combine JPG, PNG, and WebP images into a single PDF',
     p: 'You photographed a multi-page document with your phone and now you need it as a single PDF. Or you have a set of design mockups that need to go out as one file. Drop them in, arrange the order, and export.',
     features: [
       'Accepts JPG, PNG, and WebP',
@@ -230,7 +230,7 @@ export const TOOLS_METADATA = {
   'rotate-pdf': {
     title: 'Rotate PDF Pages Locally: Fix Sideways Scans | TheNexTools',
     description: 'Rotate individual pages or the entire PDF by 90, 180, or 270 degrees. Saved permanently. No upload required.',
-    h1: 'Fix the pages that came through sideways.',
+    h1: 'Rotate sideways PDF pages permanently in your browser',
     p: 'Scanned documents and phone photos end up in the wrong orientation all the time. Click to rotate individual pages or the whole document, and save the corrected version. The rotation is permanent, it\'s not just a viewer setting.',
     features: [
       'Rotate individual pages or the full document',
@@ -249,7 +249,7 @@ export const TOOLS_METADATA = {
   'rearrange-pdf': {
     title: 'Rearrange PDF Pages Offline: Reorder Free | TheNexTools',
     description: 'Reorder, delete, and organize PDF pages visually with drag and drop. Everything runs locally inside your browser with zero server uploads.',
-    h1: 'Put the pages in the right order.',
+    h1: 'Rearrange and delete PDF pages locally',
     p: 'The appendix ended up before the introduction, or there are three blank pages in the middle that need to go. Drag thumbnails around to reorder, click to delete, and download the cleaned-up version.',
     features: [
       'Visual drag-and-drop page reordering',
@@ -268,7 +268,7 @@ export const TOOLS_METADATA = {
   'sign-pdf': {
     title: 'Sign PDF Offline: Add Signature Without Upload | TheNexTools',
     description: 'Draw or type your signature onto any PDF page. The output is flattened so the signature can\'t be moved or edited. No upload required.',
-    h1: 'Sign it without printing it.',
+    h1: 'Sign PDF documents locally without printing',
     p: 'Draw your signature with a mouse or touchscreen, or type it and pick a cursive font. Place it on the right line, resize it, and export a flattened PDF. The signature becomes part of the page, it can\'t be selected, moved, or edited by the recipient.',
     features: [
       'Handwritten (draw) and typed signature modes',
@@ -287,7 +287,7 @@ export const TOOLS_METADATA = {
   'add-page-numbers': {
     title: 'Add Page Numbers to PDF Offline: Free Tool | TheNexTools',
     description: 'Stamp sequential page numbers onto PDF headers or footers locally in your browser. Customize placement with zero uploads or limits.',
-    h1: 'Number your pages automatically.',
+    h1: 'Add sequential page numbers to a PDF locally',
     p: 'Reports, manuscripts, court filings, anything longer than a few pages usually needs page numbers. Pick where they go (bottom center, top right, etc.) and NexPDF stamps them across every page.',
     features: [
       'Sequential numbering across all pages',
@@ -306,7 +306,7 @@ export const TOOLS_METADATA = {
   'text-to-pdf': {
     title: 'Text to PDF Offline: Convert Plain Text Free | TheNexTools',
     description: 'Paste plain text and get a clean, formatted PDF back. Preserves line breaks and spacing. Runs in your browser.',
-    h1: 'Turn plain text into a proper PDF.',
+    h1: 'Convert plain text into a formatted PDF',
     p: 'You have meeting notes, server logs, or a code snippet that needs to go out as a PDF. Paste the text in, check the preview, and download a cleanly formatted document. Line breaks and spacing are preserved exactly.',
     features: [
       'Clean typography with consistent formatting',

@@ -121,7 +121,7 @@ export default function Footer() {
             <a 
               href="https://x.com/TheNexTool" 
               target="_blank" 
-              rel="noopener noreferrer" 
+              rel="nofollow noopener noreferrer" 
               className="footer-social-link"
               aria-label="Follow us on X (formerly Twitter)"
             >
@@ -132,7 +132,7 @@ export default function Footer() {
             <a 
               href="https://www.facebook.com/TheNexTools/" 
               target="_blank" 
-              rel="noopener noreferrer" 
+              rel="nofollow noopener noreferrer" 
               className="footer-social-link"
               aria-label="Follow us on Facebook"
             >

@@ -3,9 +3,9 @@ import { ImageConverterPageWrapper } from '../../components/image-tools/ImageCom
 import { locales } from '@/lib/i18n-config';
 
 const CONVERTER_STEPS = [
-  { title: 'Select Files', desc: 'Select or drag raw images of any format into the workspace.' },
-  { title: 'Select Format', desc: 'Choose output format (JPG, PNG, WebP) and define quality options.' },
-  { title: 'Batch Export', desc: 'Click convert and download the converted files as a clean ZIP package.' }
+  { title: 'Select files', desc: 'Select or drag raw images of any format into the workspace.' },
+  { title: 'Select format', desc: 'Choose output format (JPG, PNG, WebP) and define quality options.' },
+  { title: 'Batch export', desc: 'Click convert and download the converted files as a clean ZIP package.' }
 ];
 
 export const metadata = {
@@ -154,7 +154,7 @@ export default function ImageConverterLanding() {
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
         <div className="badge">NexConvert: Local &amp; Private</div>
-        <h1>Stop uploading images just to change the format.</h1>
+        <h1>Convert JPG, PNG, and WebP images in batches locally</h1>
         <p style={{ marginBottom: '3rem' }}>
           You have a folder of PNGs that need to be WebP for your website, or a batch of WebPs that a client needs as JPEGs. Instead of uploading one file at a time, NexConvert processes the whole folder locally in your browser with no queue and no file size cap.
         </p>
@@ -213,7 +213,7 @@ export default function ImageConverterLanding() {
       <section className="divider" style={{ background: 'var(--bg-body)' }}>
         <div className="container" style={{ maxWidth: '800px' }}>
           <div className="section-header">
-            <h2>Frequently Asked Questions</h2>
+            <h2>Frequently asked questions</h2>
             <p>Everything you need to know about NexConvert format conversion.</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -255,7 +255,7 @@ export default function ImageConverterLanding() {
 
             <section className="divider" style={{ background: 'var(--bg-2)', padding: '3rem 0' }}>
         <div className="container" style={{ textAlign: 'center' }}>
-          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More Image Tools</h2>
+          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More image tools</h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center' }}>
               <Link href="/image-compressor" className="badge" style={{ textDecoration: 'none' }}>Image Compressor</Link>
               <Link href="/image-redactor" className="badge" style={{ textDecoration: 'none' }}>Image Redactor & Blur</Link>

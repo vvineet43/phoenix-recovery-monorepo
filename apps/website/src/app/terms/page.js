@@ -45,28 +45,28 @@ export default function TermsPage() {
 
       <main className="container" style={{ paddingTop: 'calc(var(--nav-h) + 4rem)', paddingBottom: '6rem', maxWidth: '800px' }}>
         <header style={{ marginBottom: '3rem' }}>
-          <h1>Terms of Service</h1>
+          <h1>Terms of service</h1>
           <p className="text-muted">Last Updated: May 20, 2026</p>
         </header>
 
         <section className="text-content" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
           <div>
-            <h2 style={{ fontSize: '1.25rem' }}>Acceptance of Terms</h2>
+            <h2 style={{ fontSize: '1.25rem' }}>Acceptance of terms</h2>
             <p>By accessing or using TheNexTools (the &quot;Site&quot; and &quot;Software&quot;), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.</p>
           </div>
 
           <div>
-            <h2 style={{ fontSize: '1.25rem' }}>License to Use</h2>
+            <h2 style={{ fontSize: '1.25rem' }}>License to use</h2>
             <p>We grant you a non-exclusive, non-transferable license to use our web-based utilities for personal or commercial purposes. You may not attempt to decompile, reverse engineer, or otherwise extract the source code of our tools without express written permission.</p>
           </div>
 
           <div>
-            <h2 style={{ fontSize: '1.25rem' }}>Software &quot;As Is&quot;</h2>
+            <h2 style={{ fontSize: '1.25rem' }}>Software provided as is</h2>
             <p>While we strive for the highest quality and reliability, all tools provided by TheNexTools are offered &quot;as is&quot; without any warranty of any kind. We are not responsible for any data loss or hardware damage that may occur during the use of our software, particularly data recovery operations.</p>
           </div>
 
           <div>
-            <h2 style={{ fontSize: '1.25rem' }}>Paid Software &amp; Licensing</h2>
+            <h2 style={{ fontSize: '1.25rem' }}>Paid software and licensing</h2>
             <p>Certain tools, such as NexData Recovery, may require a paid license for full functionality. Licenses are typically node-locked or tied to specific hardware. Refunds are handled on a case-by-case basis as outlined in our documentation.</p>
           </div>
 

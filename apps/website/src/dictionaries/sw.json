@@ -49,7 +49,7 @@
   },
   "home": {
     "heroBadge": "Programu ya Kitaalamu ya Kompyuta",
-    "heroTitle": "Zana zinazofanya kazi mahali ambapo mtandao hauwezi kufikia.",
+    "heroTitle": "Zana zinazofanya kazi mahali ambapo mtandao hauwezi kufikia",
     "heroDesc": "Mkusanyiko mdogo, maalum wa zana zilizojengwa karibu na wazo moja: faili zako hazipaswi kuondoka kwenye mashine yako ili kufanya kazi. Uhariri wa PDF, usindikaji wa picha, kusafisha metadata, urejeshaji wa data, yote haya yanaendeshwa ndani ya nchi.",
     "heroCta": "Tazama Kinachopatikana",
     "whyTitle": "Imejengwa kwa ajili ya watu wanaoshughulikia faili nyeti",
@@ -77,11 +77,14 @@
     "imageToolkitFeature1": "Bana JPG, PNG, na WebP na hakikisho la ubora wa wakati halisi",
     "imageToolkitFeature2": "Badilisha kati ya umbizo na upakue kwa pamoja kama ZIP",
     "imageToolkitFeature3": "Futa nyuso na nambari za magari, ondoa data ya GPS na kifaa kutoka kwenye picha",
-    "learnMore": "Jifunze zaidi →"
+    "learnMore": "Jifunze zaidi →",
+    "dataRecoveryCta": "Gundua NexData Recovery →",
+    "pdfToolkitCta": "Fungua NexPDF Toolkit →",
+    "imageToolkitCta": "Fungua NexImage Toolkit →"
   },
   "dataRecovery": {
     "heroBadge": "Urejeshaji wa NexData",
-    "heroTitle": "Kile kinachoonekana kimefutwa kabisa kawaida sivyo.",
+    "heroTitle": "Kile kinachoonekana kimefutwa kabisa kawaida sivyo",
     "heroDesc": "Wakati diski inafomatiwa au partition inapotea, faili hazipotei, mfumo wa faili unasahau tu zilipo. NexData inasoma sekta ghafi moja kwa moja, inaunda upya kilichopo, na kukuruhusu kukirudisha. Tafuta bure. Hakiki kila kitu. Rejesha kinachohitajika.",
     "heroCta": "Anza Bure Sasa",
     "howTitle": "Jinsi NexData inavyopata kile ambacho zana zingine hukosa",
@@ -133,13 +136,13 @@
     "cantCard4Title": "Diski zilizosimbwa bila ufunguo",
     "cantCard4Desc": "Ikiwa diski ilisimbwa kwa BitLocker, FileVault, au usimbaji wa APFS na umepoteza nenosiri na ufunguo wa urejeshaji, data haiwezi kufunguliwa. Hakuna programu inayoweza kulazimisha usimbaji wa kisasa katika muda wowote unaofaa.",
     "cantNote": "Matukio haya hayapo kwenye sera yetu ya kurejesha fedha. Tunapendekeza kutafuta na toleo la bure kwanza ili kuthibitisha kuwa faili zako zinaweza kurejesha kweli.",
-    "ctaTitle": "Tafuta kwanza. Angalia kilichopo. Amua baadaye.",
+    "ctaTitle": "Tafuta kwanza. Angalia kilichopo. Amua baadaye",
     "ctaDesc": "Toleo la bure hufanya utafutaji kamili na kukuruhusu uhakiki kila faili inayoweza kurejeshwa, ili ujue hasa unachopata kabisa kabla ya kulipa.",
     "ctaButton": "Pakua Toleo la Bure"
   },
   "contact": {
     "heroBadge": "Wasiliana Nasi",
-    "heroTitle": "Tunasoma kila ujumbe.",
+    "heroTitle": "Tunasoma kila ujumbe",
     "heroDesc": "TheNexTools ni timu ndogo, kwa hivyo utasikia kutoka kwa mtu halisi, si roboti. Chagua anwani sahihi hapa chini na tutakujibu haraka iwezekanavyo.",
     "supportTitle": "Msaada wa Kiufundi",
     "supportDesc": "Zana haifanyi kazi kama ilivyotarajiwa? Ripoti za hitilafu, tabia isiyotarajiwa, au maswali kuhusu jinsi zana fulani inavyofanya kazi.",
@@ -161,7 +164,7 @@
   },
   "imageToolkit": {
     "heroBadge": "NexImage, Ndani ya Nchi & Faragha",
-    "heroTitle": "Zana nne za picha ambazo hazigusi seva kamwe.",
+    "heroTitle": "Zana nne za picha ambazo hazigusi seva kamwe",
     "heroDesc": "Bana, badilisha, ficha, na safisha metadata kwenye picha zako, yote haya ndani ya kichupo kimoja cha kivinjari. Hakuna kinachopakuliwa kwenye seva. Zana zinaendeshwa kwenye kifaa chako kwa kutumia Canvas API ya kivinjari chako, kwa hivyo zinafanya kazi hata baada ya kukata mtandao.",
     "heroCta": "Fungua NexImage",
     "includedTitle": "Nini kimejumuishwa",
@@ -198,12 +201,12 @@
     "whyCard2Desc": "Kubana picha kwa ajili ya uwasilishaji kwa mteja, kufuta picha ya kisheria, kuondoa metadata kwenye nyaraka nyeti, hakuna hata moja inayopaswa kupitia miundombinu ya mtu mwingine, hata kwa ufupi.",
     "whyCard3Title": "Hakuna kikomo inamaanisha hakuna msuguano",
     "whyCard3Desc": "Zana za wingu zinazuia watumiaji wa bure kwa 5-10MB kwa kila faili. NexImage haina kikomo kama hicho, kivinjari chako kinaweza kushughulikia faili za mamia ya megabytes bila shida yoyote.",
-    "ctaTitle": "Kila kitu unachohitaji kwa kazi ya picha, bila kuondoka kwenye kivinjari.",
+    "ctaTitle": "Kila kitu unachohitaji kwa kazi ya picha, bila kuondoka kwenye kivinjari",
     "ctaSubtitle": "Inafanya kazi kwenye Chrome, Firefox, Safari, na Edge kwenye Mac, Windows, na Linux."
   },
   "pdfToolkit": {
     "heroBadge": "NexPDF, Bure & Faragha",
-    "heroTitle": "Hariri PDF bila kukabidhi faili zako kwenye seva ya mtu mwingine.",
+    "heroTitle": "Hariri PDF bila kukabidhi faili zako kwenye seva ya mtu mwingine",
     "heroDesc": "Kila wakati unapotumia zana ya PDF ya mtandaoni ya bure, hati yako inapakiwa kwa kampuni ambayo haujawahi kusikia habari zake, inasindikwa kwenye mashine zao, na (labda) inafutwa baadaye. NexPDF inaruka yote hayo. Kuunganisha, kusaini, kubana, kufuta, yote yanatokea hapa hapa kwenye kivinjari chako. Hakuna akaunti. Hakuna kusubiri. Hakuna alama iliyoachwa nyuma.",
     "includedTitle": "Nini unaweza kufanya nayo hasa",
     "includedSubtitle": "Kazi za PDF zinazojitokeza kila wiki, zinashughulikiwa ndani ya nchi, jinsi inavyopaswa kuwa.",
@@ -265,7 +268,7 @@
     "faqA3": "Ndiyo. NexPDF imejengwa kama Progressive Web App (PWA). Mara tu unapotembelea tovuti, zana zinahifadhiwa ndani ya nchi na kufanya kazi bila unganisho la mtandao linalofanya kazi.",
     "faqQ4": "Je, kuna mipaka au alama za maji kwenye faili za pato?",
     "faqA4": "Hapana. NexPDF haiongezi alama za maji, haiweki kikomo cha ukubwa wa faili, au kutekeleza kikomo cha matumizi ya kila siku. Unapata uhariri wa PDF wa kitaalamu bure kabisa.",
-    "ctaTitle": "Tayari ukiwa tayari.",
+    "ctaTitle": "Tayari ukiwa tayari",
     "ctaDesc": "Fungua mhariri, drop faili, na uanze kufanya kazi. Hakuna kujisajili, hakuna hesabu ya majaribio.",
     "ctaButton": "Rudi kwenye Zana",
     "upload": {
@@ -283,7 +286,7 @@
       "compress-pdf": {
         "title": "Bana PDF Ndani ya Nchi: Punguza Ukubwa wa Faili Bila Kupakia | TheNexTools",
         "description": "Punguza ukubwa wa faili za PDF kwenye kivinjari chako. Rekebisha ubora kwa kitelezi, angalia ukubwa unaokadiriwa kabla ya kupakua, na uweke hati zako faragha.",
-        "h1": "Fanya PDF hiyo iwe ndogo ya kutosha kutumwa kwa barua pepe.",
+        "h1": "Fanya PDF hiyo iwe ndogo ya kutosha kutumwa kwa barua pepe",
         "p": "Una skani ya 40MB inayohitaji kuwa chini ya 10MB kwa kiambatisho cha barua pepe. Badala ya kuipakia kwenye tovuti ya kubana nasibu, NexPDF inaishughulikia ndani ya nchi, unaweka ubora, unaona ukubwa unaokadiriwa, na unapakua matokeo.",
         "features": [
           "Kitelezi cha ubora na makadirio ya ukubwa wa faili wa wakati halisi",
@@ -311,7 +314,7 @@
       "merge-pdf": {
         "title": "Unganisha PDFs Ndani ya Nchi: Changanya Hati Bila Kupakia | TheNexTools",
         "description": "Changanya faili nyingi za PDF kuwa hati moja. Buruta ili kupanga upya kurasa, ongeza picha, na upakue, yote yanasindikwa kwenye kivinjari chako.",
-        "h1": "Changanya PDF nyingi kuwa hati moja.",
+        "h1": "Changanya PDF nyingi kuwa hati moja",
         "p": "Pakia faili zote, buruta kurasa kuwa katika mpangilio sahihi, na unganisha. Kitu kizima kinatokea kwenye mashine yako, hakuna foleni ya kupakia, hakuna kikomo cha ukubwa wa faili, hakuna akaunti inayohitajika.",
         "features": [
           "Changanya PDF nyingi kama unavyohitaji kwa mara moja",
@@ -339,7 +342,7 @@
       "split-pdf": {
         "title": "Gawanya PDF Ndani ya Nchi: Toa Kurasa Bila Kupakia | TheNexTools",
         "description": "Toa kurasa maalum kutoka kwa PDF au uigawe kuwa hati tofauti. Inafanya kazi kwenye kivinjari chako, hakuna seva inayohusika.",
-        "h1": "Toa kurasa unazohitaji.",
+        "h1": "Toa kurasa unazohitaji",
         "p": "Una ripoti ya kurasa 200 lakini unahitaji kurasa 14 hadi 22 pekee. Au unataka kugawanya hati kuwa faili tatu tofauti kwa sura. NexPDF inashughulikia zote mbili bila kupakia chochote.",
         "features": [
           "Safu maalum za kurasa (k.m., 1-3, 7, 12-18)",
@@ -367,7 +370,7 @@
       "pdf-to-images": {
         "title": "PDF kuwa JPG/PNG Ndani ya Nchi: Badilisha Kurasa kuwa Picha | TheNexTools",
         "description": "Badilisha kila ukurasa wa PDF kuwa picha ya hali ya juu ya JPEG au PNG. Inasindikwa kwenye kivinjari chako, hakuna kupakia kunahitajika.",
-        "h1": "Badilisha kurasa za PDF kuwa picha.",
+        "h1": "Badilisha kurasa za PDF kuwa picha",
         "p": "Je, unahitaji kuingiza ukurasa kutoka kwa mkataba kwenye wasilisho? Au kuhifadhi muundo wa hati ya PDF kama PNG binafsi? NexPDF inabadilisha kila ukurasa kuwa picha ya azimio la juu, chagua JPEG kwa faili ndogo au PNG kwa ubora usio na upotevu.",
         "features": [
           "Pato la azimio la juu kwa DPI uliyochagua",
@@ -395,7 +398,7 @@
       "scan-to-pdf": {
         "title": "Skani kuwa PDF: Tumia Kamera Yako kama Skani ya Hati | TheNexTools",
         "description": "Nasa hati za kimwili kwa kamera yako na uzibadilishe kuwa kurasa za PDF mara moja. Kila kitu kinabaki kwenye kifaa chako.",
-        "h1": "Tumia kamera ya simu yako kama skani ya hati.",
+        "h1": "Tumia kamera ya simu yako kama skani ya hati",
         "p": "Elekeza kamera yako kwenye risiti, ubao, au fomu ya karatasi, NexPDF inainasa na kuibadilisha kuwa ukurasa safi wa PDF. Hakuna vifaa maalum vya skani vinavyohitajika, na picha haziondoki kwenye kifaa chako kamwe.",
         "features": [
           "Nasa moja kwa moja kutoka kwa kamera ya kifaa chako",
@@ -423,7 +426,7 @@
       "protect-pdf": {
         "title": "Linda PDF kwa Nenosiri Ndani ya Nchi: Simba Bila Kupakia | TheNexTools",
         "description": "Ongeza ulinzi wa nenosiri na usimbaji wa AES kwenye PDF zako. Inafanya kazi kwenye kivinjari chako, nenosiri haligusi seva.",
-        "h1": "Funga PDF yako kwa nenosiri.",
+        "h1": "Funga PDF yako kwa nenosiri",
         "p": "Weka nenosiri wazi ili watu walioidhinishwa tu waweze kutazama hati, na kwa hiari weka nenosiri tofauti la mmiliki ili kuzuia uchapishaji na uhariri. Usimbaji unafanyika ndani ya nchi, nenosiri lako halitumwi popote.",
         "features": [
           "Usimbaji wa AES unatumika kwenye kivinjari chako",
@@ -451,7 +454,7 @@
       "unlock-pdf": {
         "title": "Ondoa Nenosiri la PDF Ndani ya Nchi: Fungua Bila Kupakia | TheNexTools",
         "description": "Ondoa ulinzi wa nenosiri kutoka kwa faili zako za PDF. Ingiza nenosiri mara moja na upakue nakala isiyolindwa, yote kwenye kivinjari chako.",
-        "h1": "Ondoa nenosiri kwenye PDF yako.",
+        "h1": "Ondoa nenosiri kwenye PDF yako",
         "p": "Unajua nenosiri lakini umechoka kuliandika kila wakati unapofungua faili. Au unahitaji kushiriki toleo lisilolindwa na mtu. Ingiza nenosiri mara moja hapa na upakue nakala safi, isiyolindwa.",
         "features": [
           "Ondoa maneno ya siri ya kufungua hati mara moja",
@@ -479,7 +482,7 @@
       "watermark-pdf": {
         "title": "Ongeza Alama ya Maji kwenye PDF Ndani ya Nchi: Weka Stempu ya Maandishi | TheNexTools",
         "description": "Weka stempu ya \"SIRI\", \"RASIMU\", au maandishi maalum kwenye kurasa zako za PDF. Badilisha uwazi, ukubwa, na nafasi, yote kwenye kivinjari chako.",
-        "h1": "Weka stempu kwenye PDF zako kabla ya kuzishiriki.",
+        "h1": "Weka stempu kwenye PDF zako kabla ya kuzishiriki",
         "p": "Weka alama kwenye rasimu kwa \"RASIMU\" ili kusiwe na mtu anayeitendea kama ya mwisho. Weka stempu ya \"SIRI\" kwenye ripoti ya ndani. Au ongeza jina la kampuni yako kama alama ya maji ya hila kwenye kila ukurasa. Rekebisha maandishi, ukubwa, uwazi, na nafasi ili kupata hasa mwonekano unaotaka.",
         "features": [
           "Maandishi maalum yenye ukubwa wa fonti na uwazi unaoweza kubadilishwa",
@@ -507,7 +510,7 @@
       "ocr-pdf": {
         "title": "OCR PDF Ndani ya Nchi: Vuta Maandishi kutoka kwa Hati Zilizoskaniwa | TheNexTools",
         "description": "Badilisha PDF zilizoskaniwa na picha kuwa maandishi yanayoweza kutafutwa, kuchaguliwa kwa kutumia OCR ya kivinjari. Hakuna kupakia kunahitajika.",
-        "h1": "Pata maandishi yanayoweza kutafutwa kutoka kwa hati iliyoskaniwa.",
+        "h1": "Pata maandishi yanayoweza kutafutwa kutoka kwa hati iliyoskaniwa",
         "p": "Mtu alikutumia skani ya mkataba na unahitaji kunakili aya moja. Au una rundo la hati za zamani za karatasi zilizopigwa picha kama PDF na unahitaji kutafuta ndani yake. Injini ya OCR ya NexPDF inasoma maandishi kutoka kwenye picha na kukupa matokeo yanayoweza kunakiliwa.",
         "features": [
           "Inaendeshwa na Tesseract.js, inafanya kazi kwenye kivinjari chako",
@@ -535,7 +538,7 @@
       "redact-pdf": {
         "title": "Ficha PDF Ndani ya Nchi: Futa Kabisa Maandishi Nyeti | TheNexTools",
         "description": "Chora visanduku vyeusi kwenye majina, nambari, na anwani kwenye PDF yako. Kuficha ni kwa kudumu, maandishi yaliyofichwa hayawezi kurejeshwa.",
-        "h1": "Futa kile kisichopaswa kuonekana.",
+        "h1": "Futa kile kisichopaswa kuonekana",
         "p": "Chora visanduku vya kuficha kwenye nambari za hifadhi ya jamii, majina ya wateja, takwimu za kifedha, au kitu kingine chochote kinachohitaji kubaki siri. Pato limebanwa, maandishi yaliyo chini yanaharibiwa kabisa, si kufunikwa tu na sura.",
         "features": [
           "Ufutaji wa maeneo yenye upeo na kubana kwa kudumu",
@@ -563,7 +566,7 @@
       "html-to-pdf": {
         "title": "HTML kuwa PDF Ndani ya Nchi: Badilisha Maudhui ya Mtandao kuwa PDF | TheNexTools",
         "description": "Bandika nambari ya HTML na upate PDF iliyopangwa mara moja. Inasaidia muundo wa CSS. Inafanya kazi kwenye kivinjari chako.",
-        "h1": "Badilisha HTML kuwa PDF inayoweza kupakuliwa.",
+        "h1": "Badilisha HTML kuwa PDF inayoweza kupakuliwa",
         "p": "Bandika HTML yako, templeti ya risiti, muundo wa ripoti, barua pepe iliyopangwa, na NexPDF inaionyesha kama PDF safi unayoweza kuhifadhi au kuchapisha. Rahisi kwa watengenezaji wanaohitaji hakikisho la haraka la PDF bila kuanzisha kivinjari kisicho na kichwa.",
         "features": [
           "Inaonyesha HTML yenye muundo wa CSS",
@@ -591,7 +594,7 @@
       "images-to-pdf": {
         "title": "Picha kuwa PDF Ndani ya Nchi: Kusanya Picha kuwa Hati | TheNexTools",
         "description": "Badilisha picha za JPG, PNG, na WebP kuwa hati moja ya PDF. Panga upya kurasa, rekebisha pembezoni, na upakue, yote kwenye kivinjari chako.",
-        "h1": "Badilisha stack ya picha kuwa PDF moja.",
+        "h1": "Badilisha stack ya picha kuwa PDF moja",
         "p": "Ulipiga picha hati ya kurasa nyingi na simu yako na sasa unaihitaji kama PDF moja. Au una seti ya mifano ya muundo inayohitaji kwenda kama faili moja. Zidondoshe, panga mpangilio, na utume.",
         "features": [
           "Inakubali JPG, PNG, na WebP",
@@ -619,7 +622,7 @@
       "rotate-pdf": {
         "title": "Geuza Kurasa za PDF Ndani ya Nchi: Rekebisha Skani za Mlalo | TheNexTools",
         "description": "Geuza kurasa binafsi au PDF nzima kwa digrii 90, 180, au 270. Imehifadhiwa kwa kudumu. Hakuna kupakia kunahitajika.",
-        "h1": "Rekebisha kurasa zilizokuja upande wa mlalo.",
+        "h1": "Rekebisha kurasa zilizokuja upande wa mlalo",
         "p": "Hati zilizoskaniwa na picha za simu huishia katika mwelekeo usiofaa kila wakati. Bonyeza ili kugeuza kurasa binafsi au hati nzima, na uhifadhi toleo lililorekebishwa. Kugeuza ni kwa kudumu, si mpangilio wa mtazamaji tu.",
         "features": [
           "Geuza kurasa binafsi au hati nzima",
@@ -647,7 +650,7 @@
       "rearrange-pdf": {
         "title": "Panga upya Kurasa za PDF Ndani ya Nchi: Kupanga Upya kwa Kuvuta na Kuacha | TheNexTools",
         "description": "Panga upya, ondoa, na upange kurasa kwenye PDF yako kwa kuvuta na kuacha. Inafanya kazi kwenye kivinjari chako.",
-        "h1": "Weka kurasa katika mpangilio sahihi.",
+        "h1": "Weka kurasa katika mpangilio sahihi",
         "p": "Nyongeza iliishia kabla ya utangulizi, au kuna kurasa tatu tupu katikati zinazohitaji kuondolewa. Buruta picha ndogo ili kupanga upya, bonyeza ili kufuta, na upakue toleo lililosafishwa.",
         "features": [
           "Kupanga upya kurasa kwa kuvuta na kuacha",
@@ -675,7 +678,7 @@
       "sign-pdf": {
         "title": "Saini PDF Ndani ya Nchi: Ongeza Saini Yako Bila Kuchapisha | TheNexTools",
         "description": "Chora au andika saini yako kwenye ukurasa wowote wa PDF. Pato limebanwa ili saini ishindwe kuhamishwa au kuhaririwa. Hakuna kupakia kunahitajika.",
-        "h1": "Saini bila kuichapisha.",
+        "h1": "Saini bila kuichapisha",
         "p": "Chora saini yako kwa panya au skrini ya kugusa, au andika na uchague fonti ya cursive. Iweke kwenye mstari sahihi, badilisha ukubwa wake, na utume PDF tambarare. Saini inakuwa sehemu ya ukurasa, haiwezi kuchaguliwa, kuhamishwa, au kuhaririwa na mpokeaji.",
         "features": [
           "Njia za saini za kuchora na kuandika",
@@ -703,7 +706,7 @@
       "add-page-numbers": {
         "title": "Ongeza Nambari za Kurasa kwenye PDF Ndani ya Nchi: Uwekaji Nambari Moja kwa Moja | TheNexTools",
         "description": "Ongeza nambari za kurasa za mfululizo kwenye PDF yako. Chagua nafasi na mtindo. Inafanya kazi kwenye kivinjari chako.",
-        "h1": "Weka nambari kwenye kurasa zako moja kwa moja.",
+        "h1": "Weka nambari kwenye kurasa zako moja kwa moja",
         "p": "Ripoti, hati za maandishi, majalada ya mahakama, kitu chochote kirefu kuliko kurasa chache kawaida kinahitaji nambari za kurasa. Chagua zinapoenda (chini katikati, juu kulia, n.k.) na NexPDF inaziweka kwenye kila ukurasa.",
         "features": [
           "Uwekaji nambari wa mfululizo kwenye kurasa zote",
@@ -731,7 +734,7 @@
       "text-to-pdf": {
         "title": "Maandishi kuwa PDF Ndani ya Nchi: Badilisha Maandishi Wazi kuwa Hati Iliyopangwa | TheNexTools",
         "description": "Bandika maandishi wazi na upate PDF safi iliyopangwa. Inahifadhi mapumziko ya mistari na nafasi. Inafanya kazi kwenye kivinjari chako.",
-        "h1": "Badilisha maandishi wazi kuwa PDF sahihi.",
+        "h1": "Badilisha maandishi wazi kuwa PDF sahihi",
         "p": "Una muhtasari wa mkutano, kumbukumbu za seva, au nambari ya siri inayohitaji kwenda kama PDF. Bandika maandishi, angalia hakikisho, na upakue hati iliyopangwa vizuri. Mapumziko ya mistari na nafasi vinahifadhiwa hasa.",
         "features": [
           "Mwandiko safi wenye muundo thabiti",

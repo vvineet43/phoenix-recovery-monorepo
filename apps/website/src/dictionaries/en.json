@@ -28,7 +28,7 @@
     "imageCompressTitle": "Compress",
     "imageCompressDesc": "Shrink JPG, PNG, WebP",
     "imageConvertTitle": "Convert Format",
-    "imageConvertDesc": "JPG · PNG · WebP",
+    "imageConvertDesc": "JPG, PNG, and WebP",
     "imageRedactTitle": "Redact & Blur",
     "imageRedactDesc": "Hide sensitive areas",
     "exifStripperTitle": "EXIF Stripper",
@@ -49,7 +49,7 @@
   },
   "home": {
     "heroBadge": "Professional Desktop Software",
-    "heroTitle": "Tools that work where the internet can't reach them.",
+    "heroTitle": "Free local PDF, image, and offline data recovery tools",
     "heroDesc": "A small, focused collection of utilities built around one idea: your files shouldn't have to leave your machine just to get something done. PDF editing, image work, metadata cleanup, data recovery, all of it runs locally.",
     "heroCta": "See What's Available",
     "whyTitle": "Built for people who handle sensitive files",
@@ -77,11 +77,14 @@
     "imageToolkitFeature1": "Compress JPG, PNG, and WebP with real-time quality preview",
     "imageToolkitFeature2": "Convert between formats and batch-download as ZIP",
     "imageToolkitFeature3": "Blur faces and plates, strip GPS and device data from photos",
-    "learnMore": "Learn more →"
+    "learnMore": "Learn more →",
+    "dataRecoveryCta": "Explore NexData Recovery →",
+    "pdfToolkitCta": "Open NexPDF Toolkit →",
+    "imageToolkitCta": "Open NexImage Toolkit →"
   },
   "dataRecovery": {
     "heroBadge": "NexData Recovery",
-    "heroTitle": "What looks permanently deleted usually isn't.",
+    "heroTitle": "Recover deleted files offline by scanning raw disk sectors",
     "heroDesc": "When a drive gets formatted or a partition vanishes, the files don't disappear, the file system just forgets where they are. NexData reads the raw sectors directly, reconstructs what's still there, and lets you pull it back. Scan for free. Preview everything. Recover what matters.",
     "heroCta": "Get Started For Free",
     "howTitle": "How NexData finds what other tools miss",
@@ -94,9 +97,9 @@
     "howCard3Desc": "BitLocker, FileVault, APFS encryption, these aren't roadblocks as long as you have the recovery key. NexData can unlock the volume and run a full sector scan underneath the encryption layer, recovering files that were deleted before the drive was encrypted.",
     "howCard4Title": "Completely offline",
     "howCard4Desc": "NexData doesn't call home. Ever. The scan results, file previews, and recovered files stay entirely on your machine. Nothing is transmitted, logged, or reported. If you're recovering sensitive documents, legal files, medical records, personal photos, this is the baseline you should expect.",
-    "pricingTitle": "Download & Pricing",
+    "pricingTitle": "Download and pricing",
     "pricingSubtitle": "Scan any drive and preview every recoverable file for free. Upgrade only when you need to actually pull files off the disk.",
-    "freeTitle": "Free Version",
+    "freeTitle": "Free version",
     "freePrice": "$0",
     "freeDuration": "/ forever",
     "freeFeature1": "Unlimited raw sector scanning",
@@ -133,21 +136,21 @@
     "cantCard4Title": "Encrypted volumes without the key",
     "cantCard4Desc": "If a drive was encrypted with BitLocker, FileVault, or APFS encryption and you've lost the password and recovery key, the data can't be decrypted. No software can brute-force modern encryption in any reasonable timeframe.",
     "cantNote": "These scenarios fall outside our refund policy. We recommend scanning with the free version first to confirm your files are actually recoverable.",
-    "ctaTitle": "Scan first. See what's there. Decide later.",
+    "ctaTitle": "Scan your drive and preview recoverable files for free",
     "ctaDesc": "The free version does a full scan and lets you preview every recoverable file, so you know exactly what you're getting before you pay.",
     "ctaButton": "Download Free Version"
   },
   "contact": {
     "heroBadge": "Get in Touch",
-    "heroTitle": "We read every message.",
+    "heroTitle": "Contact TheNexTools support and licensing",
     "heroDesc": "TheNexTools is a small team, so you will hear back from a real person. Pick the right email below and we will reply as quickly as we can.",
-    "supportTitle": "Technical Support",
+    "supportTitle": "Technical support",
     "supportDesc": "Tool not working as expected? Bug reports, unexpected behavior, or questions about how a specific tool works.",
-    "billingTitle": "Billing & Refunds",
+    "billingTitle": "Billing and refunds",
     "billingDesc": "Questions about your NexData Pro license, refund requests, or order issues. Have your order number ready if possible.",
-    "generalTitle": "General Enquiries",
+    "generalTitle": "General enquiries",
     "generalDesc": "Feedback, feature requests, partnership ideas, or anything else that doesn't fit the other categories.",
-    "securityTitle": "Security & Privacy",
+    "securityTitle": "Security and privacy",
     "securityDesc": "Found a security vulnerability or have a concern about privacy? Please reach out directly, we take these seriously.",
     "directAddresses": "Direct addresses",
     "directSupportLabel": "Support",
@@ -161,7 +164,7 @@
   },
   "imageToolkit": {
     "heroBadge": "NexImage, Local & Private",
-    "heroTitle": "Four image tools that never touch a server.",
+    "heroTitle": "4 local browser image tools that never touch a server",
     "heroDesc": "Compress, convert, redact, and clean metadata from your images, all inside a single browser tab. Nothing gets uploaded. The tools run on your hardware using the browser's native Canvas API, so they work even after you disconnect from the internet.",
     "heroCta": "Open NexImage",
     "includedTitle": "What's included",
@@ -172,13 +175,13 @@
     "compressorFeature2": "Side-by-side comparison before download",
     "compressorFeature3": "Running total of space saved across all files",
     "compressorCta": "Open Compressor →",
-    "converterTitle": "Format Converter",
+    "converterTitle": "Format converter",
     "converterDesc": "Convert between JPG, PNG, and WebP, any direction. Drop a mixed folder and convert everything to one target format. Transparency is preserved when converting to PNG. Quality is adjustable for JPG and WebP.",
     "converterFeature1": "All format combinations supported",
     "converterFeature2": "Alpha channel preserved for PNG output",
     "converterFeature3": "No file size caps or daily limits",
     "converterCta": "Open Converter →",
-    "redactorTitle": "Privacy Redactor",
+    "redactorTitle": "Privacy redactor",
     "redactorDesc": "Draw blur zones over faces, plates, addresses, financial data, anything sensitive. Adjust the blur intensity per zone. The output is a flattened image where the blur is permanent and irreversible.",
     "redactorFeature1": "Variable blur strength per region",
     "redactorFeature2": "Multiple zones per image",
@@ -198,12 +201,12 @@
     "whyCard2Desc": "Compressing photos for a client deliverable, redacting a legal screenshot, stripping metadata from sensitive documentation, none of that should pass through someone else's infrastructure, even briefly.",
     "whyCard3Title": "No limits means no friction",
     "whyCard3Desc": "Cloud tools restrict free users to 5–10MB per file. NexImage has no such cap, your browser can typically handle files of several hundred megabytes without breaking a sweat.",
-    "ctaTitle": "Everything you need for image work, without leaving the browser.",
+    "ctaTitle": "Process and clean your images without leaving the browser",
     "ctaSubtitle": "Works in Chrome, Firefox, Safari, and Edge on Mac, Windows, and Linux."
   },
   "pdfToolkit": {
     "heroBadge": "NexPDF, Free & Private",
-    "heroTitle": "Edit PDFs without handing your files to someone else's server.",
+    "heroTitle": "Edit, merge, compress, and sign PDFs locally in your browser",
     "heroDesc": "Every time you use a free online PDF tool, your document gets uploaded to a company you've never heard of, processed on their machines, and (maybe) deleted afterward. NexPDF skips all of that. Merging, signing, compressing, redacting, it all happens right here in your browser. No account. No waiting. No trace left behind.",
     "includedTitle": "What you can actually do with it",
     "includedSubtitle": "The PDF tasks that come up every week, handled locally, the way they should be.",
@@ -215,18 +218,18 @@
     "compressDesc": "When a scan comes in at 40MB and your email caps at 25MB, the compressor lets you dial in a quality level and see the estimated output size before saving. Most high-resolution scans compress to a third of their original size without visible quality loss.",
     "offlineTitle": "Works offline",
     "offlineDesc": "After the first load, NexPDF doesn't need the internet. You can disconnect your Wi-Fi and keep working. Legal documents, financial statements, HR paperwork, whatever it is, it stays between you and the file.",
-    "utilitiesTitle": "Seventeen dedicated PDF utilities",
+    "utilitiesTitle": "17 dedicated PDF utilities",
     "utilitiesSubtitle": "Skip the complex menus. Launch the secure workspace with your chosen module pre-activated.",
-    "assemblyCategory": "Document Structure & Assembly",
+    "assemblyCategory": "Document structure and assembly",
     "assembly1Title": "Merge PDF",
     "assembly1Desc": "Combine multiple documents or pages into a single file, easily ordered.",
     "assembly2Title": "Split PDF",
     "assembly2Desc": "Extract specific page ranges or divide document into standalone files.",
-    "assembly3Title": "Rearrange Pages",
+    "assembly3Title": "Rearrange pages",
     "assembly3Desc": "Drag and drop thumbnails to reorder or delete pages visually.",
     "assembly4Title": "Rotate PDF",
     "assembly4Desc": "Permanently rotate individual pages or full documents in steps.",
-    "conversionCategory": "Optimization & Conversion",
+    "conversionCategory": "Optimization and conversion",
     "conversion1Title": "Compress PDF",
     "conversion1Desc": "Reduce file size with a real-time slider and local size preview.",
     "conversion2Title": "PDF to Images",
@@ -237,7 +240,7 @@
     "conversion4Desc": "Convert raw HTML markup templates into formatted documents locally.",
     "conversion5Title": "Text to PDF",
     "conversion5Desc": "Format plain text files, logs, or codes into printable PDF formats.",
-    "securityCategory": "Security, Privacy & Stamping",
+    "securityCategory": "Security, privacy, and stamping",
     "security1Title": "Protect PDF",
     "security1Desc": "Lock documents with local password encryption and AES constraints.",
     "security2Title": "Unlock PDF",
@@ -246,16 +249,16 @@
     "security3Desc": "Permanently black out private text or SSNs with physical flattening.",
     "security4Title": "Watermark PDF",
     "security4Desc": "Stamp CONFIDENTIAL, draft overlays, or texts with custom opacity.",
-    "signatureCategory": "Digital Signatures & Captures",
+    "signatureCategory": "Digital signatures and captures",
     "signature1Title": "Sign PDF",
     "signature1Desc": "Draw signatures or type cursive scripts to flat-sign document fields.",
     "signature2Title": "Scan to PDF",
     "signature2Desc": "Capture document pages via device camera and enhance contrast.",
     "signature3Title": "OCR PDF",
     "signature3Desc": "Scan and extract copyable plain texts out of raster document scans.",
-    "signature4Title": "Add Page Numbers",
+    "signature4Title": "Add page numbers",
     "signature4Desc": "Stamp sequential page number pagination labels across headings/footers.",
-    "faqTitle": "Frequently Asked Questions",
+    "faqTitle": "Frequently asked questions",
     "faqSubtitle": "Everything you need to know about NexPDF offline editing.",
     "faqQ1": "How does local PDF editing work?",
     "faqA1": "It uses WebAssembly and client-side JavaScript PDF manipulation libraries to compile, edit, sign, merge, and split files inside your browser. No files are ever sent to an external server.",
@@ -265,7 +268,7 @@
     "faqA3": "Yes. NexPDF is built as a Progressive Web App (PWA). Once you visit the site, the tools are cached locally and work without an active internet connection.",
     "faqQ4": "Are there limits or watermarks on output files?",
     "faqA4": "No. NexPDF does not add watermarks, impose file size caps, or enforce daily usage limits. You get professional PDF editing completely free.",
-    "ctaTitle": "Ready when you are.",
+    "ctaTitle": "Ready to edit your PDF locally",
     "ctaDesc": "Open the editor, drop in a file, and get to work. No sign-up, no trial countdown.",
     "ctaButton": "Back to Tool",
     "upload": {
@@ -282,8 +285,8 @@
     "tools": {
       "compress-pdf": {
         "title": "Compress PDF Offline: Shrink File Size Free | TheNexTools",
-        "description": "Shrink heavy PDF files right in your browser. Adjust quality with a slider, see the estimated size before downloading, and keep your documents private.",
-        "h1": "Make that PDF small enough to email.",
+        "description": "Shrink heavy PDF files in your browser. Adjust quality with a slider, preview estimated file size before saving, and keep documents private.",
+        "h1": "Compress PDF files locally without uploading",
         "p": "You have a 40MB scan that needs to be under 10MB for an email attachment. Instead of uploading it to some random compression site, NexPDF handles it locally, you set the quality, see the estimated size, and download the result.",
         "features": [
           "Quality slider with real-time file size estimate",
@@ -294,15 +297,15 @@
         "howToTitle": "How to compress a PDF file",
         "steps": [
           {
-            "title": "Upload File",
+            "title": "Upload file",
             "desc": "Select or drop your PDF document in the workspace above."
           },
           {
-            "title": "Optimize Size",
+            "title": "Optimize size",
             "desc": "Use the quality slider to find your preferred size and resolution balance."
           },
           {
-            "title": "Save Document",
+            "title": "Save document",
             "desc": "Generate and download the optimized PDF instantly to your device."
           }
         ],
@@ -311,7 +314,7 @@
       "merge-pdf": {
         "title": "Merge PDF Offline: Combine PDF Files Free | TheNexTools",
         "description": "Combine multiple PDF files into a single document. Drag to reorder pages, add images, and download, all processed in your browser.",
-        "h1": "Combine multiple PDFs into one document.",
+        "h1": "Merge multiple PDF files into one document",
         "p": "Load up all the files, drag pages into the right order, and merge. The whole thing happens on your machine, no upload queue, no file size cap, no account required.",
         "features": [
           "Combine as many PDFs as you need in one pass",
@@ -322,11 +325,11 @@
         "howToTitle": "How to combine PDF files",
         "steps": [
           {
-            "title": "Add Documents",
+            "title": "Add documents",
             "desc": "Select or drag in the multiple PDF files you want to merge."
           },
           {
-            "title": "Arrange Layout",
+            "title": "Arrange layout",
             "desc": "Drag page thumbnails to sort them into your preferred sequence."
           },
           {
@@ -339,10 +342,10 @@
       "split-pdf": {
         "title": "Split PDF Locally: Extract Pages Without Uploading | TheNexTools",
         "description": "Pull specific pages out of a PDF or split it into separate documents. Runs locally in your browser, no server involved.",
-        "h1": "Pull out the pages you need.",
+        "h1": "Split PDF files and extract pages locally",
         "p": "You have a 200-page report but only need pages 14 through 22. Or you want to split a document into three separate files by chapter. NexPDF handles both without uploading anything.",
         "features": [
-          "Custom page ranges (e.g., 1-3, 7, 12-18)",
+          "Custom page ranges (e.g., 1–3, 7, 12–18)",
           "Split into equal parts automatically",
           "Download as separate PDFs or a single ZIP",
           "Handles encrypted and large documents"
@@ -350,15 +353,15 @@
         "howToTitle": "How to extract pages from a PDF",
         "steps": [
           {
-            "title": "Open Document",
+            "title": "Open document",
             "desc": "Upload your PDF document into the secure workspace."
           },
           {
-            "title": "Select Pages",
+            "title": "Select pages",
             "desc": "Specify the page numbers or page ranges you wish to extract."
           },
           {
-            "title": "Save Output",
+            "title": "Save output",
             "desc": "Generate and download the selected pages as a new PDF."
           }
         ],
@@ -367,7 +370,7 @@
       "pdf-to-images": {
         "title": "PDF to JPG/PNG Locally: Convert Pages to Images | TheNexTools",
         "description": "Turn each page of a PDF into a high-quality JPEG or PNG image. Processed in your browser, no upload required.",
-        "h1": "Turn PDF pages into images.",
+        "h1": "Convert PDF pages into JPG or PNG images",
         "p": "Need to embed a page from a contract in a presentation? Or save a design mockup PDF as individual PNGs? NexPDF converts each page to a high-res image, pick JPEG for smaller files or PNG for lossless quality.",
         "features": [
           "High-resolution output at your chosen DPI",
@@ -382,11 +385,11 @@
             "desc": "Select the PDF document you wish to convert."
           },
           {
-            "title": "Choose Format",
+            "title": "Choose format",
             "desc": "Select JPEG for compression or PNG for lossless image quality."
           },
           {
-            "title": "Save Images",
+            "title": "Save images",
             "desc": "Convert and download all pages individually or as a single ZIP archive."
           }
         ],
@@ -395,7 +398,7 @@
       "scan-to-pdf": {
         "title": "Scan to PDF: Use Your Camera as a Document Scanner | TheNexTools",
         "description": "Capture physical documents with your camera and convert them to PDF pages instantly. Everything stays on your device.",
-        "h1": "Use your phone camera as a document scanner.",
+        "h1": "Scan physical documents to PDF with your camera",
         "p": "Point your camera at a receipt, a whiteboard, or a paper form, NexPDF captures it and converts it to a clean PDF page. No dedicated scanner hardware needed, and the images never leave your device.",
         "features": [
           "Capture directly from your device camera",
@@ -406,11 +409,11 @@
         "howToTitle": "How to scan documents using your camera",
         "steps": [
           {
-            "title": "Capture Page",
+            "title": "Capture page",
             "desc": "Grant camera permission and take a photo of your physical document."
           },
           {
-            "title": "Crop & Enhance",
+            "title": "Crop and enhance",
             "desc": "Review the capture and let our scanner crop and enhance text readability."
           },
           {
@@ -423,7 +426,7 @@
       "protect-pdf": {
         "title": "Protect PDF with Password Offline: Free Tool | TheNexTools",
         "description": "Add password protection and AES encryption to your PDFs. Runs entirely in your browser, the password never touches a server.",
-        "h1": "Lock your PDF with a password.",
+        "h1": "Password-protect PDF files with local AES encryption",
         "p": "Set an open password so only authorized people can view the document, and optionally set a separate owner password to restrict printing and editing. The encryption happens locally, your password is never transmitted anywhere.",
         "features": [
           "AES encryption applied in your browser",
@@ -438,11 +441,11 @@
             "desc": "Select the PDF file you wish to encrypt and protect."
           },
           {
-            "title": "Define Key",
+            "title": "Define password",
             "desc": "Enter a strong password and customize printing or copying permissions."
           },
           {
-            "title": "Secure File",
+            "title": "Secure file",
             "desc": "Apply local encryption and download your secured PDF."
           }
         ],
@@ -451,7 +454,7 @@
       "unlock-pdf": {
         "title": "Unlock PDF Offline: Remove PDF Password Free | TheNexTools",
         "description": "Remove password protection from your PDF files. Enter the password once and download an unprotected copy, all in your browser.",
-        "h1": "Remove the password from your PDF.",
+        "h1": "Unlock password-protected PDF files locally",
         "p": "You know the password but you're tired of typing it every time you open the file. Or you need to share an unlocked version with someone. Enter the password once here and download a clean, unprotected copy.",
         "features": [
           "Removes open passwords instantly",
@@ -462,15 +465,15 @@
         "howToTitle": "How to unlock a password-protected PDF",
         "steps": [
           {
-            "title": "Select File",
+            "title": "Select file",
             "desc": "Upload your password-protected PDF document."
           },
           {
-            "title": "Enter Password",
+            "title": "Enter password",
             "desc": "Provide the correct document password to authorize decryption."
           },
           {
-            "title": "Remove Lock",
+            "title": "Remove lock",
             "desc": "Click \"Unlock\" to save a clean, unprotected copy of the file."
           }
         ],
@@ -479,7 +482,7 @@
       "watermark-pdf": {
         "title": "Add Watermark to PDF Locally: Stamp Text on Pages | TheNexTools",
         "description": "Stamp \"CONFIDENTIAL\", \"DRAFT\", or custom text across your PDF pages. Customize opacity, size, and position, all in your browser.",
-        "h1": "Stamp your PDFs before sharing them.",
+        "h1": "Add custom watermarks to PDF pages locally",
         "p": "Mark a draft with \"DRAFT\" so nobody treats it as final. Stamp \"CONFIDENTIAL\" on an internal report. Or add your company name as a subtle watermark across every page. Adjust the text, size, opacity, and position to get exactly the look you want.",
         "features": [
           "Custom text with adjustable font size and opacity",
@@ -494,11 +497,11 @@
             "desc": "Upload the PDF document you wish to stamp."
           },
           {
-            "title": "Design Stamp",
+            "title": "Design stamp",
             "desc": "Type your watermark text, adjust opacity, sizing, and position."
           },
           {
-            "title": "Stamp File",
+            "title": "Stamp file",
             "desc": "Render the stamp across your pages and download the file."
           }
         ],
@@ -507,7 +510,7 @@
       "ocr-pdf": {
         "title": "OCR PDF Offline: Extract Text from Scans Free | TheNexTools",
         "description": "Convert scanned PDFs and images into searchable, selectable text using browser-based OCR. No upload required.",
-        "h1": "Get searchable text out of a scanned document.",
+        "h1": "Extract searchable text from scanned PDFs with local OCR",
         "p": "Someone sent you a scan of a contract and you need to copy a paragraph. Or you have a stack of old paper documents photographed as PDFs and need to search through them. NexPDF's OCR engine reads the text from the image and gives you a copyable, searchable result.",
         "features": [
           "Powered by Tesseract.js, runs in your browser",
@@ -518,15 +521,15 @@
         "howToTitle": "How to extract text from a scanned PDF",
         "steps": [
           {
-            "title": "Upload Scan",
+            "title": "Upload scan",
             "desc": "Select your scanned PDF or image document."
           },
           {
-            "title": "Set Language",
+            "title": "Set language",
             "desc": "Choose the document language to optimize OCR accuracy."
           },
           {
-            "title": "Copy Text",
+            "title": "Copy text",
             "desc": "Extract text and copy the results or save them as a plain text file."
           }
         ],
@@ -535,7 +538,7 @@
       "redact-pdf": {
         "title": "Redact PDF Offline: Permanently Hide Text | TheNexTools",
         "description": "Draw black boxes over names, numbers, and addresses in your PDF. The redaction is permanent, the hidden text cannot be recovered.",
-        "h1": "Black out what shouldn't be visible.",
+        "h1": "Permanently redact sensitive text in a PDF locally",
         "p": "Draw redaction boxes over social security numbers, client names, financial figures, or anything else that needs to stay hidden. The output is flattened, the text underneath is permanently destroyed, not just covered with a shape.",
         "features": [
           "Area-based redaction with permanent flattening",
@@ -550,7 +553,7 @@
             "desc": "Select the PDF file containing sensitive details."
           },
           {
-            "title": "Draw Box",
+            "title": "Draw blackout box",
             "desc": "Draw blackout boxes over names, numbers, or private text."
           },
           {
@@ -563,7 +566,7 @@
       "html-to-pdf": {
         "title": "HTML to PDF Locally: Convert Web Content to PDF | TheNexTools",
         "description": "Paste HTML and CSS code and convert it into a formatted PDF document locally. Live preview runs directly in your browser with zero uploads.",
-        "h1": "Turn HTML into a downloadable PDF.",
+        "h1": "Convert HTML and CSS into a downloadable PDF",
         "p": "Paste in your HTML, an invoice template, a report layout, a styled email, and NexPDF renders it as a clean PDF you can save or print. Handy for developers who need a quick PDF preview without setting up a headless browser.",
         "features": [
           "Renders HTML with CSS styling",
@@ -574,11 +577,11 @@
         "howToTitle": "How to convert HTML to PDF",
         "steps": [
           {
-            "title": "Paste Markup",
+            "title": "Paste HTML markup",
             "desc": "Enter your raw HTML and CSS layout code into the workspace."
           },
           {
-            "title": "Verify Preview",
+            "title": "Verify preview",
             "desc": "Review the interactive rendering window to check formatting."
           },
           {
@@ -591,7 +594,7 @@
       "images-to-pdf": {
         "title": "Images to PDF Offline: Convert JPG/PNG Free | TheNexTools",
         "description": "Convert JPG, PNG, and WebP images into a single PDF document. Rearrange pages, adjust margins, and download, all in your browser.",
-        "h1": "Turn a stack of images into a single PDF.",
+        "h1": "Combine JPG, PNG, and WebP images into a single PDF",
         "p": "You photographed a multi-page document with your phone and now you need it as a single PDF. Or you have a set of design mockups that need to go out as one file. Drop them in, arrange the order, and export.",
         "features": [
           "Accepts JPG, PNG, and WebP",
@@ -602,11 +605,11 @@
         "howToTitle": "How to compile images into a PDF",
         "steps": [
           {
-            "title": "Add Photos",
+            "title": "Add photos",
             "desc": "Select the images (JPG, PNG, or WebP) you want to compile."
           },
           {
-            "title": "Sort Layout",
+            "title": "Sort layout",
             "desc": "Drag thumbnails to arrange their page order."
           },
           {
@@ -619,7 +622,7 @@
       "rotate-pdf": {
         "title": "Rotate PDF Pages Locally: Fix Sideways Scans | TheNexTools",
         "description": "Rotate individual pages or the entire PDF by 90, 180, or 270 degrees. Saved permanently. No upload required.",
-        "h1": "Fix the pages that came through sideways.",
+        "h1": "Rotate sideways PDF pages permanently in your browser",
         "p": "Scanned documents and phone photos end up in the wrong orientation all the time. Click to rotate individual pages or the whole document, and save the corrected version. The rotation is permanent, it's not just a viewer setting.",
         "features": [
           "Rotate individual pages or the full document",
@@ -634,11 +637,11 @@
             "desc": "Upload the PDF containing sideways or upside-down pages."
           },
           {
-            "title": "Align Layout",
+            "title": "Align layout",
             "desc": "Click rotate controls on individual page thumbnails to align them."
           },
           {
-            "title": "Save Rotation",
+            "title": "Save rotation",
             "desc": "Download the corrected document with orientation baked in."
           }
         ],
@@ -647,7 +650,7 @@
       "rearrange-pdf": {
         "title": "Rearrange PDF Pages Offline: Reorder Free | TheNexTools",
         "description": "Reorder, delete, and organize PDF pages visually with drag and drop. Everything runs locally inside your browser with zero server uploads.",
-        "h1": "Put the pages in the right order.",
+        "h1": "Rearrange and delete PDF pages locally",
         "p": "The appendix ended up before the introduction, or there are three blank pages in the middle that need to go. Drag thumbnails around to reorder, click to delete, and download the cleaned-up version.",
         "features": [
           "Visual drag-and-drop page reordering",
@@ -662,11 +665,11 @@
             "desc": "Select the PDF file you wish to organize."
           },
           {
-            "title": "Order Pages",
+            "title": "Order pages",
             "desc": "Drag thumbnails to rearrange pages, or click delete to remove them."
           },
           {
-            "title": "Save File",
+            "title": "Save file",
             "desc": "Click \"Save\" to download the finalized document."
           }
         ],
@@ -675,7 +678,7 @@
       "sign-pdf": {
         "title": "Sign PDF Offline: Add Signature Without Upload | TheNexTools",
         "description": "Draw or type your signature onto any PDF page. The output is flattened so the signature can't be moved or edited. No upload required.",
-        "h1": "Sign it without printing it.",
+        "h1": "Sign PDF documents locally without printing",
         "p": "Draw your signature with a mouse or touchscreen, or type it and pick a cursive font. Place it on the right line, resize it, and export a flattened PDF. The signature becomes part of the page, it can't be selected, moved, or edited by the recipient.",
         "features": [
           "Handwritten (draw) and typed signature modes",
@@ -690,11 +693,11 @@
             "desc": "Upload the PDF contract or form requiring your signature."
           },
           {
-            "title": "Create Signature",
+            "title": "Create signature",
             "desc": "Draw your signature on screen or type it using cursive styles."
           },
           {
-            "title": "Place & Save",
+            "title": "Place and save",
             "desc": "Drag the signature onto the signing line and click export."
           }
         ],
@@ -703,7 +706,7 @@
       "add-page-numbers": {
         "title": "Add Page Numbers to PDF Offline: Free Tool | TheNexTools",
         "description": "Stamp sequential page numbers onto PDF headers or footers locally in your browser. Customize placement with zero uploads or limits.",
-        "h1": "Number your pages automatically.",
+        "h1": "Add sequential page numbers to a PDF locally",
         "p": "Reports, manuscripts, court filings, anything longer than a few pages usually needs page numbers. Pick where they go (bottom center, top right, etc.) and NexPDF stamps them across every page.",
         "features": [
           "Sequential numbering across all pages",
@@ -714,15 +717,15 @@
         "howToTitle": "How to add page numbers to a PDF",
         "steps": [
           {
-            "title": "Upload Document",
+            "title": "Upload document",
             "desc": "Select and upload the PDF file you wish to paginate."
           },
           {
-            "title": "Select Placement",
+            "title": "Select placement",
             "desc": "Choose the style, formatting, and layout positioning for page numbers."
           },
           {
-            "title": "Stamp Pages",
+            "title": "Stamp pages",
             "desc": "Apply numbers across the document and download."
           }
         ],
@@ -731,7 +734,7 @@
       "text-to-pdf": {
         "title": "Text to PDF Offline: Convert Plain Text Free | TheNexTools",
         "description": "Paste plain text and get a clean, formatted PDF back. Preserves line breaks and spacing. Runs in your browser.",
-        "h1": "Turn plain text into a proper PDF.",
+        "h1": "Convert plain text into a formatted PDF",
         "p": "You have meeting notes, server logs, or a code snippet that needs to go out as a PDF. Paste the text in, check the preview, and download a cleanly formatted document. Line breaks and spacing are preserved exactly.",
         "features": [
           "Clean typography with consistent formatting",
@@ -742,11 +745,11 @@
         "howToTitle": "How to convert text files to PDF",
         "steps": [
           {
-            "title": "Paste Text",
+            "title": "Paste text",
             "desc": "Type or paste your text content into the workspace editor."
           },
           {
-            "title": "Format Page",
+            "title": "Format page",
             "desc": "Configure paper margins and check typography in the preview window."
           },
           {
@@ -758,12 +761,12 @@
       }
     },
     "seoPage": {
-      "keyBenefits": "Key Benefits",
-      "localPrivate": "Local & Private",
+      "keyBenefits": "Key benefits",
+      "localPrivate": "Local and private",
       "localPrivateDesc": "This tool processes your files directly in your browser, nothing gets uploaded to a server. When you're working with {tool}, the document stays on your machine from start to finish.",
       "privateBadge": "Private",
       "secureBadge": "Secure",
-      "faqTitle": "Frequently Asked Questions",
+      "faqTitle": "Frequently asked questions",
       "faqSubtitle": "Everything you need to know about {tool}.",
       "readyTitle": "Ready to get started?",
       "readyDesc": "Drop your file in the workspace at the top of the page. No registration required.",

@@ -49,7 +49,7 @@
   },
   "home": {
     "heroBadge": "Software Desktop Professionale",
-    "heroTitle": "Strumenti che funzionano dove internet non può arrivare.",
+    "heroTitle": "Strumenti che funzionano dove internet non può arrivare",
     "heroDesc": "Una piccola selezione mirata di utility costruite attorno a un'idea: i tuoi file non dovrebbero lasciare il tuo computer solo per fare qualcosa. Modifica PDF, elaborazione immagini, pulizia metadati, recupero dati: tutto viene eseguito localmente.",
     "heroCta": "Vedi Cosa è Disponibile",
     "whyTitle": "Costruito per chi gestisce file sensibili",
@@ -77,11 +77,14 @@
     "imageToolkitFeature1": "Comprimi JPG, PNG e WebP con anteprima della qualità in tempo reale",
     "imageToolkitFeature2": "Converti tra formati e scarica in batch come file ZIP",
     "imageToolkitFeature3": "Sfoca volti e targhe, rimuovi dati GPS e del dispositivo dalle foto",
-    "learnMore": "Scopri di più →"
+    "learnMore": "Scopri di più →",
+    "dataRecoveryCta": "Esplora NexData Recovery →",
+    "pdfToolkitCta": "Apri NexPDF Toolkit →",
+    "imageToolkitCta": "Apri NexImage Toolkit →"
   },
   "dataRecovery": {
     "heroBadge": "NexData Recovery",
-    "heroTitle": "Ciò che sembra eliminato permanentemente, di solito non lo è.",
+    "heroTitle": "Ciò che sembra eliminato permanentemente, di solito non lo è",
     "heroDesc": "Quando un'unità viene formattata o una partizione scompare, i file non spariscono: il file system si dimentica solo dove si trovano. NexData legge direttamente i settori grezzi, ricostruisce ciò che è ancora presente e ti consente di recuperarlo. Scansiona gratuitamente. Visualizza l'anteprima di tutto. Recupera ciò che conta.",
     "heroCta": "Inizia Gratuitamente",
     "howTitle": "Come NexData trova ciò che altri strumenti non vedono",
@@ -133,13 +136,13 @@
     "cantCard4Title": "Volumi crittografati senza chiave",
     "cantCard4Desc": "Se un'unità è stata crittografata con BitLocker, FileVault o APFS e hai perso la password e la chiave di recupero, i dati non possono essere decrittografati. Nessun software può forzare la crittografia moderna.",
     "cantNote": "Questi scenari non rientrano nella nostra politica di rimborso. Consigliamo di scansionare prima con la versione gratuita per confermare che i file siano effettivamente recuperabili.",
-    "ctaTitle": "Scansiona prima. Vedi cosa c'è. Decidi dopo.",
+    "ctaTitle": "Scansiona prima. Vedi cosa c'è. Decidi dopo",
     "ctaDesc": "La versione gratuita esegue una scansione completa e ti consente di visualizzare l'anteprima di ogni file recuperabile, in modo da sapere esattamente cosa stai ottenendo prima di pagare.",
     "ctaButton": "Scarica la Versione Gratuita"
   },
   "contact": {
     "heroBadge": "Entra in Contatto",
-    "heroTitle": "Leggiamo ogni messaggio.",
+    "heroTitle": "Leggiamo ogni messaggio",
     "heroDesc": "TheNexTools è un piccolo team, quindi riceverai risposta da una persona reale, non da un bot. Scegli l'indirizzo corretto qui sotto e ti risponderemo il più rapidamente possibile.",
     "supportTitle": "Supporto Tecnico",
     "supportDesc": "Lo strumento non funziona come previsto? Segnalazioni di bug, comportamenti imprevisti o domande sul funzionamento di uno strumento specifico.",
@@ -161,7 +164,7 @@
   },
   "imageToolkit": {
     "heroBadge": "NexImage, Locale e Privato",
-    "heroTitle": "Quattro strumenti per immagini che non toccano mai un server.",
+    "heroTitle": "Quattro strumenti per immagini che non toccano mai un server",
     "heroDesc": "Comprimi, converti, redigi e rimuovi metadati dalle tue immagini, tutto all'interno di una singola scheda del browser. Niente viene caricato. Gli strumenti vengono eseguiti sul tuo hardware utilizzando l'API Canvas nativa del browser, quindi funzionano anche dopo esserti disconnesso da internet.",
     "heroCta": "Apri NexImage",
     "includedTitle": "Cosa è incluso",
@@ -198,12 +201,12 @@
     "whyCard2Desc": "Comprimere le foto per un cliente, redigere uno screenshot legale, rimuovere i metadati da una documentazione sensibile: niente di tutto questo dovrebbe passare attraverso l'infrastruttura di qualcun altro, anche brevemente.",
     "whyCard3Title": "Nessun limite significa nessun attrito",
     "whyCard3Desc": "Gli strumenti cloud limitano gli utenti gratuiti a 5–10MB per file. NexImage non ha tale limite: il tuo browser può solitamente gestire file di diverse centinaia di megabyte senza problemi.",
-    "ctaTitle": "Tutto ciò di cui hai bisogno per lavorare con le immagini, senza lasciare il browser.",
+    "ctaTitle": "Tutto ciò di cui hai bisogno per lavorare con le immagini, senza lasciare il browser",
     "ctaSubtitle": "Funziona in Chrome, Firefox, Safari ed Edge su Mac, Windows e Linux."
   },
   "pdfToolkit": {
     "heroBadge": "NexPDF, Libero e Privato",
-    "heroTitle": "Modifica i PDF senza cedere i tuoi file al server di qualcun altro.",
+    "heroTitle": "Modifica i PDF senza cedere i tuoi file al server di qualcun altro",
     "heroDesc": "Ogni volta che usi uno strumento PDF online gratuito, il tuo documento viene caricato su una società di cui non hai mai sentito parlare, elaborato sulle loro macchine e (forse) eliminato in seguito. NexPDF salta tutto questo. Unione, firma, compressione, redazione: tutto avviene proprio qui nel tuo browser. Nessun account. Nessuna attesa. Nessuna traccia lasciata.",
     "includedTitle": "Cosa puoi effettivamente fare con esso",
     "includedSubtitle": "Le attività sui PDF che si presentano ogni settimana, gestite localmente, come dovrebbe essere.",
@@ -265,7 +268,7 @@
     "faqA3": "Sì. NexPDF è costruito come una Progressive Web App (PWA). Una volta visitato il sito, gli strumenti vengono memorizzati nella cache locale e funzionano senza una connessione internet attiva.",
     "faqQ4": "Ci sono limiti o filigrane sui file di output?",
     "faqA4": "No. NexPDF non aggiunge filigrane, non impone limiti di dimensione del file e non applica limiti di utilizzo giornalieri. Ottieni una modifica PDF professionale completamente gratuita.",
-    "ctaTitle": "Pronto quando lo sei tu.",
+    "ctaTitle": "Pronto quando lo sei tu",
     "ctaDesc": "Apri l'editor, rilascia un file e inizia a lavorare. Nessuna registrazione, nessun conto alla rovescia di prova.",
     "ctaButton": "Torna allo Strumento",
     "upload": {
@@ -283,7 +286,7 @@
       "compress-pdf": {
         "title": "Comprimi PDF Localmente: Riduci Dimensioni File Senza Caricare | TheNexTools",
         "description": "Riduci le dimensioni dei file PDF direttamente nel tuo browser. Regola la qualità con un cursore, vedi le dimensioni stimate prima del download e mantieni privati i tuoi documenti.",
-        "h1": "Rendi il PDF abbastanza piccolo da poter essere inviato via email.",
+        "h1": "Rendi il PDF abbastanza piccolo da poter essere inviato via email",
         "p": "Hai una scansione da 40MB che deve essere inferiore a 10MB per un allegato email. Invece di caricarla su qualche sito di compressione casuale, NexPDF la gestisce localmente: imposti la qualità, vedi la dimensione stimata e scarichi il risultato.",
         "features": [
           "Cursore di qualità con stima della dimensione del file in tempo reale",
@@ -311,7 +314,7 @@
       "merge-pdf": {
         "title": "Unisci PDF Localmente: Combina Documenti Senza Caricare | TheNexTools",
         "description": "Combina più file PDF in un unico documento. Trascina per riordinare le pagine, aggiungi immagini e scarica, tutto elaborato nel tuo browser.",
-        "h1": "Combina più PDF in un unico documento.",
+        "h1": "Combina più PDF in un unico documento",
         "p": "Carica tutti i file, trascina le pagine nell'ordine corretto e unisci. L'intero processo avviene sulla tua macchina: nessuna coda di caricamento, nessun limite di dimensione del file, nessun account richiesto.",
         "features": [
           "Combina tutti i PDF di cui hai bisogno in un unico passaggio",
@@ -339,7 +342,7 @@
       "split-pdf": {
         "title": "Dividi PDF Localmente: Estrai Pagine Senza Caricare | TheNexTools",
         "description": "Estrai pagine specifiche da un PDF o dividilo in documenti separati. Funziona localmente nel tuo browser, nessun server coinvolto.",
-        "h1": "Estrai le pagine di cui hai bisogno.",
+        "h1": "Estrai le pagine di cui hai bisogno",
         "p": "Hai un report di 200 pagine ma ti servono solo le pagine da 14 a 22. Oppure vuoi dividere un documento in tre file separati per capitolo. NexPDF gestisce entrambi i casi senza caricare nulla.",
         "features": [
           "Intervalli di pagine personalizzati (es. 1-3, 7, 12-18)",
@@ -367,7 +370,7 @@
       "pdf-to-images": {
         "title": "Da PDF a JPG/PNG Localmente: Converti Pagine in Immagini | TheNexTools",
         "description": "Trasforma ogni pagina di un PDF in un'immagine JPEG o PNG di alta qualità. Elaborato nel tuo browser, nessun caricamento richiesto.",
-        "h1": "Trasforma le pagine PDF in immagini.",
+        "h1": "Trasforma le pagine PDF in immagini",
         "p": "Hai bisogno di inserire una pagina di un contratto in una presentazione? O salvare un PDF di mockup di design come singole immagini PNG? NexPDF converte ogni pagina in un'immagine ad alta risoluzione: scegli JPEG per file più piccoli o PNG per una qualità senza perdite.",
         "features": [
           "Output ad alta risoluzione al DPI scelto",
@@ -395,7 +398,7 @@
       "scan-to-pdf": {
         "title": "Scansiona in PDF: Usa la tua Fotocamera come Scanner di Documenti | TheNexTools",
         "description": "Acquisisci documenti fisici con la tua fotocamera e convertili istantaneamente in pagine PDF. Tutto rimane sul tuo dispositivo.",
-        "h1": "Usa la fotocamera del telefono come scanner di documenti.",
+        "h1": "Usa la fotocamera del telefono come scanner di documenti",
         "p": "Inquadra con la fotocamera una ricevuta, una lavagna o un modulo cartaceo: NexPDF lo acquisisce e lo converte in una pagina PDF pulita. Nessun hardware scanner dedicato necessario, e le immagini non lasciano mai il tuo dispositivo.",
         "features": [
           "Acquisisci direttamente dalla fotocamera del tuo dispositivo",
@@ -423,7 +426,7 @@
       "protect-pdf": {
         "title": "Proteggi PDF con Password Localmente: Crittografa Senza Caricare | TheNexTools",
         "description": "Aggiungi la protezione tramite password e la crittografia AES ai tuoi PDF. Funziona interamente nel tuo browser, la password non tocca mai un server.",
-        "h1": "Blocca il tuo PDF con una password.",
+        "h1": "Blocca il tuo PDF con una password",
         "p": "Imposta una password di apertura in modo che solo le persone autorizzate possano visualizzare il documento, e opzionalmente imposta una password proprietario separata per limitare la stampa e la modifica. La crittografia avviene localmente: la tua password non viene mai trasmessa da nessuna parte.",
         "features": [
           "Crittografia AES applicata nel tuo browser",
@@ -451,7 +454,7 @@
       "unlock-pdf": {
         "title": "Rimuovi Password PDF Localmente: Sblocca Senza Caricare | TheNexTools",
         "description": "Rimuovi la protezione tramite password dai tuoi file PDF. Inserisci la password una volta e scarica una copia non protetta, tutto nel tuo browser.",
-        "h1": "Rimuovi la password dal tuo PDF.",
+        "h1": "Rimuovi la password dal tuo PDF",
         "p": "Conosci la password ma sei stanco di digitarla ogni volta che apri il file. O devi condividere una versione sbloccata con qualcuno. Inserisci la password una volta qui e scarica una copia pulita e non protetta.",
         "features": [
           "Rimuove istantaneamente le password di apertura",
@@ -479,7 +482,7 @@
       "watermark-pdf": {
         "title": "Aggiungi Filigrana al PDF Localmente: Timbri Testo sulle Pagine | TheNexTools",
         "description": "Applica timbri \"RISERVATO\", \"BOZZA\" o testo personalizzato sulle pagine del tuo PDF. Personalizza opacità, dimensione e posizione, tutto nel tuo browser.",
-        "h1": "Applica un timbro sui tuoi PDF prima di condividerli.",
+        "h1": "Applica un timbro sui tuoi PDF prima di condividerli",
         "p": "Contrassegna una bozza con \"BOZZA\" in modo che nessuno la consideri definitiva. Applica \"RISERVATO\" su un report interno. O aggiungi il nome della tua azienda come una sottile filigrana su ogni pagina. Regola testo, dimensione, opacità e posizione per ottenere esattamente l'aspetto desiderato.",
         "features": [
           "Testo personalizzato con dimensione del carattere e opacità regolabili",
@@ -507,7 +510,7 @@
       "ocr-pdf": {
         "title": "OCR PDF Localmente: Estrai Testo da Documenti Scansionati | TheNexTools",
         "description": "Converti PDF scansionati e immagini in testo ricercabile e selezionabile utilizzando l'OCR basato sul browser. Nessun caricamento richiesto.",
-        "h1": "Ottieni testo ricercabile da un documento scansionato.",
+        "h1": "Ottieni testo ricercabile da un documento scansionato",
         "p": "Qualcuno ti ha inviato una scansione di un contratto e devi copiare un paragrafo. O hai una pila di vecchi documenti cartacei fotografati come PDF e devi fare ricerche al loro interno. Il motore OCR di NexPDF legge il testo dall'immagine e ti offre un risultato copiabile e ricercabile.",
         "features": [
           "Alimentato da Tesseract.js: viene eseguito nel tuo browser",
@@ -535,7 +538,7 @@
       "redact-pdf": {
         "title": "Redigi PDF Localmente: Oscura Permanentemente il Testo Sensibile | TheNexTools",
         "description": "Disegna caselle nere su nomi, numeri e indirizzi nel tuo PDF. La redazione è permanente: il testo nascosto non può essere recuperato.",
-        "h1": "Oscura ciò che non dovrebbe essere visibile.",
+        "h1": "Oscura ciò che non dovrebbe essere visibile",
         "p": "Disegna caselle di redazione su codici fiscali, nomi dei clienti, cifre finanziarie o qualsiasi altra cosa debba rimanere nascosta. L'output è appiattito: il testo sottostante viene distrutto in modo permanente, non semplicemente coperto da una forma.",
         "features": [
           "Redazione basata su area con appiattimento permanente",
@@ -563,7 +566,7 @@
       "html-to-pdf": {
         "title": "Da HTML a PDF Localmente: Converti Contenuti Web in PDF | TheNexTools",
         "description": "Incolla il codice HTML e ottieni istantaneamente un PDF formattato. Supporta lo stile CSS. Viene eseguito nel tuo browser.",
-        "h1": "Trasforma l'HTML in un PDF scaricabile.",
+        "h1": "Trasforma l'HTML in un PDF scaricabile",
         "p": "Incolla il tuo HTML, un modello di fattura, un layout di report, un'email formattata, e NexPDF lo renderizza come un PDF pulito che puoi salvare o stampare. Comodo per gli sviluppatori che hanno bisogno di un'anteprima rapida del PDF senza configurare un browser headless.",
         "features": [
           "Renderizza HTML con stile CSS",
@@ -591,7 +594,7 @@
       "images-to-pdf": {
         "title": "Da Immagini a PDF Localmente: Combina Foto in un Documento | TheNexTools",
         "description": "Converti immagini JPG, PNG e WebP in un unico documento PDF. Riorganizza le pagine, regola i margini e scarica, tutto nel tuo browser.",
-        "h1": "Trasforma una serie di immagini in un unico PDF.",
+        "h1": "Trasforma una serie di immagini in un unico PDF",
         "p": "Hai fotografato un documento multi-pagina con il telefono e ora ti serve come un unico PDF? O hai un set di mockup di design che devono essere inviati come un unico file? Rilasciali, disponi l'ordine ed esporta.",
         "features": [
           "Accetta JPG, PNG e WebP",
@@ -619,7 +622,7 @@
       "rotate-pdf": {
         "title": "Ruota Pagine PDF Localmente: Correggi Scansioni Laterali | TheNexTools",
         "description": "Ruota singole pagine o l'intero PDF di 90, 180 o 270 gradi. Salvato in modo permanente. Nessun caricamento richiesto.",
-        "h1": "Correggi le pagine che sono venute di traverso.",
+        "h1": "Correggi le pagine che sono venute di traverso",
         "p": "I documenti scansionati e le foto del telefono finiscono sempre nel senso sbagliato. Fai clic per ruotare singole pagine o l'intero documento e salva la versione corretta. La rotazione è permanente: non è solo un'impostazione del visualizzatore.",
         "features": [
           "Ruota singole pagine o l'intero documento",
@@ -647,7 +650,7 @@
       "rearrange-pdf": {
         "title": "Riorganizza Pagine PDF Localmente: Riordinamento Drag and Drop | TheNexTools",
         "description": "Riordina, rimuovi e riorganizza le pagine nel tuo PDF con il drag-and-drop. Funziona localmente nel tuo browser.",
-        "h1": "Metti le pagine nel giusto ordine.",
+        "h1": "Metti le pagine nel giusto ordine",
         "p": "L'appendice è finita prima dell'introduzione, o ci sono tre pagine vuote nel mezzo che devono essere eliminate. Trascina le miniature per riordinare, fai clic per eliminare e scarica la versione ripulita.",
         "features": [
           "Riordinamento visivo delle pagine drag-and-drop",
@@ -675,7 +678,7 @@
       "sign-pdf": {
         "title": "Firma PDF Localmente: Aggiungi la tua Firma Senza Stampare | TheNexTools",
         "description": "Disegna o digita la tua firma su qualsiasi pagina PDF. L'output è appiattito in modo che la firma non possa essere spostata o modificata. Nessun caricamento richiesto.",
-        "h1": "Firmalo senza stamparlo.",
+        "h1": "Firmalo senza stamparlo",
         "p": "Disegna la tua firma con un mouse o un touchscreen, oppure digitala e scegli un carattere corsivo. Posizionala sulla riga corretta, ridimensionala ed esporta un PDF piatto. La firma diventa parte della pagina: non può essere selezionata, spostata o modificata dal destinatario.",
         "features": [
           "Modalità di firma scritta a mano (disegno) e digitata",
@@ -703,7 +706,7 @@
       "add-page-numbers": {
         "title": "Aggiungi Numeri di Pagina al PDF Localmente: Paginazione Automatica | TheNexTools",
         "description": "Aggiungi numeri di pagina sequenziali al tuo PDF. Scegli la posizione e lo stile. Funziona localmente nel tuo browser.",
-        "h1": "Numera le tue pagine automaticamente.",
+        "h1": "Numera le tue pagine automaticamente",
         "p": "Report, manoscritti, atti giudiziari: qualsiasi cosa più lunga di poche pagine di solito ha bisogno dei numeri di pagina. Scegli dove vanno (in basso al centro, in alto a destra, ecc.) e NexPDF li timbra su ogni pagina.",
         "features": [
           "Numerazione sequenziale su tutte le pagine",
@@ -731,7 +734,7 @@
       "text-to-pdf": {
         "title": "Da Testo a PDF Localmente: Converti Testo Normale in un Documento Formattato | TheNexTools",
         "description": "Incolla testo normale e ottieni un PDF pulito e formattato. Preserva le interruzioni di riga e la spaziatura. Viene eseguito nel tuo browser.",
-        "h1": "Trasforma il testo normale in un vero PDF.",
+        "h1": "Trasforma il testo normale in un vero PDF",
         "p": "Hai note di riunioni, registri del server o uno snippet di codice che deve essere inviato come PDF. Incolla il testo, controlla l'anteprima e scarica un documento formattato in modo pulito. Le interruzioni di riga e la spaziatura sono preservate esattamente.",
         "features": [
           "Tipografia pulita con formattazione coerente",

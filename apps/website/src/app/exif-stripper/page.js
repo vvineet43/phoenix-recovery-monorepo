@@ -3,9 +3,9 @@ import { ExifStripperPageWrapper } from '../../components/image-tools/ImageCompr
 import { locales } from '@/lib/i18n-config';
 
 const STRIPPER_STEPS = [
-  { title: 'Drop Photos', desc: 'Select or drag your photos into the EXIF analyzer area.' },
-  { title: 'Inspect Metadata', desc: 'View all embedded GPS coordinates, camera models, and timestamps.' },
-  { title: 'Strip & Download', desc: 'Click strip EXIF to generate sanitized image files without any hidden fields.' }
+  { title: 'Drop photos', desc: 'Select or drag your photos into the EXIF analyzer area.' },
+  { title: 'Inspect metadata', desc: 'View all embedded GPS coordinates, camera models, and timestamps.' },
+  { title: 'Strip and download', desc: 'Click strip EXIF to generate sanitized image files without any hidden fields.' }
 ];
 
 export const metadata = {
@@ -154,7 +154,7 @@ export default function ExifStripperLanding() {
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
         <div className="badge">NexStrip: Free &amp; Private</div>
-        <h1>Your photos know where you live. Seriously.</h1>
+        <h1>Strip EXIF metadata and GPS coordinates from photos locally</h1>
         <p style={{ marginBottom: '3rem' }}>
           Every photo from your phone embeds GPS coordinates accurate to a few meters, plus your device model, exact capture timestamp, and camera settings. NexStrip inspects all embedded metadata and strips it cleanly before you share a photo.
         </p>
@@ -213,7 +213,7 @@ export default function ExifStripperLanding() {
       <section className="divider" style={{ background: 'var(--bg-body)' }}>
         <div className="container" style={{ maxWidth: '800px' }}>
           <div className="section-header">
-            <h2>Frequently Asked Questions</h2>
+            <h2>Frequently asked questions</h2>
             <p>Everything you need to know about NexStrip metadata stripping.</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -255,7 +255,7 @@ export default function ExifStripperLanding() {
 
             <section className="divider" style={{ background: 'var(--bg-2)', padding: '3rem 0' }}>
         <div className="container" style={{ textAlign: 'center' }}>
-          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More Image Tools</h2>
+          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More image tools</h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center' }}>
               <Link href="/image-compressor" className="badge" style={{ textDecoration: 'none' }}>Image Compressor</Link>
               <Link href="/image-converter" className="badge" style={{ textDecoration: 'none' }}>Image Converter</Link>

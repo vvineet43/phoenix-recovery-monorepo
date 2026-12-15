@@ -3,9 +3,9 @@ import { ImageBlurPageWrapper } from '../../components/image-tools/ImageCompress
 import { locales } from '@/lib/i18n-config';
 
 const REDACTOR_STEPS = [
-  { title: 'Add Image', desc: 'Select or drag your image into the secure editor window.' },
-  { title: 'Censor Fields', desc: 'Draw blur areas over faces, names, plates, or private details.' },
-  { title: 'Export Flattened', desc: 'Download a clean, flattened file where original data is permanently destroyed.' }
+  { title: 'Add image', desc: 'Select or drag your image into the secure editor window.' },
+  { title: 'Censor fields', desc: 'Draw blur areas over faces, names, plates, or private details.' },
+  { title: 'Export flattened', desc: 'Download a clean, flattened file where original data is permanently destroyed.' }
 ];
 
 export const metadata = {
@@ -154,7 +154,7 @@ export default function ImageRedactorLanding() {
 
       <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
         <div className="badge">NexRedact: Private by Default</div>
-        <h1>Some things in a photo aren&apos;t meant to be shared.</h1>
+        <h1>Blur faces, license plates, and sensitive details in photos</h1>
         <p style={{ marginBottom: '3rem' }}>
           You&apos;re selling a car and need to blur the plates. You&apos;re sharing a screenshot of a receipt but the card number is visible. You took a great event photo but a stranger&apos;s kid is in frame. NexRedact lets you draw blur zones over anything sensitive, then saves a flattened image where the blur is permanent and cannot be undone.
         </p>
@@ -213,7 +213,7 @@ export default function ImageRedactorLanding() {
       <section className="divider" style={{ background: 'var(--bg-body)' }}>
         <div className="container" style={{ maxWidth: '800px' }}>
           <div className="section-header">
-            <h2>Frequently Asked Questions</h2>
+            <h2>Frequently asked questions</h2>
             <p>Everything you need to know about NexRedact privacy redaction.</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -255,7 +255,7 @@ export default function ImageRedactorLanding() {
 
             <section className="divider" style={{ background: 'var(--bg-2)', padding: '3rem 0' }}>
         <div className="container" style={{ textAlign: 'center' }}>
-          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More Image Tools</h2>
+          <h2 style={{ fontSize: '1.35rem', marginBottom: '1.25rem' }}>More image tools</h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center' }}>
               <Link href="/image-compressor" className="badge" style={{ textDecoration: 'none' }}>Image Compressor</Link>
               <Link href="/image-converter" className="badge" style={{ textDecoration: 'none' }}>Image Converter</Link>

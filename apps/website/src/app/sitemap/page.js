@@ -44,9 +44,13 @@ export const metadata = {
 };
 
 export default function SitemapPage() {
+  const UPPER_TOKENS = { pdf: 'PDF', ocr: 'OCR', html: 'HTML' };
   const pdfTools = Object.entries(TOOLS_METADATA).map(([slug, meta]) => ({
     slug,
-    title: slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
+    title: slug
+      .split('-')
+      .map((w, idx) => UPPER_TOKENS[w] || (idx === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : w))
+      .join(' '),
     desc: meta.description.split('.')[0] + '.',
   }));
 
@@ -69,12 +73,12 @@ export default function SitemapPage() {
           <div>
             <h2 style={{ fontSize: '1.35rem', fontWeight: 600, marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.6rem', borderBottom: '1px solid var(--border)', paddingBottom: '0.75rem' }}>
               <span style={{ display: 'inline-flex', color: 'var(--text-muted)' }}><Home size={20} /></span>
-              Core Pages
+              Core pages
             </h2>
             <div className="grid-2" style={{ gap: '1.25rem' }}>
               <Link href="/" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Home Page</h3>
+                  <h3>Home page</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Welcome to TheNexTools. Free web utilities and offline data recovery software.</p>
@@ -95,14 +99,14 @@ export default function SitemapPage() {
               </Link>
               <Link href="/contact" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Contact Us</h3>
+                  <h3>Contact us</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Get in touch with support, billing enquiries, or general feedback.</p>
               </Link>
               <Link href="/llm-info" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>LLM &amp; AI Assistant Fact Sheet</h3>
+                  <h3>LLM and AI assistant fact sheet</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Structured product reference, pricing, capabilities, and machine-readable endpoints.</p>
@@ -155,28 +159,28 @@ export default function SitemapPage() {
               </Link>
               <Link href="/image-compressor" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Image Compressor</h3>
+                  <h3>Image compressor</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Shrink JPG, PNG, and WebP files locally with real-time compression ratio previews.</p>
               </Link>
               <Link href="/image-converter" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Image Converter</h3>
+                  <h3>Image converter</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Convert images locally between formats including JPEG, PNG, WebP, and AVIF.</p>
               </Link>
               <Link href="/image-redactor" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Image Redactor &amp; Blur</h3>
+                  <h3>Image redactor and blur</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Permanently blur faces, license plates, or confidential text in images before sharing.</p>
               </Link>
               <Link href="/exif-stripper" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>EXIF Stripper</h3>
+                  <h3>EXIF stripper</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Remove private EXIF metadata (GPS coordinates, camera model, lens) from photographs.</p>
@@ -188,33 +192,33 @@ export default function SitemapPage() {
           <div>
             <h2 style={{ fontSize: '1.35rem', fontWeight: 600, marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.6rem', borderBottom: '1px solid var(--border)', paddingBottom: '0.75rem' }}>
               <span style={{ display: 'inline-flex', color: 'var(--text-muted)' }}><ShieldCheck size={20} /></span>
-              Policies &amp; Legal
+              Policies and legal
             </h2>
             <div className="grid-2" style={{ gap: '1.25rem' }}>
               <Link href="/privacy" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Privacy Policy</h3>
+                  <h3>Privacy policy</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Learn about our local-first data processing policy. We never upload your documents.</p>
               </Link>
               <Link href="/terms" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Terms of Service</h3>
+                  <h3>Terms of service</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Terms, conditions, license details, and liability terms for using our software.</p>
               </Link>
               <Link href="/refund-policy" className="dashboard-card">
                 <div className="dashboard-card-header">
-                  <h3>Refund Policy</h3>
+                  <h3>Refund policy</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>Information on our 10-day refund guarantee for NexData Recovery Pro licenses.</p>
               </Link>
               <Link href="/sitemap" className="dashboard-card" style={{ borderStyle: 'dashed' }}>
                 <div className="dashboard-card-header">
-                  <h3>HTML Sitemap</h3>
+                  <h3>HTML sitemap</h3>
                   <span className="dashboard-card-arrow"><ArrowRight size={16} /></span>
                 </div>
                 <p>You are currently viewing the HTML sitemap page of TheNexTools.</p>

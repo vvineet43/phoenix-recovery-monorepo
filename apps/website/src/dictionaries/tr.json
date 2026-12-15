@@ -49,7 +49,7 @@
   },
   "home": {
     "heroBadge": "Profesyonel Masaüstü Yazılımı",
-    "heroTitle": "İnternetin ulaşamadığı yerlerde çalışan araçlar.",
+    "heroTitle": "İnternetin ulaşamadığı yerlerde çalışan araçlar",
     "heroDesc": "Tek bir fikir etrafında oluşturulmuş küçük, odaklanmış bir yardımcı programlar koleksiyonu: dosyalarınızın sırf bir işi bitirmek için makinenizden ayrılması gerekmemelidir. PDF düzenleme, görüntü çalışması, meta veri temizleme, veri kurtarma; bunların tümü yerel olarak çalışır.",
     "heroCta": "Nelerin Mevcut Olduğunu Görün",
     "whyTitle": "Hassas dosyalarla ilgilenen kişiler için tasarlandı",
@@ -77,11 +77,14 @@
     "imageToolkitFeature1": "JPG, PNG ve WebP'yi gerçek zamanlı kaliteli önizlemeyle sıkıştırın",
     "imageToolkitFeature2": "Formatlar arasında dönüştürme yapın ve ZIP olarak toplu olarak indirin",
     "imageToolkitFeature3": "Yüzleri ve plakaları bulanıklaştırın, fotoğraflardan GPS ve cihaz verilerini soyun",
-    "learnMore": "Daha fazla bilgi edinin →"
+    "learnMore": "Daha fazla bilgi edinin →",
+    "dataRecoveryCta": "NexData Recovery İncele →",
+    "pdfToolkitCta": "NexPDF Toolkit Aç →",
+    "imageToolkitCta": "NexImage Toolkit Aç →"
   },
   "dataRecovery": {
     "heroBadge": "NexVeri Kurtarma",
-    "heroTitle": "Kalıcı olarak silinmiş gibi görünen şeyler genellikle değildir.",
+    "heroTitle": "Kalıcı olarak silinmiş gibi görünen şeyler genellikle değildir",
     "heroDesc": "Bir sürücü formatlandığında veya bir bölüm kaybolduğunda dosyalar kaybolmaz; dosya sistemi yalnızca nerede olduklarını unutur. NexData ham sektörleri doğrudan okur, hala orada olanı yeniden yapılandırır ve onu geri çekmenize olanak tanır. Ücretsiz tarayın. Her şeyi önizleyin. Önemli olanı kurtarın.",
     "heroCta": "Ücretsiz Başlayın",
     "howTitle": "NexData diğer araçların gözden kaçırdığı şeyleri nasıl buluyor?",
@@ -133,13 +136,13 @@
     "cantCard4Title": "Anahtarsız şifrelenmiş birimler",
     "cantCard4Desc": "Bir sürücü BitLocker, FileVault veya APFS şifrelemesi ile şifrelendiyse ve parolayı ve kurtarma anahtarını kaybettiyseniz verilerin şifresi çözülemez. Hiçbir yazılım, modern şifrelemeyi makul bir zaman diliminde kaba kuvvetle uygulayamaz.",
     "cantNote": "Bu senaryolar geri ödeme politikamızın kapsamı dışındadır. Dosyalarınızın gerçekten kurtarılabilir olduğunu doğrulamak için önce ücretsiz sürümle tarama yapmanızı öneririz.",
-    "ctaTitle": "Önce tarayın. Bakın orada ne var. Daha sonra karar verin.",
+    "ctaTitle": "Önce tarayın. Bakın orada ne var. Daha sonra karar verin",
     "ctaDesc": "Ücretsiz sürüm tam tarama yapar ve kurtarılabilir her dosyayı önizlemenize olanak tanır; böylece ödeme yapmadan önce tam olarak ne alacağınızı bilirsiniz.",
     "ctaButton": "Ücretsiz Sürümü İndir"
   },
   "contact": {
     "heroBadge": "İletişime Geçin",
-    "heroTitle": "Her mesajı okuyoruz.",
+    "heroTitle": "Her mesajı okuyoruz",
     "heroDesc": "TheNexTools küçük bir ekip olduğundan, bir bottan değil, gerçek bir kişiden yanıt alacaksınız. Aşağıdan doğru adresi seçin, size mümkün olan en kısa sürede geri dönüş yapacağız.",
     "supportTitle": "Teknik Destek",
     "supportDesc": "Araç beklendiği gibi çalışmıyor mu? Hata raporları, beklenmeyen davranışlar veya belirli bir aracın nasıl çalıştığına ilişkin sorular.",
@@ -161,7 +164,7 @@
   },
   "imageToolkit": {
     "heroBadge": "NexImage, Yerel ve Özel",
-    "heroTitle": "Hiçbir zaman bir sunucuya dokunmayan dört görüntü aracı.",
+    "heroTitle": "Hiçbir zaman bir sunucuya dokunmayan dört görüntü aracı",
     "heroDesc": "Resimlerinizdeki meta verileri sıkıştırın, dönüştürün, düzenleyin ve temizleyin; üstelik hepsi tek bir tarayıcı sekmesinde. Hiçbir şey yüklenmiyor. Araçlar, tarayıcınızın yerel Canvas API'sini kullanarak donanımınızda çalışır, böylece internet bağlantınız kesildikten sonra bile çalışırlar.",
     "heroCta": "NexImage'ı açın",
     "includedTitle": "Neler dahil?",
@@ -198,12 +201,12 @@
     "whyCard2Desc": "Müşteriye teslim edilecek bir ürün için fotoğrafları sıkıştırmak, yasal bir ekran görüntüsünü düzenlemek, hassas belgelerden meta verileri çıkarmak; bunların hiçbiri kısa süreliğine de olsa bir başkasının altyapısından geçmemelidir.",
     "whyCard3Title": "Sınır yok, sürtünme yok demektir",
     "whyCard3Desc": "Bulut araçları, ücretsiz kullanıcıları dosya başına 5-10 MB ile sınırlandırır. NexImage'ın böyle bir sınırı yoktur; tarayıcınız genellikle birkaç yüz megabaytlık dosyaları hiç zorlanmadan işleyebilir.",
-    "ctaTitle": "Tarayıcıdan çıkmadan görsel çalışması için ihtiyacınız olan her şey.",
+    "ctaTitle": "Tarayıcıdan çıkmadan görsel çalışması için ihtiyacınız olan her şey",
     "ctaSubtitle": "Mac, Windows ve Linux'ta Chrome, Firefox, Safari ve Edge'de çalışır."
   },
   "pdfToolkit": {
     "heroBadge": "NexPDF, Ücretsiz ve Özel",
-    "heroTitle": "Dosyalarınızı başka birinin sunucusuna teslim etmeden PDF'leri düzenleyin.",
+    "heroTitle": "Dosyalarınızı başka birinin sunucusuna teslim etmeden PDF'leri düzenleyin",
     "heroDesc": "Ücretsiz bir çevrimiçi PDF aracını her kullandığınızda, belgeniz adını daha önce duymadığınız bir şirkete yüklenir, onların makinelerinde işlenir ve (belki) daha sonra silinir. NexPDF bunların hepsini atlıyor. Birleştirme, imzalama, sıkıştırma, düzenleme; bunların hepsi tam burada, tarayıcınızda gerçekleşir. Hesap yok. Beklemek yok. Geride hiçbir iz kalmadı.",
     "includedTitle": "Aslında bununla ne yapabilirsin",
     "includedSubtitle": "Her hafta ortaya çıkan PDF görevleri, olması gerektiği gibi yerel olarak gerçekleştirilir.",
@@ -265,7 +268,7 @@
     "faqA3": "Evet. NexPDF, Aşamalı Web Uygulaması (PWA) olarak oluşturulmuştur. Siteyi ziyaret ettiğinizde araçlar yerel olarak önbelleğe alınır ve aktif bir internet bağlantısı olmadan çalışır.",
     "faqQ4": "Çıktı dosyalarında sınırlamalar veya filigranlar var mı?",
     "faqA4": "Hayır. NexPDF filigran eklemez, dosya boyutu sınırları uygulamaz veya günlük kullanım sınırlarını zorlamaz. Profesyonel PDF düzenlemeye tamamen ücretsiz olarak sahip oluyorsunuz.",
-    "ctaTitle": "Hazır olduğunuzda hazır olun.",
+    "ctaTitle": "Hazır olduğunuzda hazır olun",
     "ctaDesc": "Düzenleyiciyi açın, bir dosya bırakın ve çalışmaya başlayın. Kayıt yok, deneme geri sayımı yok.",
     "ctaButton": "Araca Geri Dön",
     "upload": {
@@ -283,7 +286,7 @@
       "compress-pdf": {
         "title": "PDF'yi Yerel Olarak Sıkıştırın: Yüklemeden Dosya Boyutunu Küçült | TheNexTools",
         "description": "Ağır PDF dosyalarını doğrudan tarayıcınızda küçültün. Kaliteyi bir kaydırıcıyla ayarlayın, indirmeden önce tahmini boyutu görün ve belgelerinizi gizli tutun.",
-        "h1": "Bu PDF'yi e-postayla gönderilebilecek kadar küçük yapın.",
+        "h1": "Bu PDF'yi e-postayla gönderilebilecek kadar küçük yapın",
         "p": "Bir e-posta eki için 10 MB'ın altında olması gereken 40 MB'lık bir taramanız var. NexPDF bunu rastgele bir sıkıştırma sitesine yüklemek yerine yerel olarak yönetir; kaliteyi siz belirlersiniz, tahmini boyutu görür ve sonucu indirirsiniz.",
         "features": [
           "Gerçek zamanlı dosya boyutu tahminiyle kalite kaydırıcısı",
@@ -311,7 +314,7 @@
       "merge-pdf": {
         "title": "PDF'leri Yerel Olarak Birleştirin: Belgeleri Yüklemeden Birleştirin | TheNexTools",
         "description": "Birden fazla PDF dosyasını tek bir belgede birleştirin. Sayfaları yeniden sıralamak, görsel eklemek ve indirmek için sürükleyin; bunların tümü tarayıcınızda işlenir.",
-        "h1": "Birden fazla PDF'yi tek bir belgede birleştirin.",
+        "h1": "Birden fazla PDF'yi tek bir belgede birleştirin",
         "p": "Tüm dosyaları yükleyin, sayfaları doğru sıraya sürükleyin ve birleştirin. Her şey makinenizde gerçekleşir; yükleme sırası yoktur, dosya boyutu sınırı yoktur, hesap gerekmez.",
         "features": [
           "Tek geçişte ihtiyacınız olduğu kadar PDF'yi birleştirin",
@@ -339,7 +342,7 @@
       "split-pdf": {
         "title": "PDF'yi Yerel Olarak Böl: Sayfaları Yüklemeden Çıkart | TheNexTools",
         "description": "Belirli sayfaları PDF'den çıkarın veya ayrı belgelere bölün. Tarayıcınızda yerel olarak çalışır; sunucu dahil değildir.",
-        "h1": "İhtiyacınız olan sayfaları dışarı çekin.",
+        "h1": "İhtiyacınız olan sayfaları dışarı çekin",
         "p": "200 sayfalık bir raporunuz var ancak yalnızca 14'ten 22'ye kadar olan sayfalara ihtiyacınız var. Veya bir belgeyi bölümlere göre üç ayrı dosyaya bölmek istiyorsunuz. NexPDF her ikisini de hiçbir şey yüklemeden yönetir.",
         "features": [
           "Özel sayfa aralıkları (ör. 1-3, 7, 12-18)",
@@ -367,7 +370,7 @@
       "pdf-to-images": {
         "title": "PDF'yi Yerel Olarak JPG/PNG'ye Dönüştürme: Sayfaları Görüntülere Dönüştürme | TheNexTools",
         "description": "PDF'nin her sayfasını yüksek kaliteli JPEG veya PNG görüntüsüne dönüştürün. Tarayıcınızda işlendi; yüklemeye gerek yok.",
-        "h1": "PDF sayfalarını görüntülere dönüştürün.",
+        "h1": "PDF sayfalarını görüntülere dönüştürün",
         "p": "Bir sunuma sözleşmeden bir sayfa mı yerleştirmeniz gerekiyor? Veya bir tasarım modeli PDF'sini ayrı PNG'ler olarak mı kaydedeceksiniz? NexPDF her sayfayı yüksek çözünürlüklü bir görüntüye dönüştürür; daha küçük dosyalar için JPEG'i veya kayıpsız kalite için PNG'yi seçin.",
         "features": [
           "Seçtiğiniz DPI'da yüksek çözünürlüklü çıktı",
@@ -395,7 +398,7 @@
       "scan-to-pdf": {
         "title": "PDF'ye Tara: Kameranızı Belge Tarayıcı Olarak Kullanın | TheNexTools",
         "description": "Kameranızla fiziksel belgeler yakalayın ve bunları anında PDF sayfalarına dönüştürün. Her şey cihazınızda kalır.",
-        "h1": "Telefonunuzun kamerasını belge tarayıcı olarak kullanın.",
+        "h1": "Telefonunuzun kamerasını belge tarayıcı olarak kullanın",
         "p": "Kameranızı bir makbuz, beyaz tahta veya kağıt forma doğrultun; NexPDF onu yakalar ve temiz bir PDF sayfasına dönüştürür. Özel bir tarayıcı donanımına gerek yoktur ve görüntüler cihazınızdan asla ayrılmaz.",
         "features": [
           "Doğrudan cihazınızın kamerasından çekim yapın",
@@ -423,7 +426,7 @@
       "protect-pdf": {
         "title": "PDF'yi Yerel Olarak Parolayla Koruyun: Yüklemeden Şifreleyin | TheNexTools",
         "description": "PDF'lerinize parola koruması ve AES şifrelemesi ekleyin. Tamamen tarayıcınızda çalışır; şifre hiçbir zaman sunucuya dokunmaz.",
-        "h1": "PDF'nizi bir şifreyle kilitleyin.",
+        "h1": "PDF'nizi bir şifreyle kilitleyin",
         "p": "Belgeyi yalnızca yetkili kişilerin görüntüleyebilmesi için açık bir parola belirleyin ve isteğe bağlı olarak yazdırma ve düzenlemeyi kısıtlamak için ayrı bir sahip parolası belirleyin. Şifreleme yerel olarak gerçekleşir; şifreniz hiçbir zaman hiçbir yere iletilmez.",
         "features": [
           "Tarayıcınızda uygulanan AES şifrelemesi",
@@ -451,7 +454,7 @@
       "unlock-pdf": {
         "title": "PDF Parolasını Yerel Olarak Kaldırma: Yüklemeden Kilidini Açma | TheNexTools",
         "description": "PDF dosyalarınızdan şifre korumasını kaldırın. Şifreyi bir kez girin ve korumasız bir kopyasını indirin; tamamı tarayıcınıza.",
-        "h1": "Şifreyi PDF'nizden kaldırın.",
+        "h1": "Şifreyi PDF'nizden kaldırın",
         "p": "Şifreyi biliyorsunuz ancak dosyayı her açtığınızda yazmaktan yoruldunuz. Veya kilidi açılmış bir sürümü birisiyle paylaşmanız gerekir. Şifreyi buraya bir kez girin ve temiz, korumasız bir kopya indirin.",
         "features": [
           "Açık şifreleri anında kaldırır",
@@ -479,7 +482,7 @@
       "watermark-pdf": {
         "title": "PDF'ye Yerel Olarak Filigran Ekleme: Sayfalara Metin Damgalama | TheNexTools",
         "description": "PDF sayfalarınıza \"GİZLİ\", \"TASLAK\" veya özel metin damgalayın. Opaklığı, boyutu ve konumu özelleştirin; hepsi tarayıcınızda.",
-        "h1": "PDF'lerinizi paylaşmadan önce damgalayın.",
+        "h1": "PDF'lerinizi paylaşmadan önce damgalayın",
         "p": "Bir taslağı \"TASLAK\" olarak işaretleyin, böylece kimse onu nihai olarak değerlendirmez. Dahili bir rapora \"GİZLİ\" damgasını vurun. Veya şirketinizin adını her sayfaya ince bir filigran olarak ekleyin. Tam olarak istediğiniz görünümü elde etmek için metni, boyutu, opaklığı ve konumu ayarlayın.",
         "features": [
           "Ayarlanabilir yazı tipi boyutu ve opaklığa sahip özel metin",
@@ -507,7 +510,7 @@
       "ocr-pdf": {
         "title": "OCR PDF Yerel Olarak: Taranan Belgelerden Metin Çıkarma | TheNexTools",
         "description": "Tarayıcı tabanlı OCR'yi kullanarak taranan PDF'leri ve görüntüleri aranabilir, seçilebilir metne dönüştürün. Yükleme gerekmez.",
-        "h1": "Taranan bir belgeden aranabilir metin alın.",
+        "h1": "Taranan bir belgeden aranabilir metin alın",
         "p": "Birisi size bir sözleşmenin taranmış görüntüsünü gönderdi ve sizin de bir paragrafı kopyalamanız gerekiyor. Veya PDF olarak fotoğraflanmış bir yığın eski kağıt belgeniz var ve bunlar arasında arama yapmanız gerekiyor. NexPDF'in OCR motoru, görseldeki metni okur ve size kopyalanabilir, aranabilir bir sonuç sunar.",
         "features": [
           "Tesseract.js tarafından desteklenmektedir, tarayıcınızda çalışır",
@@ -535,7 +538,7 @@
       "redact-pdf": {
         "title": "PDF'yi Yerel Olarak Düzenleyin: Hassas Metni Kalıcı Olarak Karartın | TheNexTools",
         "description": "PDF'nizdeki adların, numaraların ve adreslerin üzerine kara kutular çizin. Redaksiyon kalıcıdır; gizli metin kurtarılamaz.",
-        "h1": "Görünmemesi gerekenleri karartın.",
+        "h1": "Görünmemesi gerekenleri karartın",
         "p": "Sosyal güvenlik numaraları, müşteri adları, mali rakamlar veya gizli kalması gereken herhangi bir şeyin üzerine redaksiyon kutuları çizin. Çıktı düzleştirilir; alttaki metin yalnızca bir şekille kaplanmakla kalmaz, kalıcı olarak yok edilir.",
         "features": [
           "Kalıcı düzleştirme ile alan bazlı redaksiyon",
@@ -563,7 +566,7 @@
       "html-to-pdf": {
         "title": "HTML'yi Yerel Olarak PDF'ye Dönüştürme: Web İçeriğini PDF'ye Dönüştürme | TheNexTools",
         "description": "HTML kodunu yapıştırın ve biçimlendirilmiş PDF'yi anında geri alın. CSS stilini destekler. Tarayıcınızda çalışır.",
-        "h1": "HTML'yi indirilebilir bir PDF'ye dönüştürün.",
+        "h1": "HTML'yi indirilebilir bir PDF'ye dönüştürün",
         "p": "HTML'nizi (fatura şablonu, rapor düzeni, stillendirilmiş bir e-posta) yapıştırın ve NexPDF bunu kaydedebileceğiniz veya yazdırabileceğiniz temiz bir PDF olarak oluşturur. Başsız bir tarayıcı kurmadan hızlı bir PDF önizlemesine ihtiyaç duyan geliştiriciler için kullanışlıdır.",
         "features": [
           "HTML'yi CSS stiliyle işler",
@@ -591,7 +594,7 @@
       "images-to-pdf": {
         "title": "Görüntüleri Yerel Olarak PDF'ye Dönüştürme: Fotoğrafları Bir Belgede Birleştirme | TheNexTools",
         "description": "JPG, PNG ve WebP görüntülerini tek bir PDF belgesine dönüştürün. Sayfaları yeniden düzenleyin, kenar boşluklarını ayarlayın ve indirin; tüm bunları tarayıcınızda yapın.",
-        "h1": "Bir görüntü yığınını tek bir PDF'ye dönüştürün.",
+        "h1": "Bir görüntü yığınını tek bir PDF'ye dönüştürün",
         "p": "Telefonunuzla çok sayfalı bir belgenin fotoğrafını çektiniz ve artık ona tek bir PDF olarak ihtiyacınız var. Veya tek bir dosya olarak yayınlanması gereken bir dizi tasarım maketiniz var. Onları bırakın, siparişi düzenleyin ve dışa aktarın.",
         "features": [
           "JPG, PNG ve WebP'yi kabul eder",
@@ -619,7 +622,7 @@
       "rotate-pdf": {
         "title": "PDF Sayfalarını Yerel Olarak Döndürün: Yan Taramaları Düzeltin | TheNexTools",
         "description": "Tek tek sayfaları veya PDF'nin tamamını 90, 180 veya 270 derece döndürün. Kalıcı olarak kaydedildi. Yükleme gerekmez.",
-        "h1": "Yan gelen sayfaları düzeltin.",
+        "h1": "Yan gelen sayfaları düzeltin",
         "p": "Taranan belgeler ve telefon fotoğrafları her zaman yanlış yönde sonuçlanır. Tek tek sayfaları veya belgenin tamamını döndürmek ve düzeltilmiş sürümü kaydetmek için tıklayın. Döndürme kalıcıdır; yalnızca bir izleyici ayarı değildir.",
         "features": [
           "Tek tek sayfaları veya belgenin tamamını döndürün",
@@ -647,7 +650,7 @@
       "rearrange-pdf": {
         "title": "PDF Sayfalarını Yerel Olarak Yeniden Düzenleme: Sürükleyip Bırakarak Yeniden Sıralama | TheNexTools",
         "description": "Sürükle ve bırak yöntemiyle PDF'nizdeki sayfaları yeniden sıralayın, kaldırın ve yeniden düzenleyin. Tarayıcınızda yerel olarak çalışır.",
-        "h1": "Sayfaları doğru sıraya koyun.",
+        "h1": "Sayfaları doğru sıraya koyun",
         "p": "Ekler girişten önce bitti ya da ortada gitmesi gereken üç boş sayfa var. Yeniden sıralamak için küçük resimleri sürükleyin, silmek için tıklayın ve temizlenmiş sürümü indirin.",
         "features": [
           "Görsel sürükle ve bırak sayfa yeniden sıralaması",
@@ -675,7 +678,7 @@
       "sign-pdf": {
         "title": "PDF'yi Yerel Olarak İmzalayın: İmzanızı Yazdırmadan Ekleyin | TheNexTools",
         "description": "İmzanızı herhangi bir PDF sayfasına çizin veya yazın. Çıktı düzleştirildiği için imza taşınamaz veya düzenlenemez. Yükleme gerekmez.",
-        "h1": "Yazdırmadan imzalayın.",
+        "h1": "Yazdırmadan imzalayın",
         "p": "İmzanızı fare veya dokunmatik ekranla çizin veya yazın ve el yazısı bir yazı tipi seçin. Sağ satıra yerleştirin, yeniden boyutlandırın ve düzleştirilmiş bir PDF'yi dışa aktarın. İmza sayfanın bir parçası haline gelir; alıcı tarafından seçilemez, taşınamaz veya düzenlenemez.",
         "features": [
           "El yazısı (çizme) ve daktiloyla imza modları",
@@ -703,7 +706,7 @@
       "add-page-numbers": {
         "title": "PDF'ye Yerel Olarak Sayfa Numaraları Ekleme: Otomatik Sayfalandırma | TheNexTools",
         "description": "PDF'nize sıralı sayfa numaraları ekleyin. Konumu ve stili seçin. Tarayıcınızda yerel olarak çalışır.",
-        "h1": "Sayfalarınızı otomatik olarak numaralandırın.",
+        "h1": "Sayfalarınızı otomatik olarak numaralandırın",
         "p": "Raporlar, müsveddeler, mahkeme dosyaları - birkaç sayfadan uzun olan her şeyde genellikle sayfa numarası gerekir. Nereye gideceklerini seçin (alt orta, sağ üst vb.) ve NexPDF onları her sayfaya damgalar.",
         "features": [
           "Tüm sayfalarda sıralı numaralandırma",
@@ -731,7 +734,7 @@
       "text-to-pdf": {
         "title": "Metni Yerel Olarak PDF'ye Dönüştürme: Düz Metni Biçimlendirilmiş Bir Belgeye Dönüştürme | TheNexTools",
         "description": "Düz metni yapıştırın ve temiz, biçimlendirilmiş bir PDF elde edin. Satır sonlarını ve aralıklarını korur. Tarayıcınızda çalışır.",
-        "h1": "Düz metni uygun bir PDF'ye dönüştürün.",
+        "h1": "Düz metni uygun bir PDF'ye dönüştürün",
         "p": "PDF olarak yayınlanması gereken toplantı notlarınız, sunucu günlükleriniz veya kod pasajınız var. Metni yapıştırın, önizlemeyi kontrol edin ve temiz biçimlendirilmiş bir belge indirin. Satır sonları ve aralıkları tam olarak korunur.",
         "features": [
           "Tutarlı biçimlendirmeyle temiz tipografi",

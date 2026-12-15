@@ -6,32 +6,32 @@ const TRANSLATIONS = {
   en: {
     title: 'Refund Policy | TheNexTools',
     description: 'Our refund policy for NexData Recovery Pro and other paid software. Learn how to request a refund and what is covered.',
-    h1: 'Refund Policy',
+    h1: 'Refund policy',
     lastUpdated: 'Last updated: May 20, 2026',
     sec1Title: 'General Overview',
     sec1Desc: 'If NexData Recovery Pro does not work properly on your system, you can request a full refund. We only ask that you meet the conditions detailed below.',
-    sec2Title: 'Refund Eligibility',
-    sec2Desc: 'To be eligible for a refund, <strong>all</strong> of the following conditions must be met:',
+    sec2Title: 'Refund eligibility',
+    sec2Desc: 'All 3 conditions below must be met to qualify for a refund:',
     sec2Li1: 'The refund request is submitted <strong>within 10 days</strong> of the original purchase date.',
     sec2Li2: 'You provide clear evidence that the software is malfunctioning, such as a <strong>screenshot or screen recording</strong> showing the error or crash.',
     sec2Li3: 'The issue is a genuine software defect: not an inherent limitation of data recovery technology (see exclusions below).',
-    sec3Title: 'What Is NOT Eligible for a Refund',
-    sec3Desc: 'Recovery depends on the physical state of your drive. These situations are <strong>not</strong> software bugs and are <strong>not</strong> covered by our refund policy:',
-    sec3Li1: '<strong>Overwritten data:</strong> Once new data has been written to the same disk sectors after deletion, the original files are permanently destroyed. No software can recover overwritten data.',
-    sec3Li2: '<strong>Physically damaged drives:</strong> If the storage device has physical damage (e.g., head crash, water damage, burnt circuitry), software-based recovery cannot access the media. This requires professional cleanroom lab services.',
-    sec3Li3: '<strong>Heavily fragmented files:</strong> Large files (especially videos) stored across non-contiguous disk sectors may be partially recovered but not fully playable. This is a fundamental limitation of file carving, not a software bug.',
-    sec3Li4: '<strong>Encrypted volumes without the key:</strong> If the original encryption password or recovery key is lost, no tool can decrypt the data.',
-    sec3Li5: '<strong>TRIM-erased SSD data:</strong> Modern SSDs with TRIM enabled permanently erase deleted blocks at the hardware level. Once TRIM has run, the data is physically gone.',
-    sec3Li6: '<strong>Unsupported file formats:</strong> NexData recovers files by matching known binary signatures. Proprietary or extremely rare formats may not be supported.',
-    sec3Li7: '<strong>Partial or corrupted recovery results:</strong> Recovered files are not always 100% intact. Partial recovery of some files from a damaged or overwritten drive is expected behavior, not a defect.',
-    sec4Title: 'How to Request a Refund',
+    sec3Title: 'What is not eligible for a refund',
+    sec3Desc: 'Recovery depends on the physical state of your drive, so the scenarios below are hardware or media limits rather than software defects:',
+    sec3Li1: 'Overwritten sectors cannot be recovered by any software once new data has replaced the deleted blocks.',
+    sec3Li2: 'Physically damaged storage devices with head crashes, water damage, or burned circuitry require cleanroom hardware recovery rather than software.',
+    sec3Li3: 'Heavily fragmented large files such as videos may carve partially without full playback integrity due to non-contiguous storage.',
+    sec3Li4: 'Encrypted drives locked by BitLocker, FileVault, or APFS cannot be decrypted without the original password or recovery key.',
+    sec3Li5: 'Solid-state drives with TRIM enabled erase deleted blocks permanently at the controller level before scanning can read them.',
+    sec3Li6: 'Rare or proprietary binary file formats outside supported signatures may not carve completely.',
+    sec3Li7: 'Partial recovery of intact files alongside corrupted fragments is normal behavior on damaged drives rather than a bug.',
+    sec4Title: 'How to request a refund',
     sec4Li1: 'Email <a href="mailto:contact@thenextools.com" style="color: var(--primary); font-weight: 600;">contact@thenextools.com</a> with the subject: <strong>&quot;Refund Request: NexData Recovery Pro&quot;</strong>',
     sec4Li2: 'Include your <strong>order confirmation email</strong> or <strong>license key</strong> for verification.',
     sec4Li3: 'Attach a <strong>screenshot or screen recording</strong> clearly showing the issue you are experiencing.',
     sec4Li4: 'Briefly describe the problem and the steps you took before encountering it.',
-    sec5Title: 'Processing Time',
-    sec5Desc: 'We aim to review all refund requests within <strong>3 business days</strong>. If approved, the refund will be processed to your original payment method within 5 to 10 business days, depending on your bank or payment provider.',
-    sec6Title: 'Important Notes',
+    sec5Title: 'Processing time',
+    sec5Desc: 'Our team reviews every refund request within 3 business days. Approved refunds return to your original payment method within 5–10 business days depending on your bank or payment provider.',
+    sec6Title: 'Important notes',
     sec6Li1: 'Refund requests submitted <strong>after 10 days</strong> from the purchase date will not be accepted.',
     sec6Li2: 'We strongly recommend using the <strong>Free Version</strong> first: it allows unlimited scanning and full file previews so you can verify that your data is recoverable <em>before</em> purchasing a Pro license.',
     sec6Li3: 'Once a refund is approved, your license key will be deactivated.',
@@ -497,9 +497,9 @@ export default async function RefundPolicyPage({ params }) {
         </div>
 
         <div style={{ background: 'var(--bg-2)', border: '1px solid var(--border)', borderRadius: '12px', padding: '2rem' }}>
-          <h3 style={{ color: 'var(--text)', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+          <h2 style={{ fontSize: '1.25rem', color: 'var(--text)', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
             <span className="mono-icon-box" style={{ width: '32px', height: '32px' }}><AlertTriangle size={16} /></span> {t.sec3Title}
-          </h3>
+          </h2>
           <p style={{ marginBottom: '1rem' }}>{t.sec3Desc}</p>
           <ul style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
             <li dangerouslySetInnerHTML={{ __html: t.sec3Li1 }} />

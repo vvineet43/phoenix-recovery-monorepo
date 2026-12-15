@@ -13,7 +13,7 @@ const TRANSLATIONS = {
       { title: 'Export Flattened', desc: 'Download a clean, flattened file where original data is permanently destroyed.' }
     ],
     badge: 'NexRedact: Private by Default',
-    h1: 'Some things in a photo aren\'t meant to be shared.',
+    h1: 'Blur faces, license plates, and sensitive details in photos',
     p1: 'You\'re selling a car and need to blur the plates. You\'re sharing a screenshot of a receipt but the card number is visible. You took a great event photo but a stranger\'s kid is in frame. NexRedact lets you draw blur zones over anything sensitive, then saves a flattened image where the blur is permanent and cannot be undone.',
     schemaTitle: 'NexRedact Image Redactor',
     schemaHome: 'Home',
@@ -30,7 +30,7 @@ const TRANSLATIONS = {
     feat3Desc: 'Blurring license plates in vehicle listings. Redacting account numbers on invoice screenshots. Hiding bystander faces in crowd photos for news use. Removing your address from a photo before posting it to a marketplace. All of this takes about ten seconds.',
     feat4Title: 'Nothing gets uploaded',
     feat4Desc: 'The image stays in your browser the entire time. NexRedact uses the Canvas API to apply the blur filter locally, no server, no account, no file size cap. Download the result as JPG or PNG and you\'re done.',
-    faqTitle: 'Frequently Asked Questions',
+    faqTitle: 'Frequently asked questions',
     faqSubtitle: 'Everything you need to know about NexRedact privacy redaction.',
     faqQ1: 'Is the blur permanent on my redacted images?',
     faqA1: 'Yes, completely. The blur and blackout zones are permanently drawn and rasterized onto the image canvas before download. There are no layers, masks, or metadata tags left behind that could be undone.',
