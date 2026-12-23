@@ -82,6 +82,12 @@ export default function Footer() {
               <li><Link href={getLink('/pdf-toolkit/tools/pdf-to-images')}>{d.nav.pdfToImagesTitle}</Link></li>
               <li><Link href={getLink('/pdf-toolkit/tools/redact-pdf')}>{d.nav.redactPdfTitle}</Link></li>
               <li><Link href={getLink('/pdf-toolkit/tools/watermark-pdf')}>{d.nav.watermarkPdfTitle}</Link></li>
+              <li><Link href={getLink('/pdf-toolkit/tools/sign-pdf')}>{d.pdfToolkit?.signature1Title || 'Sign PDF'}</Link></li>
+              <li><Link href={getLink('/pdf-toolkit/tools/ocr-pdf')}>{d.pdfToolkit?.signature3Title || 'OCR PDF'}</Link></li>
+              <li><Link href={getLink('/pdf-toolkit/tools/protect-pdf')}>{d.pdfToolkit?.security1Title || 'Protect PDF'}</Link></li>
+              <li><Link href={getLink('/pdf-toolkit/tools/unlock-pdf')}>{d.pdfToolkit?.security2Title || 'Unlock PDF'}</Link></li>
+              <li><Link href={getLink('/pdf-toolkit/tools/images-to-pdf')}>{d.pdfToolkit?.conversion3Title || 'Images to PDF'}</Link></li>
+              <li><Link href={getLink('/pdf-toolkit/tools/scan-to-pdf')}>{d.pdfToolkit?.signature2Title || 'Scan to PDF'}</Link></li>
             </ul>
           </div>
 
@@ -89,7 +95,7 @@ export default function Footer() {
             <div className="footer-group-title">{t.resources}</div>
             <ul className="footer-links">
               <li><Link href={getLink('/docs')}>{t.documentation}</Link></li>
-              <li><Link href={getLink('/llm-info')}>{t.llmInfo || 'LLM Info'}</Link></li>
+              <li><Link href="/llm-info">{t.llmInfo || 'LLM Info'}</Link></li>
               <li><Link href={getLink('/contact')}>{t.contact}</Link></li>
               <li><Link href={getLink('/refund-policy')}>{t.refund}</Link></li>
               <li><Link href={getLink('/privacy')}>{t.privacy}</Link></li>

@@ -5,7 +5,7 @@ import {
   ChevronDown, Menu, X, 
   Plus, Scissors, Minimize2, Type, 
   ImageIcon, ShieldAlert, ArrowRight, HardDrive, FileImage,
-  RefreshCw, EyeOff
+  RefreshCw, EyeOff, FileSearch, Save
 } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import './Navigation.css';
@@ -100,116 +100,126 @@ export default function Navigation() {
             
             {/* PDF Editing dropdown */}
             <div 
-              className="dropdown"
+              className={openDropdown === 'pdf' ? 'dropdown open' : 'dropdown'}
               onMouseEnter={() => setOpenDropdown('pdf')}
               onMouseLeave={() => setOpenDropdown(null)}
             >
               <Link href={getLink('/pdf-toolkit')} className="link" style={{display: 'flex', alignItems: 'center', gap: '0.2rem'}}>
                 {t.pdfEditing} <ChevronDown size={14} />
               </Link>
-              {openDropdown === 'pdf' && (
-                <div className="mega-menu">
-                  <div className="mega-grid">
-                    <Link href={getLink('/pdf-toolkit/tools/merge-pdf')} className="mega-link">
-                      <div className="mega-icon"><Plus size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.mergePdfTitle}</span>
-                        <span className="mega-desc">{t.mergePdfDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/pdf-toolkit/tools/split-pdf')} className="mega-link">
-                      <div className="mega-icon"><Scissors size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.splitPdfTitle}</span>
-                        <span className="mega-desc">{t.splitPdfDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/pdf-toolkit/tools/compress-pdf')} className="mega-link">
-                      <div className="mega-icon"><Minimize2 size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.compressPdfTitle}</span>
-                        <span className="mega-desc">{t.compressPdfDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/pdf-toolkit/tools/watermark-pdf')} className="mega-link">
-                      <div className="mega-icon"><Type size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.watermarkPdfTitle}</span>
-                        <span className="mega-desc">{t.watermarkPdfDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/pdf-toolkit/tools/pdf-to-images')} className="mega-link">
-                      <div className="mega-icon"><ImageIcon size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.pdfToImagesTitle}</span>
-                        <span className="mega-desc">{t.pdfToImagesDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/pdf-toolkit/tools/redact-pdf')} className="mega-link">
-                      <div className="mega-icon"><ShieldAlert size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.redactPdfTitle}</span>
-                        <span className="mega-desc">{t.redactPdfDesc}</span>
-                      </div>
-                    </Link>
-                  </div>
-                  <div className="mega-footer">
-                    <Link href={getLink('/pdf-toolkit')} className="view-all-btn">
-                      {t.viewAllPdf} <ArrowRight size={14} />
-                    </Link>
-                  </div>
+              <div className="mega-menu">
+                <div className="mega-grid">
+                  <Link href={getLink('/pdf-toolkit/tools/merge-pdf')} className="mega-link">
+                    <div className="mega-icon"><Plus size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.mergePdfTitle}</span>
+                      <span className="mega-desc">{t.mergePdfDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/split-pdf')} className="mega-link">
+                    <div className="mega-icon"><Scissors size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.splitPdfTitle}</span>
+                      <span className="mega-desc">{t.splitPdfDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/compress-pdf')} className="mega-link">
+                    <div className="mega-icon"><Minimize2 size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.compressPdfTitle}</span>
+                      <span className="mega-desc">{t.compressPdfDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/watermark-pdf')} className="mega-link">
+                    <div className="mega-icon"><Type size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.watermarkPdfTitle}</span>
+                      <span className="mega-desc">{t.watermarkPdfDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/pdf-to-images')} className="mega-link">
+                    <div className="mega-icon"><ImageIcon size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.pdfToImagesTitle}</span>
+                      <span className="mega-desc">{t.pdfToImagesDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/redact-pdf')} className="mega-link">
+                    <div className="mega-icon"><ShieldAlert size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.redactPdfTitle}</span>
+                      <span className="mega-desc">{t.redactPdfDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/sign-pdf')} className="mega-link">
+                    <div className="mega-icon"><Save size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{activeDict.pdfToolkit?.signature1Title || 'Sign PDF'}</span>
+                      <span className="mega-desc">Add handwritten or typed signatures locally</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/pdf-toolkit/tools/ocr-pdf')} className="mega-link">
+                    <div className="mega-icon"><FileSearch size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{activeDict.pdfToolkit?.signature3Title || 'OCR PDF'}</span>
+                      <span className="mega-desc">Extract selectable text from scanned PDFs</span>
+                    </div>
+                  </Link>
                 </div>
-              )}
+                <div className="mega-footer">
+                  <Link href={getLink('/pdf-toolkit')} className="view-all-btn">
+                    {t.viewAllPdf} <ArrowRight size={14} />
+                  </Link>
+                </div>
+              </div>
             </div>
 
             {/* Image Editing dropdown */}
             <div 
-              className="dropdown"
+              className={openDropdown === 'image' ? 'dropdown open' : 'dropdown'}
               onMouseEnter={() => setOpenDropdown('image')}
               onMouseLeave={() => setOpenDropdown(null)}
             >
               <Link href={getLink('/image-toolkit')} className="link" style={{display: 'flex', alignItems: 'center', gap: '0.2rem'}}>
                 {t.imageEditing} <ChevronDown size={14} />
               </Link>
-              {openDropdown === 'image' && (
-                <div className="mega-menu mega-menu-medium" style={{ minWidth: '420px' }}>
-                  <div className="mega-grid" style={{ gridTemplateColumns: '1fr 1fr', padding: '1rem' }}>
-                    <Link href={getLink('/image-compressor')} className="mega-link">
-                      <div className="mega-icon"><Minimize2 size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.imageCompressTitle}</span>
-                        <span className="mega-desc">{t.imageCompressDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/image-converter')} className="mega-link">
-                      <div className="mega-icon"><RefreshCw size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.imageConvertTitle}</span>
-                        <span className="mega-desc">{t.imageConvertDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/image-redactor')} className="mega-link">
-                      <div className="mega-icon"><EyeOff size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.imageRedactTitle}</span>
-                        <span className="mega-desc">{t.imageRedactDesc}</span>
-                      </div>
-                    </Link>
-                    <Link href={getLink('/exif-stripper')} className="mega-link">
-                      <div className="mega-icon"><FileImage size={18} /></div>
-                      <div className="mega-content">
-                        <span className="mega-title">{t.exifStripperTitle}</span>
-                        <span className="mega-desc">{t.exifStripperDesc}</span>
-                      </div>
-                    </Link>
-                  </div>
-                  <div className="mega-footer">
-                    <Link href={getLink('/image-toolkit')} className="view-all-btn">
-                      {t.viewAllImage} <ArrowRight size={14} />
-                    </Link>
-                  </div>
+              <div className="mega-menu mega-menu-medium" style={{ minWidth: '420px' }}>
+                <div className="mega-grid" style={{ gridTemplateColumns: '1fr 1fr', padding: '1rem' }}>
+                  <Link href={getLink('/image-compressor')} className="mega-link">
+                    <div className="mega-icon"><Minimize2 size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.imageCompressTitle}</span>
+                      <span className="mega-desc">{t.imageCompressDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/image-converter')} className="mega-link">
+                    <div className="mega-icon"><RefreshCw size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.imageConvertTitle}</span>
+                      <span className="mega-desc">{t.imageConvertDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/image-redactor')} className="mega-link">
+                    <div className="mega-icon"><EyeOff size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.imageRedactTitle}</span>
+                      <span className="mega-desc">{t.imageRedactDesc}</span>
+                    </div>
+                  </Link>
+                  <Link href={getLink('/exif-stripper')} className="mega-link">
+                    <div className="mega-icon"><FileImage size={18} /></div>
+                    <div className="mega-content">
+                      <span className="mega-title">{t.exifStripperTitle}</span>
+                      <span className="mega-desc">{t.exifStripperDesc}</span>
+                    </div>
+                  </Link>
                 </div>
-              )}
+                <div className="mega-footer">
+                  <Link href={getLink('/image-toolkit')} className="view-all-btn">
+                    {t.viewAllImage} <ArrowRight size={14} />
+                  </Link>
+                </div>
+              </div>
             </div>
 
             <Link href={getLink(ctaLink)} className="btn btn-primary" style={{ padding: '0.45rem 1rem', fontSize: '0.85rem' }}>

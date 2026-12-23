@@ -152,16 +152,25 @@ export default function ImageCompressorLanding() {
         }}
       />
 
-      <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexCompress: Local &amp; Private</div>
-        <h1>Compress JPG, PNG, and WebP images locally without uploading</h1>
-        <p style={{ marginBottom: '3rem' }}>
-          Every other image compressor sends your files to a server, processes them remotely, and sends them back. That stops working well when the file is too large, the queue is slow, or the photo is private. NexCompress runs compression directly in your browser with no file size limits and nothing leaving your machine.
-        </p>
-        <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
-          <ImageCompressorPageWrapper hideHeader={true} />
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
+          <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+            <Link href="/">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/image-toolkit">Image Toolkit</Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Image Compressor</span>
+          </nav>
+          <div className="badge">NexCompress: Local &amp; Private</div>
+          <h1>Compress JPG, PNG, and WebP images locally without uploading</h1>
+          <p style={{ marginBottom: '3rem' }}>
+            Every other image compressor sends your files to a server, processes them remotely, and sends them back. That stops working well when the file is too large, the queue is slow, or the photo is private. NexCompress runs compression directly in your browser with no file size limits and nothing leaving your machine.
+          </p>
+          <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
+            <ImageCompressorPageWrapper hideHeader={true} />
+          </div>
+        </header>
+      </div>
 
       <section className="divider" style={{ background: 'var(--bg-2)' }}>
         <div className="container">

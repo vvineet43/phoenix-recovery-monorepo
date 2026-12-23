@@ -152,16 +152,25 @@ export default function ImageRedactorLanding() {
         }}
       />
 
-      <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexRedact: Private by Default</div>
-        <h1>Blur faces, license plates, and sensitive details in photos</h1>
-        <p style={{ marginBottom: '3rem' }}>
-          You&apos;re selling a car and need to blur the plates. You&apos;re sharing a screenshot of a receipt but the card number is visible. You took a great event photo but a stranger&apos;s kid is in frame. NexRedact lets you draw blur zones over anything sensitive, then saves a flattened image where the blur is permanent and cannot be undone.
-        </p>
-        <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
-          <ImageBlurPageWrapper hideHeader={true} />
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
+          <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+            <Link href="/">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/image-toolkit">Image Toolkit</Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Image Redactor</span>
+          </nav>
+          <div className="badge">NexRedact: Private by Default</div>
+          <h1>Blur faces, license plates, and sensitive details in photos</h1>
+          <p style={{ marginBottom: '3rem' }}>
+            You&apos;re selling a car and need to blur the plates. You&apos;re sharing a screenshot of a receipt but the card number is visible. You took a great event photo but a stranger&apos;s kid is in frame. NexRedact lets you draw blur zones over anything sensitive, then saves a flattened image where the blur is permanent and cannot be undone.
+          </p>
+          <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
+            <ImageBlurPageWrapper hideHeader={true} />
+          </div>
+        </header>
+      </div>
 
       <section className="divider" style={{ background: 'var(--bg-2)' }}>
         <div className="container">

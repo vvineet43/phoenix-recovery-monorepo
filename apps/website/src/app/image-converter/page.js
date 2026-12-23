@@ -152,16 +152,25 @@ export default function ImageConverterLanding() {
         }}
       />
 
-      <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexConvert: Local &amp; Private</div>
-        <h1>Convert JPG, PNG, and WebP images in batches locally</h1>
-        <p style={{ marginBottom: '3rem' }}>
-          You have a folder of PNGs that need to be WebP for your website, or a batch of WebPs that a client needs as JPEGs. Instead of uploading one file at a time, NexConvert processes the whole folder locally in your browser with no queue and no file size cap.
-        </p>
-        <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
-          <ImageConverterPageWrapper hideHeader={true} />
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
+          <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+            <Link href="/">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/image-toolkit">Image Toolkit</Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Image Converter</span>
+          </nav>
+          <div className="badge">NexConvert: Local &amp; Private</div>
+          <h1>Convert JPG, PNG, and WebP images in batches locally</h1>
+          <p style={{ marginBottom: '3rem' }}>
+            You have a folder of PNGs that need to be WebP for your website, or a batch of WebPs that a client needs as JPEGs. Instead of uploading one file at a time, NexConvert processes the whole folder locally in your browser with no queue and no file size cap.
+          </p>
+          <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
+            <ImageConverterPageWrapper hideHeader={true} />
+          </div>
+        </header>
+      </div>
 
       <section className="divider" style={{ background: 'var(--bg-2)' }}>
         <div className="container">

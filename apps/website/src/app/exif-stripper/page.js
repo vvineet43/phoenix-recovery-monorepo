@@ -152,16 +152,25 @@ export default function ExifStripperLanding() {
         }}
       />
 
-      <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
-        <div className="badge">NexStrip: Free &amp; Private</div>
-        <h1>Strip EXIF metadata and GPS coordinates from photos locally</h1>
-        <p style={{ marginBottom: '3rem' }}>
-          Every photo from your phone embeds GPS coordinates accurate to a few meters, plus your device model, exact capture timestamp, and camera settings. NexStrip inspects all embedded metadata and strips it cleanly before you share a photo.
-        </p>
-        <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
-          <ExifStripperPageWrapper hideHeader={true} />
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container" style={{ paddingBottom: '3.5rem' }}>
+          <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+            <Link href="/">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/image-toolkit">Image Toolkit</Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">EXIF Stripper</span>
+          </nav>
+          <div className="badge">NexStrip: Free &amp; Private</div>
+          <h1>Strip EXIF metadata and GPS coordinates from photos locally</h1>
+          <p style={{ marginBottom: '3rem' }}>
+            Every photo from your phone embeds GPS coordinates accurate to a few meters, plus your device model, exact capture timestamp, and camera settings. NexStrip inspects all embedded metadata and strips it cleanly before you share a photo.
+          </p>
+          <div id="tool" style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', textAlign: 'left' }}>
+            <ExifStripperPageWrapper hideHeader={true} />
+          </div>
+        </header>
+      </div>
 
       <section className="divider" style={{ background: 'var(--bg-2)' }}>
         <div className="container">
@@ -205,6 +214,35 @@ export default function ExifStripperLanding() {
             <div className="feature-card">
               <h3>Everything processed locally</h3>
               <p>NexStrip reads and removes metadata entirely inside your browser. No server involved. Batch-process a whole folder and download clean copies individually or as a ZIP. After the first page load, it even works offline.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="divider" style={{ background: 'var(--bg-2)', padding: '4.5rem 0' }}>
+        <div className="container">
+          <div className="grid-2">
+            <div className="feature-card">
+              <h2 style={{ fontSize: '1.25rem', marginBottom: '1rem' }}>EXIF, IPTC, and XMP fields removed</h2>
+              <p style={{ lineHeight: 1.7 }}>
+                Smartphones and mirrorless cameras attach multiple metadata segments inside JPEG and PNG headers before saving an image. Stripping headers cleans out the tags most likely to leak personal context:
+              </p>
+              <ul style={{ paddingLeft: '1.2rem', marginTop: '0.9rem', display: 'flex', flexDirection: 'column', gap: '0.55rem', lineHeight: 1.6, fontSize: '0.95rem', color: 'var(--text-muted)' }}>
+                <li>GPS latitude, longitude, altitude, and compass bearing recorded at capture</li>
+                <li>Camera make, model, lens identifier, serial number, and firmware string</li>
+                <li>Exposure settings including shutter speed, aperture, focal length, and ISO</li>
+                <li>Original capture timestamps, time zone offsets, and software edit history</li>
+                <li>Embedded thumbnail previews and IPTC or XMP author and copyright strings</li>
+              </ul>
+            </div>
+            <div className="feature-card" style={{ background: 'var(--bg)' }}>
+              <h2 style={{ fontSize: '1.25rem', marginBottom: '1rem' }}>How Canvas re-encoding erases metadata</h2>
+              <p style={{ lineHeight: 1.7 }}>
+                When you drop a photo into NexStrip, the browser decodes only the raw pixel matrix onto an offscreen HTML5 Canvas buffer. It never copies APP1 EXIF blocks, IPTC segments, or XMP XML packets to the output.
+              </p>
+              <p style={{ marginTop: '0.9rem', lineHeight: 1.7 }}>
+                Exporting the canvas writes a brand-new clean image file containing only visible pixels. Because there are no leftover metadata tags to parse later, the stripped details are gone permanently before you email or post the photo.
+              </p>
             </div>
           </div>
         </div>
@@ -259,7 +297,8 @@ export default function ExifStripperLanding() {
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center' }}>
               <Link href="/image-compressor" className="badge" style={{ textDecoration: 'none' }}>Image Compressor</Link>
               <Link href="/image-converter" className="badge" style={{ textDecoration: 'none' }}>Image Converter</Link>
-              <Link href="/image-redactor" className="badge" style={{ textDecoration: 'none' }}>Image Redactor & Blur</Link>
+              <Link href="/image-redactor" className="badge" style={{ textDecoration: 'none' }}>Image Redactor &amp; Blur</Link>
+              <Link href="/pdf-toolkit/tools/redact-pdf" className="badge" style={{ textDecoration: 'none' }}>Redact PDF</Link>
               <Link href="/image-toolkit" className="badge" style={{ textDecoration: 'none' }}>All Image Tools</Link>
           </div>
         </div>

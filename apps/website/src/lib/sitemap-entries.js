@@ -4,7 +4,7 @@ import { locales, defaultLocale } from './i18n-config';
 export function getSitemapEntries() {
   const baseUrl = 'https://thenextools.com';
   // Update when making significant site-wide content changes.
-  const lastModified = '2026-12-14T00:00:00.000Z';
+  const lastModified = '2026-12-22T00:00:00.000Z';
 
   const coreStaticRoutes = [
     '',
@@ -19,8 +19,8 @@ export function getSitemapEntries() {
 
   const canonicalResourceRoutes = [
     { path: '/llm-info', priority: 0.6 },
-    { path: '/docs', priority: 0.5, withAlternates: true },
-    { path: '/contact', priority: 0.5, withAlternates: true },
+    { path: '/docs', priority: 0.5 },
+    { path: '/contact', priority: 0.5 },
   ];
 
   const legalRoutes = [
@@ -90,7 +90,6 @@ export function getSitemapEntries() {
       lastModified,
       changeFrequency: 'yearly',
       priority: 0.2,
-      alternates: buildAlternates(route),
     });
   }
 

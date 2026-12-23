@@ -40,7 +40,7 @@
   position: absolute;
   top: calc(100% + 5px);
   left: 50%;
-  transform: translateX(-50%);
+  transform: translate(-50%, -5px);
   background: rgba(255, 255, 255, 0.98);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -49,17 +49,24 @@
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
   overflow: hidden;
-  animation: drop-in 0.15s ease-out forwards;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+}
+.dropdown.open .mega-menu,
+.dropdown:hover .mega-menu,
+.dropdown:focus-within .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
 }
 .mega-menu-small {
   width: 280px;
   display: flex;
   flex-direction: column;
   padding: 0.5rem;
-}
-@keyframes drop-in {
-  0% { opacity: 0; transform: translate(-50%, -5px); }
-  100% { opacity: 1; transform: translate(-50%, 0); }
 }
 .mega-grid {
   display: grid;

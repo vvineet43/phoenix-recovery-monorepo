@@ -9,6 +9,7 @@ import {
 import { LaunchSection } from './LaunchSection';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
+import { PDF_TOOL_GUIDES } from '@/lib/pdf-tool-guides';
 
 const ICON_MAP = {
   'compress': Minimize2,
@@ -105,6 +106,8 @@ export default async function ToolSeoPage({ params }) {
 
   const ToolIcon = ICON_MAP[originalTool.toolParam] || FileText;
   const localizedLabel = tool.h1.toLowerCase().replace(/[.।。]+$/g, '');
+  const guide = locale === 'en' ? PDF_TOOL_GUIDES[slug] : null;
+  const displayName = guide?.shortName || tool.h1.replace(/[.।。]+$/g, '');
 
   // Helper to replace templates like {tool} and {steps}
   const t = (str, replacements = {}) => {
@@ -116,6 +119,16 @@ export default async function ToolSeoPage({ params }) {
   };
 
   const stepsDescStr = tool.steps ? tool.steps.map(step => `${step.title}: ${step.desc}`).join(' ') : '';
+
+  const faqItems = guide?.faqs || [
+    { q: t(s.faqQ1, { tool: localizedLabel }), a: t(s.faqA1, { steps: stepsDescStr }) },
+    { q: s.faqQ2, a: s.faqA2 },
+    { q: t(s.faqQ3, { tool: localizedLabel }), a: s.faqA3 },
+    { q: s.faqQ4, a: s.faqA4 },
+  ];
+
+  const homeHref = locale === 'en' ? '/' : `/${locale}`;
+  const toolkitHref = locale === 'en' ? '/pdf-toolkit' : `/${locale}/pdf-toolkit`;
 
   const allSlugs = Object.keys(TOOLS_METADATA);
   const currentIdx = allSlugs.indexOf(slug);
@@ -138,45 +151,19 @@ export default async function ToolSeoPage({ params }) {
             {
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": [
-                {
-                  "@type": "Question",
-                  "name": t(s.faqQ1, { tool: localizedLabel }),
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": t(s.faqA1, { steps: stepsDescStr })
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": s.faqQ2,
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": s.faqA2
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": t(s.faqQ3, { tool: localizedLabel }),
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": s.faqA3
-                  }
-                },
-                {
-                  "@type": "Question",
-                  "name": s.faqQ4,
-                  "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": s.faqA4
-                  }
+              "mainEntity": faqItems.map((item) => ({
+                "@type": "Question",
+                "name": item.q,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": item.a
                 }
-              ]
+              }))
             },
             {
               "@context": "https://schema.org",
               "@type": "WebApplication",
-              "name": `NexPDF ${tool.h1.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ').replace(/[.।。]+$/g, '')}`,
+              "name": `NexPDF ${displayName}`,
               "url": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/pdf-toolkit/tools/${slug}`,
               "inLanguage": locale,
               "applicationCategory": "UtilityApplication",
@@ -226,7 +213,7 @@ export default async function ToolSeoPage({ params }) {
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": tool.h1.replace(/[.।。]+$/g, ''),
+                  "name": displayName,
                   "item": `https://thenextools.com${locale === 'en' ? '' : `/${locale}`}/pdf-toolkit/tools/${slug}`
                 }
               ]
@@ -235,26 +222,35 @@ export default async function ToolSeoPage({ params }) {
         }}
       />
 
-      <header className="hero container" style={{ textAlign: 'left', alignItems: 'flex-start', display: 'flex', flexDirection: 'column', paddingBottom: '3.5rem' }}>
-        <div className="badge" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', width: 'fit-content' }}>
-          <ToolIcon size={14} /> NexPDF Toolkit
-        </div>
-        <h1 style={{ margin: '0 0 1.5rem 0' }}>{tool.h1}</h1>
-        <p style={{ margin: '0 0 3rem 0', maxWidth: '700px', textAlign: 'left' }}>{tool.p}</p>
-        
-        <div id="tool" style={{ width: '100%', textAlign: 'left' }}>
-          <LaunchSection 
-            toolParam={originalTool.toolParam} 
-            label={localizedLabel} 
-            translations={{
-              uploadSelect: s.uploadSelect,
-              uploadDrop: s.uploadDrop,
-              uploadLoading: s.uploadLoading
-            }}
-            locale={locale}
-          />
-        </div>
-      </header>
+      <div className="hero-surface">
+        <header className="hero container" style={{ textAlign: 'left', alignItems: 'flex-start', display: 'flex', flexDirection: 'column', paddingBottom: '3.5rem' }}>
+          <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+            <Link href={homeHref}>{d.meta.pdfToolkit.breadcrumbHome}</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={toolkitHref}>PDF Toolkit</Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{displayName}</span>
+          </nav>
+          <div className="badge" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', width: 'fit-content' }}>
+            <ToolIcon size={14} /> NexPDF Toolkit
+          </div>
+          <h1 style={{ margin: '0 0 1.5rem 0' }}>{tool.h1}</h1>
+          <p style={{ margin: '0 0 3rem 0', maxWidth: '700px', textAlign: 'left' }}>{tool.p}</p>
+
+          <div id="tool" style={{ width: '100%', textAlign: 'left' }}>
+            <LaunchSection
+              toolParam={originalTool.toolParam}
+              label={localizedLabel}
+              translations={{
+                uploadSelect: s.uploadSelect,
+                uploadDrop: s.uploadDrop,
+                uploadLoading: s.uploadLoading
+              }}
+              locale={locale}
+            />
+          </div>
+        </header>
+      </div>
 
       <section className="divider" style={{ padding: '5rem 0' }}>
         <div className="container">
@@ -306,6 +302,29 @@ export default async function ToolSeoPage({ params }) {
         </section>
       )}
 
+      {guide && (
+        <section className="divider" style={{ padding: '4.5rem 0' }}>
+          <div className="container">
+            <div className="grid-2">
+              <div className="feature-card">
+                <h2 style={{ fontSize: '1.25rem', marginBottom: '1rem' }}>{guide.howItWorksTitle}</h2>
+                {guide.howItWorks.map((para, i) => (
+                  <p key={i} style={{ marginTop: i === 0 ? 0 : '0.9rem', lineHeight: 1.7 }}>{para}</p>
+                ))}
+              </div>
+              <div className="feature-card" style={{ background: 'var(--bg-2)' }}>
+                <h2 style={{ fontSize: '1.25rem', marginBottom: '1rem' }}>{guide.useCasesTitle}</h2>
+                <ul style={{ paddingLeft: '1.2rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.7rem', lineHeight: 1.6 }}>
+                  {guide.useCases.map((item, i) => (
+                    <li key={i} style={{ fontSize: '0.95rem', color: 'var(--text-muted)' }}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="divider" style={{ background: 'var(--bg-body)' }}>
         <div className="container" style={{ maxWidth: '800px' }}>
           <div className="section-header">
@@ -313,38 +332,16 @@ export default async function ToolSeoPage({ params }) {
             <p>{t(s.faqSubtitle, { tool: localizedLabel })}</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-            <details style={{ background: 'var(--bg-2)', padding: '1.2rem 1.5rem', borderRadius: '12px', border: '1px solid var(--border)' }}>
-              <summary style={{ fontWeight: '600', cursor: 'pointer', outline: 'none', userSelect: 'none' }}>
-                {t(s.faqQ1, { tool: localizedLabel })}
-              </summary>
-              <p style={{ marginTop: '0.75rem', color: 'var(--text-muted)', lineHeight: '1.6', fontSize: '0.95rem' }}>
-                {t(s.faqA1, { steps: stepsDescStr })}
-              </p>
-            </details>
-            <details style={{ background: 'var(--bg-2)', padding: '1.2rem 1.5rem', borderRadius: '12px', border: '1px solid var(--border)' }}>
-              <summary style={{ fontWeight: '600', cursor: 'pointer', outline: 'none', userSelect: 'none' }}>
-                {s.faqQ2}
-              </summary>
-              <p style={{ marginTop: '0.75rem', color: 'var(--text-muted)', lineHeight: '1.6', fontSize: '0.95rem' }}>
-                {s.faqA2}
-              </p>
-            </details>
-            <details style={{ background: 'var(--bg-2)', padding: '1.2rem 1.5rem', borderRadius: '12px', border: '1px solid var(--border)' }}>
-              <summary style={{ fontWeight: '600', cursor: 'pointer', outline: 'none', userSelect: 'none' }}>
-                {t(s.faqQ3, { tool: localizedLabel })}
-              </summary>
-              <p style={{ marginTop: '0.75rem', color: 'var(--text-muted)', lineHeight: '1.6', fontSize: '0.95rem' }}>
-                {s.faqA3}
-              </p>
-            </details>
-            <details style={{ background: 'var(--bg-2)', padding: '1.2rem 1.5rem', borderRadius: '12px', border: '1px solid var(--border)' }}>
-              <summary style={{ fontWeight: '600', cursor: 'pointer', outline: 'none', userSelect: 'none' }}>
-                {s.faqQ4}
-              </summary>
-              <p style={{ marginTop: '0.75rem', color: 'var(--text-muted)', lineHeight: '1.6', fontSize: '0.95rem' }}>
-                {s.faqA4}
-              </p>
-            </details>
+            {faqItems.map((item, idx) => (
+              <details key={idx} style={{ background: 'var(--bg-2)', padding: '1.2rem 1.5rem', borderRadius: '12px', border: '1px solid var(--border)' }}>
+                <summary style={{ fontWeight: '600', cursor: 'pointer', outline: 'none', userSelect: 'none' }}>
+                  {item.q}
+                </summary>
+                <p style={{ marginTop: '0.75rem', color: 'var(--text-muted)', lineHeight: '1.6', fontSize: '0.95rem' }}>
+                  {item.a}
+                </p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
