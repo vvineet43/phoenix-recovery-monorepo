@@ -123,7 +123,7 @@ export default async function LlmInfoPage({ params }) {
                   name: 'Can AI agents interact with TheNexTools tools directly?',
                   acceptedAnswer: {
                     '@type': 'Answer',
-                    text: 'Yes. Machine-readable endpoints are available at /llms.txt, /llms-full.txt, /.well-known/agent-skills/index.json for WebMCP browser tool definitions, and any page returns clean Markdown when requested with the Accept: text/markdown header.',
+                    text: 'Yes. Machine-readable endpoints are available at /llms.txt, /llms-full.txt, and /.well-known/agent-skills/index.json for WebMCP browser tool definitions.',
                   },
                 },
               ],
@@ -245,7 +245,6 @@ export default async function LlmInfoPage({ params }) {
               <li>Expanded documentation: <a href="/llms-full.txt">https://thenextools.com/llms-full.txt</a></li>
               <li>WebMCP agent skill manifest: <a href="/.well-known/agent-skills/index.json">https://thenextools.com/.well-known/agent-skills/index.json</a></li>
               <li>XML sitemap: <a href="/sitemap.xml">https://thenextools.com/sitemap.xml</a></li>
-              <li>Markdown content negotiation: request any route URL with the HTTP header <code>Accept: text/markdown</code>.</li>
             </ul>
           </div>
         </section>

@@ -1,0 +1,14 @@
+# Canonicalize /en to default root English URLs
+/en / 301
+
+# Redirect legacy shorthand PDF tool paths
+/images-to-pdf /pdf-toolkit/tools/images-to-pdf 301
+/scan-to-pdf /pdf-toolkit/tools/scan-to-pdf 301
+/html-to-pdf /pdf-toolkit/tools/html-to-pdf 301
+/text-to-pdf /pdf-toolkit/tools/text-to-pdf 301
+/ocr-pdf /pdf-toolkit/tools/ocr-pdf 301
+/protect-pdf /pdf-toolkit/tools/protect-pdf 301
+/unlock-pdf /pdf-toolkit/tools/unlock-pdf 301
+
+# Splat redirect placed after exact rules
+/en/* /:splat 301

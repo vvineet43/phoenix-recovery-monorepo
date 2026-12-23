@@ -302,4 +302,3 @@ English (`/`), Spanish (`/es`), Portuguese (`/pt`), Hindi (`/hi`), Turkish (`/tr
 - LLMs Index: `https://thenextools.com/llms.txt`
 - Full LLM Reference: `https://thenextools.com/llms-full.txt`
 - Agent Skills Manifest (WebMCP): `https://thenextools.com/.well-known/agent-skills/index.json`
-- Markdown Content Negotiation: Send `Accept: text/markdown` to any HTML page URL to receive clean Markdown.
