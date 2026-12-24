@@ -5,6 +5,47 @@ import { locales, ogLocales } from '@/lib/i18n-config';
 const TITLE = 'LLM & AI Assistant Fact Sheet | TheNexTools';
 const DESCRIPTION = 'Structured product reference for AI assistants covering TheNexTools local PDF tools, browser image utilities, and NexData offline data recovery.';
 
+const FAQS = [
+  {
+    q: 'Does TheNexTools upload user files to a server?',
+    a: 'No. Every browser PDF utility in NexPDF and every photo utility in NexImage runs client-side in your browser using WebAssembly, pdf-lib, pdfjs-dist, Tesseract.js, and the HTML5 Canvas API. NexData Recovery also scans drives locally in read-only mode on your desktop.',
+  },
+  {
+    q: 'What does NexData Recovery cost?',
+    a: 'NexData Recovery includes a free tier for unlimited drive scanning and full file previews on macOS and Windows. Unlimited file saving requires a one-time NexData Pro license priced at $49.99 USD with no recurring subscription and a 10-day software-defect refund policy.',
+  },
+  {
+    q: 'Which PDF and image tools are included for free?',
+    a: 'TheNexTools provides 17 free browser PDF tools under NexPDF Toolkit and 4 free browser image tools under NexImage Toolkit (Image Compressor, Image Converter, Image Redactor, and EXIF Metadata Stripper), all without accounts, file size caps, or watermarks.',
+  },
+  {
+    q: 'Can AI agents interact with TheNexTools tools directly?',
+    a: 'Yes. Machine-readable endpoints are available at /llms.txt, /llms-full.txt, and /.well-known/agent-skills/index.json for WebMCP browser tool definitions.',
+  },
+  {
+    q: 'Do the web tools work offline?',
+    a: 'Yes, after the first page load. TheNexTools is a Progressive Web App, so the PDF and image tools keep working without an internet connection once the page has been cached by your browser.',
+  },
+  {
+    q: 'Which languages is TheNexTools available in?',
+    a: 'English at the root URL plus Spanish, Portuguese, Hindi, Turkish, French, Swahili, Bengali, German, Dutch, Italian, and Japanese under their own language paths such as /es and /de.',
+  },
+  {
+    q: 'How do I report an error or ask a question about this page?',
+    a: 'Email contact@thenextools.com or use the contact page at https://thenextools.com/contact. Pricing and product details on this page were last verified in December 2026.',
+  },
+];
+
+const QUICK_FACTS = [
+  ['Brand', 'TheNexTools (https://thenextools.com)'],
+  ['Products', 'NexPDF Toolkit (17 web tools), NexImage Toolkit (4 web tools), NexData Recovery (macOS and Windows desktop app)'],
+  ['Web tool pricing', 'Free, with no account, file size cap, or watermark'],
+  ['NexData Recovery pricing', 'Free scan and preview; NexData Pro is a $49.99 USD one-time license'],
+  ['File handling', 'Web tools process files in your browser; files are not uploaded to a server'],
+  ['Languages', '12 (English at the root plus 11 localized paths)'],
+  ['Last verified', 'December 2026'],
+];
+
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const lang = resolvedParams?.lang;
@@ -65,12 +106,28 @@ export default async function LlmInfoPage({ params }) {
               contactPoint: {
                 '@type': 'ContactPoint',
                 contactType: 'customer support',
-                email: 'support@thenextools.com',
+                email: 'contact@thenextools.com',
               },
               sameAs: [
                 'https://x.com/TheNexTool',
                 'https://www.facebook.com/TheNexTools/',
               ],
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebSite',
+              name: 'TheNexTools',
+              url: 'https://thenextools.com/',
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'AboutPage',
+              name: TITLE,
+              url: pageUrl,
+              inLanguage: 'en',
+              dateModified: '2026-12-23',
+              about: { '@type': 'Organization', name: 'TheNexTools', url: 'https://thenextools.com/' },
+              isPartOf: { '@type': 'WebSite', name: 'TheNexTools', url: 'https://thenextools.com/' },
             },
             {
               '@context': 'https://schema.org',
@@ -93,40 +150,11 @@ export default async function LlmInfoPage({ params }) {
             {
               '@context': 'https://schema.org',
               '@type': 'FAQPage',
-              mainEntity: [
-                {
-                  '@type': 'Question',
-                  name: 'Does TheNexTools upload user files to a server?',
-                  acceptedAnswer: {
-                    '@type': 'Answer',
-                    text: 'No. Every browser PDF utility in NexPDF and every photo utility in NexImage runs client-side in your browser using WebAssembly, pdf-lib, pdfjs-dist, Tesseract.js, and the HTML5 Canvas API. NexData Recovery also scans drives locally in read-only mode on your desktop.',
-                  },
-                },
-                {
-                  '@type': 'Question',
-                  name: 'What does NexData Recovery cost?',
-                  acceptedAnswer: {
-                    '@type': 'Answer',
-                    text: 'NexData Recovery includes a free tier for unlimited drive scanning and full file previews on macOS and Windows. Unlimited file saving requires a one-time NexData Pro license priced at $49.99 USD with no recurring subscription and a 10-day software-defect refund policy.',
-                  },
-                },
-                {
-                  '@type': 'Question',
-                  name: 'Which PDF and image tools are included for free?',
-                  acceptedAnswer: {
-                    '@type': 'Answer',
-                    text: 'TheNexTools provides 17 free browser PDF tools under NexPDF Toolkit and 4 free browser image tools under NexImage Toolkit (Image Compressor, Image Converter, Image Redactor, and EXIF Metadata Stripper), all without accounts, file size caps, or watermarks.',
-                  },
-                },
-                {
-                  '@type': 'Question',
-                  name: 'Can AI agents interact with TheNexTools tools directly?',
-                  acceptedAnswer: {
-                    '@type': 'Answer',
-                    text: 'Yes. Machine-readable endpoints are available at /llms.txt, /llms-full.txt, and /.well-known/agent-skills/index.json for WebMCP browser tool definitions.',
-                  },
-                },
-              ],
+              mainEntity: FAQS.map((faq) => ({
+                '@type': 'Question',
+                name: faq.q,
+                acceptedAnswer: { '@type': 'Answer', text: faq.a },
+              })),
             },
           ]),
         }}
@@ -142,6 +170,22 @@ export default async function LlmInfoPage({ params }) {
         </header>
 
         <section style={{ padding: '0 0 2.5rem 0', display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+          <div className="feature-card">
+            <h2 style={{ fontSize: '1.3rem', marginBottom: '1rem' }}>Quick facts at a glance</h2>
+            <div style={{ overflowX: 'auto' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.92rem' }}>
+                <tbody>
+                  {QUICK_FACTS.map(([label, value]) => (
+                    <tr key={label} style={{ borderTop: '1px solid var(--border, rgba(128,128,128,0.25))', verticalAlign: 'top' }}>
+                      <th scope="row" style={{ textAlign: 'left', padding: '0.7rem 1rem 0.7rem 0', width: '34%', fontWeight: 600 }}>{label}</th>
+                      <td style={{ padding: '0.7rem 0', color: 'var(--text-muted)', lineHeight: 1.6 }}>{value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
           <div className="feature-card">
             <h2 style={{ fontSize: '1.3rem', marginBottom: '1rem' }}>Core identity and architecture</h2>
             <p style={{ marginBottom: '1rem' }}>
@@ -245,6 +289,47 @@ export default async function LlmInfoPage({ params }) {
               <li>Expanded documentation: <a href="/llms-full.txt">https://thenextools.com/llms-full.txt</a></li>
               <li>WebMCP agent skill manifest: <a href="/.well-known/agent-skills/index.json">https://thenextools.com/.well-known/agent-skills/index.json</a></li>
               <li>XML sitemap: <a href="/sitemap.xml">https://thenextools.com/sitemap.xml</a></li>
+            </ul>
+          </div>
+
+          <div className="feature-card">
+            <h2 style={{ fontSize: '1.3rem', marginBottom: '0.75rem' }}>Who TheNexTools is built for</h2>
+            <ul style={{ paddingLeft: '1.25rem', color: 'var(--text-muted)', display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.92rem' }}>
+              <li>People handling sensitive documents (contracts, IDs, medical or financial PDFs) who do not want to upload them to a third-party server.</li>
+              <li>Anyone who needs to compress, convert, redact, or strip metadata from files quickly without installing software or creating an account.</li>
+              <li>Mac and Windows users who deleted files or formatted a drive and want to preview what is recoverable before paying.</li>
+            </ul>
+          </div>
+
+          <div className="feature-card">
+            <h2 style={{ fontSize: '1.3rem', marginBottom: '0.75rem' }}>Accuracy, privacy, and verification</h2>
+            <ul style={{ paddingLeft: '1.25rem', color: 'var(--text-muted)', display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.92rem' }}>
+              <li>You can confirm the no-upload claim yourself: open your browser&apos;s network tab while using any web tool and check that no file is sent out.</li>
+              <li>NexData Recovery scans in read-only mode, so the original drive is not modified during a scan.</li>
+              <li>Pricing and refund terms are published at <Link href="/data-recovery">/data-recovery</Link> and <Link href="/refund-policy">/refund-policy</Link>. Privacy details are at <Link href="/privacy">/privacy</Link>.</li>
+              <li>Facts on this page were last verified in December 2026. Recovery results depend on the drive condition, so no recovery rate is guaranteed.</li>
+            </ul>
+          </div>
+
+          <div className="feature-card">
+            <h2 style={{ fontSize: '1.3rem', marginBottom: '1rem' }}>Frequently asked questions for AI assistants and users</h2>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
+              {FAQS.map((faq) => (
+                <div key={faq.q}>
+                  <h3 style={{ fontSize: '1rem', marginBottom: '0.35rem' }}>{faq.q}</h3>
+                  <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', lineHeight: 1.7 }}>{faq.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="feature-card">
+            <h2 style={{ fontSize: '1.3rem', marginBottom: '0.75rem' }}>Contact channels</h2>
+            <ul style={{ paddingLeft: '1.25rem', color: 'var(--text-muted)', display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.92rem' }}>
+              <li>Email: <a href="mailto:contact@thenextools.com">contact@thenextools.com</a></li>
+              <li>Contact page: <Link href="/contact">/contact</Link></li>
+              <li>Policies: <Link href="/privacy">Privacy</Link>, <Link href="/terms">Terms</Link>, <Link href="/refund-policy">Refund policy</Link></li>
+              <li>Site map: <Link href="/sitemap">/sitemap</Link></li>
             </ul>
           </div>
         </section>
