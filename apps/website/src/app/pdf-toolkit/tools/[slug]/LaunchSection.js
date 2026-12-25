@@ -62,6 +62,7 @@ export function LaunchSection({ toolParam, label, translations, locale = 'en' })
       <input 
         type="file" 
         ref={fileInputRef} 
+        aria-label={formattedSelect}
         onChange={handleFileChange} 
         accept={isImageTool ? 'image/*,.pdf' : '.pdf'} 
         style={{ display: 'none' }} 
@@ -69,9 +70,18 @@ export function LaunchSection({ toolParam, label, translations, locale = 'en' })
       
       <div 
         className="mini-upload-zone"
+        role="button"
+        tabIndex={0}
+        aria-label={formattedSelect}
         onDragOver={(e) => e.preventDefault()}
         onDrop={handleDrop}
         onClick={() => fileInputRef.current?.click()}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            fileInputRef.current?.click();
+          }
+        }}
       >
         {isUploading ? (
           <div className="upload-loading">

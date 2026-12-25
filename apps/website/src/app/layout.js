@@ -3,6 +3,7 @@ import { Inter, Outfit } from 'next/font/google';
 import Script from 'next/script';
 import Footer from '@/components/Footer';
 import Navigation from '@/components/Navigation';
+import WebMcpProvider from '@/components/WebMcpProvider';
 import { getDictionary } from '@/dictionaries';
 import { locales } from '@/lib/i18n-config';
 
@@ -86,6 +87,7 @@ export default async function RootLayout({ children, params }) {
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
+        <link rel="ard" href="/.well-known/ard.json" />
         <link rel="alternate" type="text/plain" href="https://thenextools.com/llms.txt" title="LLMs.txt" />
         <link rel="alternate" type="text/plain" href="https://thenextools.com/llms-full.txt" title="LLMs Full Reference" />
         <script
@@ -108,6 +110,7 @@ export default async function RootLayout({ children, params }) {
           src="https://lmsqueezy.com/affiliate.js"
           strategy="lazyOnload"
         />
+        <WebMcpProvider />
         <Navigation />
         {children}
         <Footer />

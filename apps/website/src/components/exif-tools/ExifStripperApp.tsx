@@ -224,7 +224,7 @@ export function ExifStripperApp({ hideHeader }: { hideHeader?: boolean }) {
             <FileImage className="tool-upload-icon" size={52} />
             <p className="tool-upload-title">{t.uploadTitle}</p>
             <p className="tool-upload-subtitle">{t.uploadSubtitle}</p>
-            <input ref={fileInputRef} type="file" className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
+            <input ref={fileInputRef} type="file" aria-label={t.uploadTitle || 'Upload images to strip EXIF metadata'} className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
           </div>
         ) : (
           <>
@@ -238,7 +238,7 @@ export function ExifStripperApp({ hideHeader }: { hideHeader?: boolean }) {
                 }
               </div>
               <div className="tool-toolbar-actions">
-                <input ref={fileInputRef} type="file" className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
+                <input ref={fileInputRef} type="file" aria-label={t.addMoreBtn || 'Add more images'} className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
                 <button className="tool-btn tool-btn-secondary" onClick={() => fileInputRef.current?.click()}>
                   <Upload size={15} /> {t.addMoreBtn}
                 </button>
