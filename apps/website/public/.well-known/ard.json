@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:thenextools.com:skills:tools",
+      "displayName": "TheNexTools Agent Skills & Browser Tools",
+      "url": "https://thenextools.com/.well-known/agent-skills/index.json",
+      "summary": "Catalog of 21 client-side, offline WebMCP tools for PDF manipulation (merge, split, compress, OCR, redact, sign, encrypt), EXIF stripping, and image compression/conversion/redaction.",
+      "representativeQueries": [
+        "free offline PDF merger and compressor",
+        "strip EXIF metadata from images in browser",
+        "redact sensitive info from PDFs locally",
+        "convert PDF pages to images without uploading"
+      ]
+    },
+    {
+      "identifier": "urn:air:thenextools.com:docs:llm-info",
+      "displayName": "TheNexTools LLM & AI Information Page",
+      "url": "https://thenextools.com/llm-info",
+      "summary": "Structured reference page with Quick Facts, privacy-first local processing architecture, supported tools, licensing details, and FAQs for AI assistants and researchers.",
+      "representativeQueries": [
+        "what is TheNexTools",
+        "does TheNexTools upload files to a server",
+        "TheNexTools privacy and offline architecture"
+      ]
+    },
+    {
+      "identifier": "urn:air:thenextools.com:docs:llms-txt",
+      "displayName": "TheNexTools llms.txt Overview",
+      "url": "https://thenextools.com/llms.txt",
+      "summary": "Concise plain-text directory of TheNexTools capabilities, browser-based tools, desktop suite, and canonical URLs formatted for LLM ingestion.",
+      "representativeQueries": [
+        "TheNexTools llms.txt",
+        "list of all TheNexTools browser utilities"
+      ]
+    },
+    {
+      "identifier": "urn:air:thenextools.com:docs:guide",
+      "displayName": "TheNexTools Documentation & Architecture Guide",
+      "url": "https://thenextools.com/docs",
+      "summary": "Documentation covering tool usage, zero-upload local WebAssembly/Canvas processing, privacy guarantees, and desktop software details.",
+      "representativeQueries": [
+        "how does TheNexTools process PDFs locally",
+        "TheNexTools documentation and guides"
+      ]
+    }
+  ]
+}

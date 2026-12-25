@@ -298,6 +298,7 @@ export function ImageConverterApp({ hideHeader }: { hideHeader?: boolean }) {
             <button className="btn btn-outline" style={{ marginTop: '1rem' }}>{t.browseBtn}</button>
             <input
               type="file"
+              aria-label={t.uploadTitle || 'Upload images to convert'}
               ref={fileInputRef}
               style={{ display: 'none' }}
               multiple

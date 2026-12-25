@@ -740,6 +740,7 @@ export function PdfEditorApp({ initialTool, hideHeader }: { initialTool?: string
         <input
           ref={fileInputRef}
           type="file"
+          aria-label="Upload PDF or image files"
           className="hidden-input"
           accept="application/pdf,.pdf,image/jpeg,image/jpg,image/png,image/gif,image/webp,image/bmp,image/*"
           multiple
@@ -749,6 +750,7 @@ export function PdfEditorApp({ initialTool, hideHeader }: { initialTool?: string
           ref={batchImageInputRef}
           id="batch-image-input"
           type="file"
+          aria-label="Upload images to convert to PDF"
           className="hidden-input"
           accept="image/jpeg,image/jpg,image/png,image/gif,image/webp,image/bmp,image/*"
           multiple

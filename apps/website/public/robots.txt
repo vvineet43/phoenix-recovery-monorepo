@@ -11,5 +11,6 @@ Disallow: /*/exif-tools
 Disallow: /*/image-tools
 
 Sitemap: https://thenextools.com/sitemap.xml
+Agentmap: https://thenextools.com/.well-known/ard.json
 
 Content-Signal: ai-train=no, search=yes, ai-input=yes

@@ -504,7 +504,7 @@ export function PageEditor({ page, files, onClose, onSave, onApplyToAll }: PageE
                 <div className="upload-zone" onClick={() => fileInputRef.current?.click()} style={{ padding: '2rem' }}>
                   <Upload size={32} />
                   <p>Click to upload image (PNG/JPG)</p>
-                  <input type="file" ref={fileInputRef} className="hidden-input" accept="image/*" onChange={handleUploadSignature} />
+                  <input type="file" aria-label="Upload signature image" ref={fileInputRef} className="hidden-input" accept="image/*" onChange={handleUploadSignature} />
                 </div>
               )}
             </div>

@@ -240,7 +240,7 @@ export function ImageCompressorApp({ hideHeader }: { hideHeader?: boolean }) {
             <ImageIcon className="tool-upload-icon" size={52} />
             <p className="tool-upload-title">{t.uploadTitle}</p>
             <p className="tool-upload-subtitle">{t.uploadSubtitle}</p>
-            <input ref={fileInputRef} type="file" className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
+            <input ref={fileInputRef} type="file" aria-label={t.uploadTitle || 'Upload images to compress'} className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
           </div>
         ) : (
           <>
@@ -262,7 +262,7 @@ export function ImageCompressorApp({ hideHeader }: { hideHeader?: boolean }) {
                   {t.qualityLabel} <strong style={{ color: '#0f172a' }}>{globalQuality}%</strong>
                   {globalFormat === 'png' && <span style={{ fontWeight: 400, opacity: 0.6 }}>{t.losslessNotice}</span>}
                 </span>
-                <input type="range" min={10} max={100} value={globalQuality} className="tool-slider"
+                <input type="range" aria-label={t.qualityLabel || 'Compression quality'} min={10} max={100} value={globalQuality} className="tool-slider"
                   onChange={e => setGlobalQuality(Number(e.target.value))} disabled={globalFormat === 'png'} />
               </div>
 
@@ -270,7 +270,7 @@ export function ImageCompressorApp({ hideHeader }: { hideHeader?: boolean }) {
                 <button className="tool-btn tool-btn-secondary" onClick={applySettings} disabled={images.some(i => i.status === 'compressing')}>
                   {t.recompressBtn}
                 </button>
-                <input ref={fileInputRef} type="file" className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
+                <input ref={fileInputRef} type="file" aria-label={t.addBtn || 'Add more images'} className="hidden-input" accept="image/*" multiple onChange={e => e.target.files && addFiles(e.target.files)} />
                 <button className="tool-btn tool-btn-secondary" onClick={() => fileInputRef.current?.click()}>
                   <Upload size={15} /> {t.addBtn}
                 </button>

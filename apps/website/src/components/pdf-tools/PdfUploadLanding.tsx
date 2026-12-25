@@ -84,6 +84,7 @@ export function PdfUploadLanding() {
     <div style={{ width: '100%', maxWidth: '800px', margin: '0 auto' }}>
       <input
         type="file"
+        aria-label="Upload PDF file"
         ref={fileInputRef}
         onChange={handleFileChange}
         accept=".pdf"

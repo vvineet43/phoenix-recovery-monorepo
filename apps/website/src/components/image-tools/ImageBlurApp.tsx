@@ -360,6 +360,7 @@ export function ImageBlurApp({ hideHeader }: { hideHeader?: boolean }) {
             <button className="btn btn-outline" style={{ marginTop: '1rem' }}>{t.chooseBtn}</button>
             <input
               type="file"
+              aria-label={t.uploadTitle || 'Upload image to redact or blur'}
               ref={fileInputRef}
               style={{ display: 'none' }}
               accept="image/*"
