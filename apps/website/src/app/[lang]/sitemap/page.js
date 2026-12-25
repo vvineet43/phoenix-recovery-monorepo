@@ -328,7 +328,7 @@ const TRANSLATIONS = {
     sitemapDesc: 'Você está visualizando atualmente a página do mapa do site HTML em português.'
   },
   de: {
-    title: 'Sitemap | TheNexTools',
+    title: 'Seitenverzeichnis (Sitemap) | TheNexTools',
     description: 'Durchsuchen Sie TheNexTools. Vollständiger Index aller unserer Online-PDF-Werkzeuge, Bildkompressoren, Metadaten-Bereiniger und Offline-Datenrettungs-Apps.',
     badge: 'Index',
     h1: 'Sitemap',
@@ -368,7 +368,7 @@ const TRANSLATIONS = {
     sitemapDesc: 'Sie sehen derzeit die HTML-Sitemap-Seite in deutscher Sprache.'
   },
   nl: {
-    title: 'Sitemap | TheNexTools',
+    title: 'Site-overzicht (Sitemap) | TheNexTools',
     description: 'Blader door TheNexTools. Volledige index van al onze online PDF-tools, afbeeldingscompressoren, metadatacleaners en offline dataherstel-apps.',
     badge: 'Index',
     h1: 'Sitemap',

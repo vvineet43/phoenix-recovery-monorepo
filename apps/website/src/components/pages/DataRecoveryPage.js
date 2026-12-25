@@ -177,8 +177,8 @@ export default async function DataRecoveryPage({ params }) {
                 <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem', color: 'var(--text-muted)' }}><Eye size={16} style={{ color: 'var(--text-muted)', marginTop: '0.2rem', flexShrink: 0 }} /> <span>{t.proFeature3}</span></li>
               </ul>
               <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1rem' }}>
-                <a href="/downloads/NexData_Pro_Trial.dmg" className="btn btn-outline" style={{ flex: 1, justifyContent: 'center', fontSize: '0.9rem', padding: '0.8rem' }}>{t.freeCtaMac}</a>
-                <a href="/downloads/NexData_Pro_Trial.exe" className="btn btn-outline" style={{ flex: 1, justifyContent: 'center', fontSize: '0.9rem', padding: '0.8rem' }}>{t.freeCtaWin}</a>
+                <Link href={`${locale === 'en' ? '' : `/${locale}`}/contact?topic=nexdata-trial-mac`} className="btn btn-outline" style={{ flex: 1, justifyContent: 'center', fontSize: '0.9rem', padding: '0.8rem' }}>{t.freeCtaMac}</Link>
+                <Link href={`${locale === 'en' ? '' : `/${locale}`}/contact?topic=nexdata-trial-win`} className="btn btn-outline" style={{ flex: 1, justifyContent: 'center', fontSize: '0.9rem', padding: '0.8rem' }}>{t.freeCtaWin}</Link>
               </div>
               <p style={{ textAlign: 'center', fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '1rem', marginBottom: 0 }}>{t.freeInstallNote}</p>
             </div>

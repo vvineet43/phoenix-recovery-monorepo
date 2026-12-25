@@ -179,7 +179,7 @@ const TRANSLATIONS = {
     sec7Desc: 'Para cualquier pregunta sobre esta política, escríbenos a '
   },
   pt: {
-    title: 'Política de Reembolso | TheNexTools',
+    title: 'Política de Reembolso de Software | TheNexTools',
     description: 'Nossa política de reembolso para o NexData Recovery Pro e outros softwares pagos. Saiba como solicitar um reembolso e o que está coberto.',
     h1: 'Política de Reembolso',
     lastUpdated: 'Última atualização: 20 de maio de 2026',
